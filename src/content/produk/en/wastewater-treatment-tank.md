@@ -10,7 +10,7 @@ gambar:
   - src: ../../../assets/produk/wastewater-treatment-tank/placeholder.svg
     alt: "Illustration of a wastewater treatment tank with several baffled chambers and flow pipes between them"
 aplikasi:
-  - "Treating wastewater from factories, hospitals, or hotels"
+  - "Treating wastewater from factories, hotels, or buildings"
   - "Settling, filtering, or holding stages in a treatment plant"
   - "Domestic wastewater treatment units for housing areas or buildings"
   - "Holding and equalizing wastewater flow before further treatment"

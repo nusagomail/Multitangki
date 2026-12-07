@@ -27,7 +27,7 @@ infoKonsultasi:
   - "Tank position (vertical or horizontal) and the installation environment"
   - "Required fittings and the delivery location"
 faq:
-  - tanya: "Can Multitangki build a air receiver tank to my own size?"
+  - tanya: "Can Multitangki build an air receiver tank to my own size?"
     jawab: "Yes. Every tank is made to your request, so capacity, dimensions, shape, material, and fittings follow what you need on site. There are no fixed sizes you have to choose from."
   - tanya: "Can you deliver outside Bogor and Tangerang?"
     jawab: "Yes. Our workshops are in Bogor and Tangerang, but tanks can be delivered anywhere in Indonesia. Just tell us the delivery location during the consultation."

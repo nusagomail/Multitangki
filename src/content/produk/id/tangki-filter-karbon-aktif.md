@@ -13,7 +13,7 @@ aplikasi:
   - "Menghilangkan bau, rasa, dan warna pada air bersih"
   - "Mengurangi klorin sebelum air masuk ke peralatan yang sensitif"
   - "Tahap lanjutan setelah filter pasir pada sistem pengolahan air"
-  - "Penjernihan air untuk proses industri dan sistem air minum"
+  - "Penjernihan air untuk proses industri dan sistem air bersih"
 bisaDisesuaikan:
   - "Diameter, tinggi, dan kapasitas sesuai debit dan ruang pemasangan"
   - "Bentuk dan posisi tangki, vertikal atau horizontal"

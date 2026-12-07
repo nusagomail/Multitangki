@@ -13,7 +13,7 @@ aplikasi:
   - "Removing odor, taste, and color from clean water"
   - "Reducing chlorine before water reaches sensitive equipment"
   - "A follow-up stage after a sand filter in a water treatment line"
-  - "Water polishing for industrial processes and drinking water systems"
+  - "Water polishing for industrial processes and clean water systems"
 bisaDisesuaikan:
   - "Diameter, height, and capacity to match flow rate and installation space"
   - "Tank shape and position, vertical or horizontal"
@@ -28,7 +28,7 @@ infoKonsultasi:
   - "The installation space and any existing piping"
   - "The media you plan to use and the delivery location"
 faq:
-  - tanya: "Can Multitangki build a activated carbon filter tank to my own size?"
+  - tanya: "Can Multitangki build an activated carbon filter tank to my own size?"
     jawab: "Yes. Every tank is made to your request, so capacity, dimensions, shape, material, and fittings follow what you need on site. There are no fixed sizes you have to choose from."
   - tanya: "Can you deliver outside Bogor and Tangerang?"
     jawab: "Yes. Our workshops are in Bogor and Tangerang, but tanks can be delivered anywhere in Indonesia. Just tell us the delivery location during the consultation."

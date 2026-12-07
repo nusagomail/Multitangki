@@ -12,7 +12,7 @@ gambar:
 aplikasi:
   - "Penampung udara di belakang kompresor untuk meredam fluktuasi tekanan"
   - "Cadangan udara bagi peralatan pneumatik di pabrik dan bengkel"
-  - "Penyedia udara bertekanan di workshop, pengecatan, dan jalur produksi"
+  - "Penyedia udara bertekanan untuk workshop, kabin pengecatan, dan jalur produksi"
   - "Penampung udara untuk sistem kontrol dan instrumentasi pneumatik"
 bisaDisesuaikan:
   - "Kapasitas dan dimensi sesuai kompresor dan ruang pemasangan"

@@ -10,7 +10,7 @@ gambar:
   - src: ../../../assets/produk/wastewater-treatment-tank/placeholder.svg
     alt: "Ilustrasi tangki pengolahan air limbah dengan beberapa ruang bersekat dan pipa aliran antar ruang"
 aplikasi:
-  - "Pengolahan air limbah dari pabrik, rumah sakit, atau hotel"
+  - "Pengolahan air limbah dari pabrik, hotel, atau gedung"
   - "Tahap pengendapan, penyaringan, atau penampungan pada instalasi pengolahan"
   - "Unit pengolahan air limbah domestik dari permukiman atau gedung"
   - "Penampung dan penyeimbang aliran limbah sebelum diolah lebih lanjut"
