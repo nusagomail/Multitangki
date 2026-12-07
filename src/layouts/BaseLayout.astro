@@ -28,6 +28,7 @@ interface Props {
 const { title, description, locale, path, alternates, image, type, jsonld = [], noindex, langFallback } =
   Astro.props;
 const site = getSiteUrl();
+const analyticsToken = process.env.CF_ANALYTICS_TOKEN;
 const ld = [orgJsonLd(site, locale), ...jsonld];
 ---
 <!doctype html>
@@ -39,6 +40,10 @@ const ld = [orgJsonLd(site, locale), ...jsonld];
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7f9" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a111e" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
     <link rel="alternate" type="application/rss+xml" title={`Multitangki Blog (${locale.toUpperCase()})`} href={locale === 'id' ? '/rss.xml' : '/en/rss.xml'} />
     <Seo
@@ -64,5 +69,12 @@ const ld = [orgJsonLd(site, locale), ...jsonld];
     </main>
     <Footer locale={locale} />
     <WaFloat locale={locale} />
+    {analyticsToken && (
+      <script
+        defer
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: analyticsToken })}
+      ></script>
+    )}
   </body>
 </html>

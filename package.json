@@ -8,9 +8,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && astro build",
+    "build": "astro check && astro build && node scripts/gen-icons.mjs",
     "test": "vitest run tests/unit",
-    "test:dist": "vitest run tests/dist",
+    "test:dist": "node scripts/test-dist.mjs",
     "test:e2e": "playwright test",
     "preview": "wrangler dev --port 8787"
   },
@@ -28,6 +28,7 @@
     "@playwright/test": "^1.63.0",
     "@types/node": "^26.6.11",
     "node-html-parser": "^9.0.15",
+    "sharp": "^0.35.6",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
     "wrangler": "^4.171.1"
