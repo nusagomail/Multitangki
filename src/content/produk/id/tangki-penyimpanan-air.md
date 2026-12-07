@@ -5,7 +5,7 @@ kunci: water-storage-tank
 slug: tangki-penyimpanan-air
 nama: Tangki Penyimpanan Air
 namaAlternatif: Water Storage Tank
-urutan: 7
+urutan: 6
 ringkasan: "Tangki penyimpanan air adalah tangki untuk menampung air bersih, air baku, atau air proses agar tersedia saat dibutuhkan. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, bentuk, material, sampai aksesori, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki penyimpanan air custom sesuai pesanan untuk air bersih, air baku, dan air proses. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:

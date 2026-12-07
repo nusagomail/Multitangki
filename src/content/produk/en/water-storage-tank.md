@@ -5,7 +5,7 @@ kunci: water-storage-tank
 slug: water-storage-tank
 nama: Water Storage Tank
 namaAlternatif: Tangki Penyimpanan Air
-urutan: 7
+urutan: 6
 ringkasan: "A water storage tank holds clean water, raw water, or process water so it is available when needed. Multitangki builds each one to your request, from capacity, shape, and material to accessories, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made water storage tanks for clean, raw, and process water. Built in our Bogor and Tangerang workshops and delivered anywhere in Indonesia."
 gambar:

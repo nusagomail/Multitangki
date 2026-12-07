@@ -44,7 +44,7 @@ faq:
     jawab: "Umumnya filter karbon aktif ditempatkan setelah filter pasir agar media karbon tidak cepat tertutup partikel. Urutan pastinya bergantung pada kondisi air Anda dan dapat dibahas saat konsultasi."
 terkait:
   - sand-filter-tank
-  - water-softener-tank
+  - water-storage-tank
 ---
 
 ## Apa itu tangki filter karbon aktif?

@@ -5,7 +5,7 @@ kunci: industrial-storage-tank
 slug: tangki-penyimpanan-industri
 nama: Tangki Penyimpanan Industri
 namaAlternatif: Industrial Storage Tank
-urutan: 8
+urutan: 7
 ringkasan: "Tangki penyimpanan industri adalah tangki berukuran besar untuk menampung cairan atau bahan curah di pabrik dan fasilitas industri. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, bentuk, material, sampai aksesori, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki penyimpanan industri custom untuk cairan dan bahan di pabrik. Dibuat di workshop Bogor dan Tangerang, dikirim ke seluruh Indonesia sesuai pesanan Anda."
 gambar:

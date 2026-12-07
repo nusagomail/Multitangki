@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Insulated vertical hot water tank with heating coil">
+  <g fill="none" stroke="#7b8ba1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M470 190a130 50 0 0 1 260 0v400a130 50 0 0 1-260 0z" fill="#8494a8" fill-opacity="0.16"/>
+    <path d="M500 205a100 38 0 0 1 200 0v370a100 38 0 0 1-200 0z" stroke="#8494a8" stroke-opacity="0.7"/>
+    <path d="M560 300h80M560 340h80M560 380h80M560 420h80M560 460h80" stroke="#8494a8" stroke-opacity="0.7"/>
+    <path d="M560 300v160M640 340v80" stroke="#8494a8" stroke-opacity="0.7"/>
+    <path d="M730 320h110M730 470h110"/>
+    <path d="M600 140v-50h120"/>
+    <path d="M470 560h-100"/>
+    <circle cx="760" cy="250" r="24"/>
+    <path d="M730 250h6"/>
+    <path d="M520 640v60M680 640v60M460 700h280"/>
+  </g>
+</svg>

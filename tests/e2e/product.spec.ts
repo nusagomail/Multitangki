@@ -47,18 +47,18 @@ test('language switcher keeps the same product', async ({ page }) => {
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
 });
 
-test('home lists all nine products and cards are fully clickable', async ({ page }) => {
+test('home lists all eight products and cards are fully clickable', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fabrikasi Tangki Custom untuk Industri');
   const cards = page.locator('main article').filter({ has: page.locator('a[href^="/produk/"]') });
-  await expect(cards).toHaveCount(9);
+  await expect(cards).toHaveCount(8);
 
   // Clicking the card's image area (not the title) still opens the product.
-  const card = cards.filter({ hasText: 'Tangki Pencampur' });
+  const card = cards.filter({ hasText: 'Tangki Air Panas' });
   await card.scrollIntoViewIfNeeded();
   const box = (await card.locator('img').boundingBox())!;
   await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-  await expect(page).toHaveURL(/\/produk\/tangki-pencampur\/$/);
+  await expect(page).toHaveURL(/\/produk\/tangki-air-panas\/$/);
 });
 
 test('home lists the latest articles', async ({ page }) => {

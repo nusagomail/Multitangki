@@ -11,8 +11,7 @@ const slugs: Record<string, string> = {
   'air-receiver-tank': 'tangki-udara-bertekanan',
   'sand-filter-tank': 'tangki-filter-pasir',
   'activated-carbon-filter-tank': 'tangki-filter-karbon-aktif',
-  'water-softener-tank': 'tangki-pelunak-air',
-  'mixing-tank': 'tangki-pencampur',
+  'hot-water-tank': 'tangki-air-panas',
   'water-storage-tank': 'tangki-penyimpanan-air',
   'industrial-storage-tank': 'tangki-penyimpanan-industri',
   'wastewater-treatment-tank': 'tangki-pengolahan-air-limbah',
@@ -63,8 +62,8 @@ function singleLanguagePost(rel: string): boolean {
 }
 
 describe('pages', () => {
-  it('builds all 29 core pages', () => {
-    expect(expected).toHaveLength(29);
+  it('builds all 27 core pages', () => {
+    expect(expected).toHaveLength(27);
     const all = html();
     for (const f of expected) expect(all, f).toContain(f);
   });

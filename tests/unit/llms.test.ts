@@ -21,9 +21,9 @@ describe('buildLlmsTxt', () => {
     expect(txt).toContain('## Produk');
     expect(txt).toContain('## Products');
   });
-  it('links 9 ID and 9 EN products with absolute urls', () => {
-    expect(txt.match(/\]\(https:\/\/multitangki\.com\/produk\//g)).toHaveLength(9);
-    expect(txt.match(/\]\(https:\/\/multitangki\.com\/en\/products\//g)).toHaveLength(9);
+  it('links 8 ID and 8 EN products with absolute urls', () => {
+    expect(txt.match(/\]\(https:\/\/multitangki\.com\/produk\//g)).toHaveLength(8);
+    expect(txt.match(/\]\(https:\/\/multitangki\.com\/en\/products\//g)).toHaveLength(8);
   });
   it('contains contact info', () => {
     for (const s of ['+62 851-8680-0193', 'Bogor', 'Tangerang']) expect(txt).toContain(s);
@@ -34,7 +34,7 @@ describe('buildLlmsFull', () => {
   it('renders each product with faq', () => {
     const out = buildLlmsFull(site, 'id', mk('id'));
     expect(out).toContain('# Multitangki');
-    expect(out.match(/^## /gm)).toHaveLength(9);
+    expect(out.match(/^## /gm)).toHaveLength(8);
     expect(out).toContain('Q?');
     expect(out).toContain('Isi badan fuel-tank.');
     expect(out).toContain('https://multitangki.com/produk/tangki-solar/');

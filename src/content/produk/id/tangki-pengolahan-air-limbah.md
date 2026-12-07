@@ -5,7 +5,7 @@ kunci: wastewater-treatment-tank
 slug: tangki-pengolahan-air-limbah
 nama: Tangki Pengolahan Air Limbah
 namaAlternatif: Wastewater Treatment Tank
-urutan: 9
+urutan: 8
 ringkasan: "Tangki pengolahan air limbah adalah tangki bersekat yang dipakai untuk mengolah air limbah secara bertahap, misalnya pengendapan, penyaringan, atau penampungan. Multitangki membuatnya sesuai pesanan Anda dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki pengolahan air limbah custom dengan ruang bersekat sesuai tahapan proses. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
@@ -43,7 +43,7 @@ faq:
   - tanya: "Mengapa tangki dibuat dengan beberapa ruang?"
     jawab: "Pengolahan limbah biasanya berlangsung bertahap, misalnya penampungan, pengendapan, lalu penyaringan, sehingga tiap tahap memakai ruang tersendiri. Susunan ruangnya disesuaikan dengan proses Anda."
 terkait:
-  - mixing-tank
+  - industrial-storage-tank
   - sand-filter-tank
 ---
 

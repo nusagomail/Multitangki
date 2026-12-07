@@ -44,7 +44,7 @@ faq:
     jawab: "Usually yes, so the carbon media is not quickly clogged by particles. The exact order depends on your water condition and can be discussed during the consultation."
 terkait:
   - sand-filter-tank
-  - water-softener-tank
+  - water-storage-tank
 ---
 
 ## What is an activated carbon filter tank?

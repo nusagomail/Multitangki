@@ -5,7 +5,7 @@ kunci: wastewater-treatment-tank
 slug: wastewater-treatment-tank
 nama: Wastewater Treatment Tank
 namaAlternatif: Tangki Pengolahan Air Limbah
-urutan: 9
+urutan: 8
 ringkasan: "A wastewater treatment tank is a compartmented tank used to treat wastewater in stages, such as settling, filtering, or holding. Multitangki builds each one to your request and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made wastewater treatment tanks with compartments to suit your process stages. Built in Bogor and Tangerang, delivered anywhere in Indonesia."
 gambar:
@@ -43,7 +43,7 @@ faq:
   - tanya: "Why is the tank built with several compartments?"
     jawab: "Wastewater treatment usually happens in stages, such as holding, settling, then filtering, and each stage uses its own compartment. The compartment layout is adapted to your process."
 terkait:
-  - mixing-tank
+  - industrial-storage-tank
   - sand-filter-tank
 ---
 

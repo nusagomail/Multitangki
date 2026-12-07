@@ -14,7 +14,7 @@ gambar:
 aplikasi:
   - "Penyaringan awal air sumur atau air baku sebelum diolah lebih lanjut"
   - "Penyaring partikel dan kekeruhan pada sistem air bersih"
-  - "Pra-penyaringan sebelum filter karbon aktif atau pelunak air"
+  - "Pra-penyaringan sebelum filter karbon aktif atau unit pengolahan lanjutan"
   - "Penyaring air pada kolam renang dan sistem sirkulasi air"
 bisaDisesuaikan:
   - "Diameter, tinggi, dan kapasitas sesuai debit dan ruang pemasangan"
@@ -44,7 +44,7 @@ faq:
     jawab: "Backwash adalah aliran balik air untuk membersihkan media dari kotoran yang tertahan, sehingga filter dapat dipakai kembali. Perpipaan dan katup backwash bisa kami sesuaikan dengan sistem Anda."
 terkait:
   - activated-carbon-filter-tank
-  - water-softener-tank
+  - water-storage-tank
 ---
 
 ## Apa itu tangki filter pasir?

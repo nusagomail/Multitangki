@@ -14,7 +14,7 @@ gambar:
 aplikasi:
   - "First-stage filtration of well water or raw water before further treatment"
   - "Removing particles and turbidity in clean water systems"
-  - "Pre-filtration ahead of an activated carbon filter or water softener"
+  - "Pre-filtration ahead of an activated carbon filter or further treatment units"
   - "Water filtration for swimming pools and recirculation systems"
 bisaDisesuaikan:
   - "Diameter, height, and capacity to match flow rate and installation space"
@@ -44,7 +44,7 @@ faq:
     jawab: "Backwash reverses the water flow to flush trapped dirt out of the media so the filter can be used again. We can adapt the backwash piping and valves to your system."
 terkait:
   - activated-carbon-filter-tank
-  - water-softener-tank
+  - water-storage-tank
 ---
 
 ## What is a sand filter tank?
