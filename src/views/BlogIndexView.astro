@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import PostCard from '../components/PostCard.astro';
+import Pagination from '../components/Pagination.astro';
+import Cta from '../components/Cta.astro';
+import { t, locales, type Locale } from '../i18n/ui';
+import { blogIndexPath, pagePath, type Alternates } from '../i18n/routes';
+import { getPosts, POSTS_PER_PAGE } from '../lib/content';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+import { getSiteUrl } from '../lib/site';
+
+interface Props { locale: Locale; page?: number }
+const { locale, page = 1 } = Astro.props;
+const d = t(locale);
+
+const copy = {
+  id: {
+    title: 'Blog Tangki Custom | Multitangki',
+    description:
+      'Artikel Multitangki seputar tangki custom: cara memilih, perawatan, dan tips menyiapkan kebutuhan tangki untuk industri dan genset.',
+    h1: 'Blog',
+    lead: 'Panduan dan tips seputar tangki custom untuk industri, genset, dan kebutuhan air dari tim Multitangki.',
+    empty: 'Belum ada artikel. Silakan kembali lagi nanti.',
+    pageTitle: (n: number) => `Blog Tangki Custom, Halaman ${n} | Multitangki`,
+    pageDescription: (n: number) => `Artikel Multitangki seputar tangki custom untuk industri dan genset, halaman ${n}. Panduan memilih dan merawat tangki.`,
+  },
+  en: {
+    title: 'Custom Tank Blog | Multitangki',
+    description:
+      'Multitangki articles on custom tanks: how to choose, maintain, and prepare your tank requirements for industry and generators.',
+    h1: 'Blog',
+    lead: 'Guides and tips on custom tanks for industry, generators, and water needs from the Multitangki team.',
+    empty: 'No articles yet. Please check back soon.',
+    pageTitle: (n: number) => `Custom Tank Blog, Page ${n} | Multitangki`,
+    pageDescription: (n: number) => `Multitangki articles on custom tanks for industry and generators, page ${n}. Guides to choosing and maintaining tanks.`,
+  },
+}[locale];
+
+const all = await getPosts(locale);
+const last = Math.max(1, Math.ceil(all.length / POSTS_PER_PAGE));
+const posts = all.slice((page - 1) * POSTS_PER_PAGE, page * POSTS_PER_PAGE);
+
+const lastPages = Object.fromEntries(
+  await Promise.all(
+    locales.map(async (l) => [l, Math.max(1, Math.ceil((await getPosts(l)).length / POSTS_PER_PAGE))] as const),
+  ),
+) as Record<Locale, number>;
+const alternates: Alternates = {};
+for (const l of locales) if (page <= lastPages[l]) alternates[l] = blogIndexPath(l, page);
+
+const path = blogIndexPath(locale, page);
+const blogRoot = { name: d.nav.blog, path: pagePath('blog', locale) };
+const crumbs = [
+  { name: d.nav.home, path: pagePath('home', locale) },
+  blogRoot,
+  ...(page > 1 ? [{ name: `${d.content.page} ${page}`, path }] : []),
+];
+---
+<BaseLayout
+  title={page > 1 ? copy.pageTitle(page) : copy.title}
+  description={page > 1 ? copy.pageDescription(page) : copy.description}
+  locale={locale}
+  path={path}
+  alternates={alternates}
+  langFallback={pagePath('blog', locale === 'id' ? 'en' : 'id')}
+  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs)]}
+>
+  <section class="blueprint border-b border-border">
+    <div class="container-site py-10 sm:py-14">
+      <Breadcrumb items={crumbs} locale={locale} />
+      <h1 class="mt-8 text-3xl font-extrabold leading-tight sm:text-5xl">{copy.h1}</h1>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{copy.lead}</p>
+    </div>
+  </section>
+
+  <div class="container-site py-12 sm:py-16">
+    {posts.length > 0 ? (
+      <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {posts.map((p) => <li class="grid"><PostCard post={p} locale={locale} headingLevel="h2" /></li>)}
+      </ul>
+    ) : (
+      <p class="text-muted">{copy.empty}</p>
+    )}
+    <div class="mt-10"><Pagination current={page} last={last} locale={locale} /></div>
+  </div>
+
+  <div class="container-site pb-16 sm:pb-20">
+    <Cta locale={locale} />
+  </div>
+</BaseLayout>

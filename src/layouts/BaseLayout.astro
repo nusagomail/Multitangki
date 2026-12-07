@@ -40,6 +40,7 @@ const ld = [orgJsonLd(site, locale), ...jsonld];
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f7f9" />
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a111e" />
     <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="alternate" type="application/rss+xml" title={`Multitangki Blog (${locale.toUpperCase()})`} href={locale === 'id' ? '/rss.xml' : '/en/rss.xml'} />
     <Seo
       title={title}
       description={description}

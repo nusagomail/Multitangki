@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Fuel tank beside a generator">
+  <rect width="1200" height="800" fill="#e8eef5"/>
+  <g fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M140 640h920" stroke="#94a3b8"/>
+    <path d="M200 420h420a60 60 0 0 1 60 60v0a60 60 0 0 1-60 60H200a60 60 0 0 1-60-60v0a60 60 0 0 1 60-60z" fill="#f1f5f9"/>
+    <path d="M260 420v120M560 420v120"/>
+    <path d="M360 420v-36h100v36"/>
+    <path d="M200 540l-30 100M620 540l30 100"/>
+    <path d="M680 480h90"/>
+    <rect x="770" y="380" width="260" height="190" rx="14" fill="#f1f5f9"/>
+    <path d="M800 420h120M800 460h120M800 500h120" stroke="#94a3b8"/>
+    <circle cx="975" cy="475" r="38"/>
+    <path d="M975 475l22-22"/>
+    <path d="M820 570v70M980 570v70"/>
+  </g>
+</svg>

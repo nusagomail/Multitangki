@@ -5,7 +5,8 @@ import { produkKeys } from './lib/content-pure';
 
 // Keep entry ids as `<locale>/<file>` (e.g. `id/tangki-solar`). The glob loader's default
 // generateId would use the frontmatter `slug` field as the id, so we override it.
-const generateId = ({ entry }: { entry: string }) => entry.replace(/\.(md|mdx)$/, '');
+const generateId = ({ entry }: { entry: string }) =>
+  entry.replace(/^(src\/content\/blog|tests\/fixtures\/blog)\//, '').replace(/\.(md|mdx)$/, '');
 
 const produk = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/produk', generateId }),
@@ -29,7 +30,15 @@ const produk = defineCollection({
 });
 
 const blog = defineCollection({
-  loader: glob({ pattern: '**/*.mdx', base: './src/content/blog', generateId }),
+  // Test fixtures (e.g. a single-language post) are only loaded when INCLUDE_FIXTURES=1.
+  loader: glob({
+    pattern:
+      process.env.INCLUDE_FIXTURES === '1'
+        ? ['src/content/blog/**/*.mdx', 'tests/fixtures/blog/**/*.mdx']
+        : ['src/content/blog/**/*.mdx'],
+    base: '.',
+    generateId,
+  }),
   schema: ({ image }) =>
     z.object({
       kunci: z.string().optional(),

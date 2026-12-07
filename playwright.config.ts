@@ -12,7 +12,7 @@ export default defineConfig({
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
   webServer: {
-    command: 'npm run build && npx wrangler dev --port 8787',
+    command: 'INCLUDE_FIXTURES=1 npm run build && npx wrangler dev --port 8787',
     url: 'http://localhost:8787',
     reuseExistingServer: true,
     timeout: 180000,

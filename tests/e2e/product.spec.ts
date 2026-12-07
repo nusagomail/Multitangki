@@ -61,10 +61,13 @@ test('home lists all nine products and cards are fully clickable', async ({ page
   await expect(page).toHaveURL(/\/produk\/tangki-pencampur\/$/);
 });
 
-test('home renders without articles while the blog is empty', async ({ page }) => {
+test('home lists the latest articles', async ({ page }) => {
   await page.goto('/en/');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Custom Tank Fabrication for Industry');
-  await expect(page.getByRole('heading', { name: 'Latest articles' })).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: 'Latest articles' })).toHaveCount(1);
+  await expect(
+    page.getByRole('link', { name: 'How to choose a fuel tank for generators and industry' }),
+  ).toHaveAttribute('href', '/en/blog/choose-fuel-tank-generators-industry/');
   await expect(page.locator('.yt')).toHaveCount(0);
 });
 

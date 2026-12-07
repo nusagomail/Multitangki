@@ -25,6 +25,13 @@ export async function getPosts(locale: Locale): Promise<PostEntry[]> {
   return all.sort((a, b) => b.data.terbit.valueOf() - a.data.terbit.valueOf());
 }
 
+export const POSTS_PER_PAGE = 9;
+
+/** Number of blog index pages for a locale (at least 1). */
+export async function blogPageCount(locale: Locale): Promise<number> {
+  return Math.max(1, Math.ceil((await getPosts(locale)).length / POSTS_PER_PAGE));
+}
+
 export function produkAlternates(key: ProdukKey): Alternates {
   return { id: productPath(slugId[key], 'id'), en: productPath(key, 'en') };
 }

@@ -48,6 +48,20 @@ const fileFor = (href: string): string => {
 
 const html = () => listHtml();
 
+/** Blog post pages whose source has no translation sharing its `kunci` (blog tests cover them). */
+function singleLanguagePost(rel: string): boolean {
+  const m = /^(en\/)?blog\/([^/]+)\/index\.html$/.exec(rel);
+  if (!m || ['page', 'halaman'].includes(m[2])) return false;
+  const root = join(process.cwd(), 'src/content/blog');
+  const fm = (loc: string, f: string) => readFileSync(join(root, loc, f), 'utf8').split('---')[1];
+  const kunci = (loc: string, f: string) => /^kunci:\s*(\S+)/m.exec(fm(loc, f))?.[1];
+  const own = m[1] ? 'en' : 'id';
+  const other = m[1] ? 'id' : 'en';
+  const k = kunci(own, `${m[2]}.mdx`);
+  if (!k) return true;
+  return !readdirSync(join(root, other)).some((f) => kunci(other, f) === k);
+}
+
 describe('pages', () => {
   it('builds all 29 core pages', () => {
     expect(expected).toHaveLength(29);
@@ -88,13 +102,18 @@ describe('pages', () => {
       const doc = loadHtml(f);
       const en = doc.querySelector('link[hreflang="en"]')?.getAttribute('href');
       const id = doc.querySelector('link[hreflang="id"]')?.getAttribute('href');
-      if (!en) continue;
+      if (f === '404.html') continue;
+      if (singleLanguagePost(f)) {
+        expect(en && id, `${f} single-language post must not declare both languages`).toBeFalsy();
+        continue;
+      }
+      expect(en, `${f} hreflang en`).toBeTruthy();
       expect(id, `${f} hreflang id`).toBeTruthy();
       const xd = doc.querySelector('link[hreflang="x-default"]')?.getAttribute('href');
       expect(xd, `${f} x-default`).toBe(id);
 
       const self = SITE + urlPath(f);
-      const other = f.startsWith('en/') ? id! : en;
+      const other = f.startsWith('en/') ? id! : en!;
       expect([en, id], `${f} lists itself`).toContain(self);
       const target = fileFor(other);
       expect(existsSync(join(process.cwd(), 'dist', target)), `${f} → ${target} exists`).toBe(true);
