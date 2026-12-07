@@ -9,8 +9,8 @@ urutan: 8
 ringkasan: "Tangki pengolahan air limbah adalah tangki bersekat yang digunakan untuk mengolah air limbah secara bertahap, misalnya pengendapan, penyaringan, atau penampungan. Multitangki membuatnya sesuai pesanan Anda dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki pengolahan air limbah custom dengan ruang bersekat sesuai tahapan proses. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
-  - src: ../../../assets/produk/wastewater-treatment-tank/placeholder.svg
-    alt: "Ilustrasi tangki pengolahan air limbah dengan beberapa ruang bersekat dan pipa aliran antar ruang"
+  - src: ../../../assets/produk/wastewater-treatment-tank/utama.jpg
+    alt: "Tangki pengolahan air limbah persegi berwarna abu kebiruan dengan pagar pengaman dan tangga oranye, manhole, serta pipa inlet dan outlet"
 aplikasi:
   - "Pengolahan air limbah dari pabrik, hotel, atau gedung"
   - "Tahap pengendapan, penyaringan, atau penampungan pada instalasi pengolahan"

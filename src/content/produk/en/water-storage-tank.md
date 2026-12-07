@@ -9,8 +9,8 @@ urutan: 6
 ringkasan: "A water storage tank holds clean water, raw water, or process water so it is available when needed. Multitangki builds each one to your request, from capacity, shape, and material to accessories, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made water storage tanks for clean, raw, and process water. Built in our Bogor and Tangerang workshops and delivered anywhere in Indonesia."
 gambar:
-  - src: ../../../assets/produk/water-storage-tank/placeholder.svg
-    alt: "Illustration of a vertical cylindrical water storage tank with a side ladder and pipes at the bottom"
+  - src: ../../../assets/produk/water-storage-tank/utama.jpg
+    alt: "Gray vertical water storage tank with a navy cone roof, orange caged ladder, level indicator, and outlet valves"
 aplikasi:
   - "Clean water storage for factories, buildings, and housing areas"
   - "Raw water storage ahead of a treatment unit"

@@ -9,8 +9,8 @@ urutan: 5
 ringkasan: "Tangki air panas (hot water tank) adalah tangki berinsulasi untuk menampung dan menjaga suhu air panas sebelum digunakan. Multitangki membuatnya sesuai pesanan Anda, dengan pilihan pemanas dan perlengkapan sesuai sistem, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki air panas (hot water tank) custom berinsulasi untuk hotel, dapur, laundry, dan industri. Dibuat di Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
-  - src: ../../../assets/produk/hot-water-tank/placeholder.svg
-    alt: "Ilustrasi tangki air panas vertikal berinsulasi dengan coil pemanas di dalamnya"
+  - src: ../../../assets/produk/hot-water-tank/utama.jpg
+    alt: "Tangki air panas vertikal berlapis aluminium dengan termometer, pressure gauge, safety valve, dan nozzle bertuas oranye di ruang mesin"
 aplikasi:
   - "Penyediaan air panas untuk hotel, apartemen, dan mess karyawan"
   - "Air panas untuk dapur komersial, katering, dan laundry"

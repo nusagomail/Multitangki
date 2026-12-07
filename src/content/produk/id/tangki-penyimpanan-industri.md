@@ -9,8 +9,8 @@ urutan: 7
 ringkasan: "Tangki penyimpanan industri adalah tangki berukuran besar untuk menampung cairan atau bahan curah di pabrik dan fasilitas industri. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, bentuk, material, hingga aksesori, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki penyimpanan industri custom untuk cairan dan bahan di pabrik. Dibuat di workshop Bogor dan Tangerang, dikirim ke seluruh Indonesia sesuai pesanan Anda."
 gambar:
-  - src: ../../../assets/produk/industrial-storage-tank/placeholder.svg
-    alt: "Ilustrasi tangki penyimpanan industri vertikal besar dengan atap kerucut, tangga, dan pagar pengaman"
+  - src: ../../../assets/produk/industrial-storage-tank/utama.jpg
+    alt: "Tangki penyimpanan industri besar berwarna putih gading dengan tangga spiral dan pagar pengaman oranye di area pabrik"
 aplikasi:
   - "Penyimpanan bahan baku cair di pabrik dan industri proses"
   - "Penampungan produk jadi atau bahan antara sebelum didistribusikan"

@@ -9,8 +9,8 @@ urutan: 6
 ringkasan: "Tangki penyimpanan air adalah tangki untuk menampung air bersih, air baku, atau air proses agar tersedia saat dibutuhkan. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, bentuk, material, hingga aksesori, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki penyimpanan air custom sesuai pesanan untuk air bersih, air baku, dan air proses. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
-  - src: ../../../assets/produk/water-storage-tank/placeholder.svg
-    alt: "Ilustrasi tangki penyimpanan air silinder vertikal dengan tangga di sisi dan pipa di bagian bawah"
+  - src: ../../../assets/produk/water-storage-tank/utama.jpg
+    alt: "Tangki penyimpanan air vertikal berwarna abu-abu dengan atap kerucut biru tua, tangga bersangkar oranye, level indicator, dan katup outlet"
 aplikasi:
   - "Penampung air bersih untuk pabrik, gedung, dan permukiman"
   - "Penampung air baku sebelum masuk ke unit pengolahan"

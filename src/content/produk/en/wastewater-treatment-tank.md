@@ -9,8 +9,8 @@ urutan: 8
 ringkasan: "A wastewater treatment tank is a compartmented tank used to treat wastewater in stages, such as settling, filtering, or holding. Multitangki builds each one to your request and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made wastewater treatment tanks with compartments to suit your process stages. Built in Bogor and Tangerang, delivered anywhere in Indonesia."
 gambar:
-  - src: ../../../assets/produk/wastewater-treatment-tank/placeholder.svg
-    alt: "Illustration of a wastewater treatment tank with several baffled chambers and flow pipes between them"
+  - src: ../../../assets/produk/wastewater-treatment-tank/utama.jpg
+    alt: "Rectangular blue-gray wastewater treatment tank with orange handrails and ladder, manholes, and inlet and outlet pipes"
 aplikasi:
   - "Treating wastewater from factories, hotels, or buildings"
   - "Settling, filtering, or holding stages in a treatment plant"

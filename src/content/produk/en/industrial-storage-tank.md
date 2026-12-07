@@ -9,8 +9,8 @@ urutan: 7
 ringkasan: "An industrial storage tank is a large tank that holds liquids or bulk materials at factories and industrial sites. Multitangki builds each one to your request, from capacity, shape, and material to accessories, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made industrial storage tanks for liquids and materials at factories. Built in Bogor and Tangerang and delivered anywhere in Indonesia to your request."
 gambar:
-  - src: ../../../assets/produk/industrial-storage-tank/placeholder.svg
-    alt: "Illustration of a large vertical industrial storage tank with a cone roof, ladder, and safety railing"
+  - src: ../../../assets/produk/industrial-storage-tank/utama.jpg
+    alt: "Large off-white industrial storage tank with an orange spiral staircase and safety handrails at a factory site"
 aplikasi:
   - "Storing liquid raw materials at factories and process industries"
   - "Holding finished products or intermediates before distribution"

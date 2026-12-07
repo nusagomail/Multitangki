@@ -9,8 +9,8 @@ urutan: 5
 ringkasan: "A hot water tank is an insulated tank that stores heated water and keeps it hot until it is used. Multitangki builds each one to your request, with heating options and fittings to suit your system, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom insulated hot water tanks for hotels, kitchens, laundries, and industry. Built in Bogor and Tangerang, delivered anywhere in Indonesia."
 gambar:
-  - src: ../../../assets/produk/hot-water-tank/placeholder.svg
-    alt: "Illustration of an insulated vertical hot water tank with a heating coil inside"
+  - src: ../../../assets/produk/hot-water-tank/utama.jpg
+    alt: "Aluminium-clad vertical hot water tank with a thermometer, pressure gauge, safety valve, and orange-handled nozzles in a plant room"
 aplikasi:
   - "Hot water supply for hotels, apartments, and staff housing"
   - "Hot water for commercial kitchens, catering, and laundries"

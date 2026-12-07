@@ -8,8 +8,8 @@ urutan: 1
 ringkasan: Tangki solar (fuel tank) adalah tangki penyimpanan bahan bakar untuk genset, alat berat, dan industri. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, bentuk, material, hingga aksesori, dan mengirimkannya ke seluruh Indonesia.
 deskripsiMeta: Tangki solar (fuel tank) custom sesuai pesanan untuk genset, alat berat, dan industri. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia.
 gambar:
-  - src: ../../../assets/produk/fuel-tank/placeholder.svg
-    alt: Ilustrasi tangki solar silinder horizontal dengan manhole di bagian atas dan pipa di sisi kanan
+  - src: ../../../assets/produk/fuel-tank/utama.jpg
+    alt: "Tangki solar horizontal berwarna abu-abu terang di atas dudukan biru tua, dengan manhole, pipa ventilasi, level indicator, dan katup bertuas oranye"
 aplikasi:
   - Penyimpanan bahan bakar untuk genset sebagai cadangan listrik
   - Tangki bahan bakar untuk alat berat dan kendaraan operasional

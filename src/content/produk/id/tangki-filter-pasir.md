@@ -10,8 +10,8 @@ urutan: 3
 ringkasan: "Tangki filter pasir (sand filter) adalah bejana penyaring yang menahan partikel padat dan kekeruhan dari air menggunakan media pasir. Multitangki membuatnya sesuai pesanan Anda, mulai dari ukuran, material, hingga perpipaan, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki filter pasir (sand filter) custom untuk penyaringan air kotor dan keruh. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
-  - src: ../../../assets/produk/sand-filter-tank/placeholder.svg
-    alt: "Ilustrasi tangki filter pasir berbentuk kolom vertikal dengan lapisan media dan pipa masuk serta keluar"
+  - src: ../../../assets/produk/sand-filter-tank/utama.jpg
+    alt: "Tangki filter pasir vertikal berwarna biru dengan perpipaan abu-abu, katup bertuas oranye, pressure gauge, dan manhole"
 aplikasi:
   - "Penyaringan awal air sumur atau air baku sebelum diolah lebih lanjut"
   - "Penyaring partikel dan kekeruhan pada sistem air bersih"

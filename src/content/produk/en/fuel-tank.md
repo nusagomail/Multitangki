@@ -8,8 +8,8 @@ urutan: 1
 ringkasan: A fuel tank stores liquid fuel for generators, heavy equipment, and industry. Multitangki builds each one to your request, from capacity, shape, and material to accessories, and delivers anywhere in Indonesia.
 deskripsiMeta: Custom-made fuel tanks for generators, heavy equipment, and industry. Built in our Bogor and Tangerang workshops and delivered anywhere in Indonesia.
 gambar:
-  - src: ../../../assets/produk/fuel-tank/placeholder.svg
-    alt: Illustration of a horizontal cylindrical fuel tank with a manhole on top and a pipe on the right side
+  - src: ../../../assets/produk/fuel-tank/utama.jpg
+    alt: "Light gray horizontal fuel tank on navy saddle supports, with a manhole, vent pipe, level indicator, and orange-handled valves"
 aplikasi:
   - Fuel storage for generators as backup power
   - Fuel tanks for heavy equipment and operational vehicles

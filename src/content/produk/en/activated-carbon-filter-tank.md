@@ -10,8 +10,8 @@ urutan: 4
 ringkasan: "An activated carbon filter tank is a vessel filled with activated carbon media that adsorbs odor, taste, color, and chlorine from water. Multitangki builds each one to your request, from size and material to piping, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made activated carbon filter tanks to remove odor, color, and chlorine from water. Built in Bogor and Tangerang, delivered anywhere in Indonesia."
 gambar:
-  - src: ../../../assets/produk/activated-carbon-filter-tank/placeholder.svg
-    alt: "Illustration of a vertical activated carbon filter column with pipes and valves on the front"
+  - src: ../../../assets/produk/activated-carbon-filter-tank/utama.jpg
+    alt: "Stainless steel activated carbon filter tank with stainless pipework, orange-handled valves, a pressure gauge, and a manhole"
 aplikasi:
   - "Removing odor, taste, and color from clean water"
   - "Reducing chlorine before water reaches sensitive equipment"

@@ -10,8 +10,8 @@ urutan: 4
 ringkasan: "Tangki filter karbon aktif adalah bejana berisi media karbon aktif untuk menyerap bau, rasa, warna, dan klorin dari air. Multitangki membuatnya sesuai pesanan Anda, mulai dari ukuran, material, hingga perpipaan, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki filter karbon aktif custom untuk menyerap bau, warna, dan klorin dari air. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
-  - src: ../../../assets/produk/activated-carbon-filter-tank/placeholder.svg
-    alt: "Ilustrasi tangki filter karbon aktif berbentuk kolom vertikal dengan pipa dan katup di bagian depan"
+  - src: ../../../assets/produk/activated-carbon-filter-tank/utama.jpg
+    alt: "Tangki filter karbon aktif dari stainless steel dengan perpipaan stainless, katup bertuas oranye, pressure gauge, dan manhole"
 aplikasi:
   - "Menghilangkan bau, rasa, dan warna pada air bersih"
   - "Mengurangi klorin sebelum air masuk ke peralatan yang sensitif"

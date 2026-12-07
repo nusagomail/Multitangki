@@ -10,8 +10,8 @@ urutan: 3
 ringkasan: "A sand filter tank is a filter vessel that removes solid particles and turbidity from water using a sand media bed. Multitangki builds each one to your request, from size and material to piping, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made sand filter tanks for filtering dirty and turbid water. Built in our Bogor and Tangerang workshops and delivered anywhere in Indonesia."
 gambar:
-  - src: ../../../assets/produk/sand-filter-tank/placeholder.svg
-    alt: "Illustration of a vertical sand filter column with media layers and inlet and outlet pipes"
+  - src: ../../../assets/produk/sand-filter-tank/utama.jpg
+    alt: "Blue vertical sand filter tank with gray pipework, orange-handled valves, a pressure gauge, and a manhole"
 aplikasi:
   - "First-stage filtration of well water or raw water before further treatment"
   - "Removing particles and turbidity in clean water systems"

@@ -9,8 +9,8 @@ urutan: 2
 ringkasan: "An air receiver tank stores compressed air from a compressor so pneumatic equipment gets a steadier supply. Multitangki builds each one to your request, from capacity, position, and material to fittings, and delivers anywhere in Indonesia."
 deskripsiMeta: "Custom-made air receiver tanks for compressors and pneumatic systems. Built in our Bogor and Tangerang workshops and delivered anywhere in Indonesia."
 gambar:
-  - src: ../../../assets/produk/air-receiver-tank/placeholder.svg
-    alt: "Illustration of a vertical air receiver tank with dished heads, support legs, and a pipe on the side"
+  - src: ../../../assets/produk/air-receiver-tank/utama.jpg
+    alt: "Blue vertical air receiver tank with a safety valve, pressure gauge, manhole, and a drain valve at the bottom"
 aplikasi:
   - "Air buffer downstream of a compressor to smooth out pressure swings"
   - "Reserve air for pneumatic tools and machinery in factories and workshops"

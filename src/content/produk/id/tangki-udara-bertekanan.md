@@ -9,8 +9,8 @@ urutan: 2
 ringkasan: "Tangki udara bertekanan (air receiver) menampung udara dari kompresor agar suplai ke peralatan pneumatik lebih stabil. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, posisi, material, hingga kelengkapan, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki udara bertekanan (air receiver) custom untuk kompresor dan sistem pneumatik. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
-  - src: ../../../assets/produk/air-receiver-tank/placeholder.svg
-    alt: "Ilustrasi tangki udara bertekanan vertikal dengan kepala cembung, kaki penyangga, dan pipa di sisi tangki"
+  - src: ../../../assets/produk/air-receiver-tank/utama.jpg
+    alt: "Tangki udara bertekanan vertikal berwarna biru dengan safety valve, pressure gauge, manhole, dan drain valve di bagian bawah"
 aplikasi:
   - "Penampung udara di belakang kompresor untuk meredam fluktuasi tekanan"
   - "Cadangan udara bagi peralatan pneumatik di pabrik dan bengkel"
