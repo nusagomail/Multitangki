@@ -11,7 +11,7 @@ file produk di `src/content/produk/` (tidak tampil di situs).
 - [ ] "Workshop kami di Bogor dan Tangerang": benar workshop milik sendiri di kedua kota?
 - [ ] Spesifikasi dan perkembangan pesanan "dibahas langsung dengan tim kami": benar?
 - [ ] Teks keselamatan tangki bertekanan bersifat umum ("peraturan keselamatan kerja ... pihak berwenang/berkompeten"), tanpa menyebut peraturan tertentu: sudah sesuai?
-- [ ] Halaman Kebijakan Privasi menulis bahwa situs "dapat memakai Cloudflare Web Analytics": apakah akan diaktifkan? Bila tidak, teks perlu diubah.
+- [x] Cloudflare Web Analytics: **diaktifkan** (dijawab pemilik). Token dipasang sebagai variabel build `CF_ANALYTICS_TOKEN` di Cloudflare; teks Kebijakan Privasi sudah diperbarui.
 
 ## Per produk
 
