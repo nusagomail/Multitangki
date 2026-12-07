@@ -20,6 +20,18 @@ export const en: Dict = {
     readMore: 'Read More',
     call: 'Call',
   },
+  content: {
+    playVideo: 'Play video',
+    videoTitle: 'Video',
+    toc: 'Table of Contents',
+    pagination: 'Page navigation',
+    prev: 'Previous',
+    next: 'Next',
+    page: 'Page',
+    ctaTitle: 'Need a tank built to your requirements?',
+    ctaText: 'Tell us what you need on WhatsApp. Our team will help you settle on the right design.',
+    ctaTextProduct: 'Tell us what you need for {product} on WhatsApp. Our team is ready to help.',
+  },
   theme: {
     light: 'Light mode',
     dark: 'Dark mode',

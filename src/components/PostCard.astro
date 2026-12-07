@@ -1,0 +1,28 @@
+---
+import Img from './Img.astro';
+import type { Locale } from '../i18n/ui';
+import { blogPath } from '../i18n/routes';
+import { postSlug, type PostEntry } from '../lib/content';
+
+interface Props { post: PostEntry; locale: Locale }
+const { post, locale } = Astro.props;
+const { data } = post;
+const href = blogPath(postSlug(post), locale);
+const date = new Intl.DateTimeFormat(locale === 'id' ? 'id-ID' : 'en-US', { dateStyle: 'long' }).format(data.terbit);
+---
+<article class="group flex flex-col overflow-hidden rounded-xl border border-border bg-surface">
+  <a href={href} class="block aspect-video overflow-hidden bg-surface-2" tabindex="-1" aria-hidden="true">
+    <Img
+      src={data.sampul}
+      alt=""
+      widths={[320, 480, 640]}
+      sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
+      class="size-full object-cover transition-transform duration-300 group-hover:scale-105"
+    />
+  </a>
+  <div class="flex flex-1 flex-col p-5">
+    <time datetime={data.terbit.toISOString()} class="text-xs font-semibold uppercase tracking-wide text-muted">{date}</time>
+    <h3 class="mt-2 text-lg font-bold"><a href={href} class="hover:text-accent-text">{data.judul}</a></h3>
+    <p class="mt-2 text-sm leading-relaxed text-muted">{data.deskripsi}</p>
+  </div>
+</article>

@@ -18,6 +18,18 @@ export const id = {
     readMore: 'Baca Selengkapnya',
     call: 'Telepon',
   },
+  content: {
+    playVideo: 'Putar video',
+    videoTitle: 'Video',
+    toc: 'Daftar Isi',
+    pagination: 'Navigasi halaman',
+    prev: 'Sebelumnya',
+    next: 'Berikutnya',
+    page: 'Halaman',
+    ctaTitle: 'Butuh tangki sesuai kebutuhan Anda?',
+    ctaText: 'Ceritakan kebutuhan Anda lewat WhatsApp. Tim kami siap membantu menentukan rancangan yang sesuai.',
+    ctaTextProduct: 'Ceritakan kebutuhan Anda untuk {product} lewat WhatsApp. Tim kami siap membantu.',
+  },
   theme: {
     light: 'Mode terang',
     dark: 'Mode gelap',
