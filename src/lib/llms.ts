@@ -46,13 +46,13 @@ const labels: Record<Locale, { uses: string; custom: string; faq: string; intro:
     uses: 'Kegunaan',
     custom: 'Yang bisa disesuaikan',
     faq: 'Pertanyaan umum',
-    intro: 'Tangki industri custom, dibuat sesuai pesanan. Workshop di Bogor dan Tangerang, pengiriman ke seluruh Indonesia.',
+    intro: `Tangki industri custom, dibuat sesuai pesanan. Workshop di ${bisnis.workshop.join(' dan ')}, pengiriman ke seluruh Indonesia.`,
   },
   en: {
     uses: 'Uses',
     custom: 'What can be customized',
     faq: 'FAQ',
-    intro: 'Custom industrial tanks, made to order. Workshops in Bogor and Tangerang, delivery across Indonesia.',
+    intro: `Custom industrial tanks, made to order. Workshops in ${bisnis.workshop.join(' and ')}, delivery across Indonesia.`,
   },
 };
 

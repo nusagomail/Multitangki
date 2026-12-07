@@ -1,11 +1,11 @@
-// Generates raster icons + copies favicon.svg into the build output.
+// Generates raster icons from public/favicon.svg (Astro copies the SVG itself) into the build output.
 // Usage: node scripts/gen-icons.mjs [outDir=dist]
 import sharp from 'sharp';
-import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const outDir = resolve(process.argv[2] ?? 'dist');
-const fav = readFileSync('src/assets/brand/favicon.svg');
+const fav = readFileSync('public/favicon.svg');
 const og = readFileSync('src/assets/brand/og.svg');
 mkdirSync(outDir, { recursive: true });
 
@@ -30,5 +30,4 @@ writeFileSync(join(outDir, 'apple-touch-icon.png'), await png(fav, 180));
 writeFileSync(join(outDir, 'icon-192.png'), await png(fav, 192));
 writeFileSync(join(outDir, 'icon-512.png'), await png(fav, 512));
 await sharp(og, { density: 192 }).resize(1200, 630).png().toFile(join(outDir, 'og-default.png'));
-copyFileSync('src/assets/brand/favicon.svg', join(outDir, 'favicon.svg'));
 console.log(`gen-icons: wrote icons to ${outDir}`);

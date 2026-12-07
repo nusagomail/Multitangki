@@ -1,7 +1,8 @@
 import { describe, it, expect } from 'vitest';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, posix } from 'node:path';
+import { gzipSync } from 'node:zlib';
 import { listHtml, loadHtml, readDist } from './helpers';
 
 const PREVIEW = 'dist-preview';
@@ -32,13 +33,28 @@ describe('production build', () => {
       expect(m?.getAttribute('content') ?? '', f).not.toContain('noindex');
     }
   });
+  it('404 page stays noindex in production', () => {
+    const m = loadHtml('404.html', PROD).querySelector('meta[name=robots]');
+    expect(m?.getAttribute('content')).toContain('noindex');
+  });
   it('sitemap has hreflang alternates and omits 404', () => {
     expect(existsSync(join(process.cwd(), PROD, 'sitemap-index.xml'))).toBe(true);
     const sm = readDist('sitemap-0.xml', PROD);
-    expect(sm).toContain('xhtml:link');
-    expect(sm).toContain('hreflang="id-ID"');
-    expect(sm).toContain('hreflang="en-US"');
     expect(sm).not.toContain('/404');
+    const entry = (loc: string) => {
+      const m = sm.match(new RegExp(`<url><loc>${loc.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}</loc>[\\s\\S]*?</url>`));
+      expect(m, loc).not.toBeNull();
+      return m![0];
+    };
+    const solar = entry('https://multitangki.com/produk/tangki-solar/');
+    expect(solar).toContain('<xhtml:link rel="alternate" hreflang="en" href="https://multitangki.com/en/products/fuel-tank/"/>');
+    expect(solar).toContain('<xhtml:link rel="alternate" hreflang="x-default" href="https://multitangki.com/produk/tangki-solar/"/>');
+    expect(entry('https://multitangki.com/en/privacy-policy/')).toContain(
+      'hreflang="id" href="https://multitangki.com/kebijakan-privasi/"',
+    );
+    expect(entry('https://multitangki.com/blog/perawatan-air-receiver-tank/')).toContain(
+      'hreflang="en" href="https://multitangki.com/en/blog/air-receiver-tank-maintenance/"',
+    );
   });
   it('emits llms and icon files', () => {
     for (const f of ['llms.txt', 'llms-full.txt', 'en/llms-full.txt', 'favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'og-default.png', 'site.webmanifest']) {
@@ -62,7 +78,7 @@ describe.each([PREVIEW, PROD])('CSP consistency (%s)', (folder) => {
       const scripts = loadHtml(f, folder).querySelectorAll('script');
       for (const s of scripts) {
         if (s.getAttribute('src') || s.getAttribute('type') === 'application/ld+json') continue;
-        const hash = createHash('sha256').update(s.text).digest('base64');
+        const hash = createHash('sha256').update(s.rawText).digest('base64');
         expect(h, `${f} ${hash}`).toContain(`'sha256-${hash}'`);
       }
     }
@@ -77,8 +93,44 @@ describe.each([PREVIEW, PROD])('CSP consistency (%s)', (folder) => {
   it('has no unsafe-inline', () => {
     expect(headers()).not.toContain('unsafe-inline');
   });
-  it('immutable cache patterns match emitted font/css files', () => {
+  it('cache rules: hashed /_astro/* assets immutable, everything else must-revalidate', () => {
     const html = readDist('index.html', folder);
     expect(html).toMatch(/\/_astro\/[^"]+\.css/);
+    const rules = Object.fromEntries(
+      headers()
+        .trim()
+        .split(/\n\s*\n/)
+        .map((block) => {
+          const [path, ...lines] = block.split('\n');
+          return [path!.trim(), lines.map((l) => l.trim())];
+        }),
+    );
+    expect(rules['/_astro/*']).toEqual(['! Cache-Control', 'Cache-Control: public, max-age=31536000, immutable']);
+    expect(rules['/*']).toContain('Cache-Control: public, max-age=0, must-revalidate');
+  });
+});
+
+describe.each([PREVIEW, PROD])('JS budget (%s)', (folder) => {
+  it('each page ships < 15 KB gzip of JavaScript (scripts, their imports and inline code)', () => {
+    const gz = (code: string) => gzipSync(code, { level: 9 }).length;
+    for (const f of listHtml(folder)) {
+      const html = readDist(f, folder);
+      const seen = new Set<string>();
+      let total = 0;
+      const visit = (src: string) => {
+        if (seen.has(src)) return;
+        seen.add(src);
+        const code = readDist(src.replace(/^\//, ''), folder);
+        total += gz(code);
+        for (const m of code.matchAll(/(?:import|from)\s*\(?\s*["']([^"']+\.js)["']/g)) visit(posix.join(posix.dirname(src), m[1]!));
+      };
+      for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)) {
+        const src = /\ssrc="([^"]+)"/.exec(m[1]!)?.[1];
+        if (src) visit(src);
+        else if (!/ld\+json/.test(m[1]!)) total += gz(m[2]!);
+      }
+      for (const m of html.matchAll(/<link[^>]+rel="modulepreload"[^>]+href="([^"]+)"/g)) visit(m[1]!);
+      expect(total, f).toBeLessThan(15 * 1024);
+    }
   });
 });

@@ -25,6 +25,8 @@ export const slugId: Record<ProdukKey, string> = {
   'wastewater-treatment-tank': 'tangki-pengolahan-air-limbah',
 };
 
+export const POSTS_PER_PAGE = 9;
+
 export const localeOf = (entryId: string): Locale => {
   const prefix = entryId.split('/')[0];
   const found = locales.find((l) => l === prefix);

@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { Locale } from '../i18n/ui';
 import { locales } from '../i18n/ui';
 import { blogPath, productPath, type Alternates } from '../i18n/routes';
-import { checkPairs, localeOf, slugId, type ProdukKey } from './content-pure';
+import { checkPairs, localeOf, POSTS_PER_PAGE, slugId, type ProdukKey } from './content-pure';
 
 export * from './content-pure';
 
@@ -24,8 +24,6 @@ export async function getPosts(locale: Locale): Promise<PostEntry[]> {
   const all = await getCollection('blog', (e) => localeOf(e.id) === locale && (import.meta.env.DEV || !e.data.draft));
   return all.sort((a, b) => b.data.terbit.valueOf() - a.data.terbit.valueOf());
 }
-
-export const POSTS_PER_PAGE = 9;
 
 /** Number of blog index pages for a locale (at least 1). */
 export async function blogPageCount(locale: Locale): Promise<number> {

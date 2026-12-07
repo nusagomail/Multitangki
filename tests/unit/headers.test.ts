@@ -31,6 +31,18 @@ describe('buildHeaders', () => {
   });
 });
 
+describe('CSP (exact)', () => {
+  it('matches the full policy string', () => {
+    const h = buildHeaders({ indexable: true, scriptHashes: ["'sha256-AAA='"], analytics: false });
+    expect(h).toContain(
+      "Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-AAA='; style-src 'self'; " +
+        "img-src 'self' data: https://i.ytimg.com; font-src 'self'; frame-src https://www.youtube-nocookie.com; " +
+        "connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'; object-src 'none'; " +
+        'upgrade-insecure-requests\n',
+    );
+  });
+});
+
 describe('hashInlineScripts', () => {
   it('hashes inline non-ld+json scripts, dedupes, ignores src scripts', () => {
     const html = `<script>a()</script><script src="/x.js"></script><script type="application/ld+json">{}</script><script>a()</script><script type="module">b()</script>`;
