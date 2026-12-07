@@ -1,0 +1,208 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import Gallery from '../components/Gallery.astro';
+import YouTube from '../components/YouTube.astro';
+import Faq from '../components/Faq.astro';
+import Cta from '../components/Cta.astro';
+import ProductCard from '../components/ProductCard.astro';
+import PostCard from '../components/PostCard.astro';
+import WaButton from '../components/WaButton.astro';
+import { t, type Locale } from '../i18n/ui';
+import { pagePath, productPath } from '../i18n/routes';
+import { getPosts, getProdukByKey, produkAlternates, type ProdukEntry } from '../lib/content';
+import { breadcrumbJsonLd, faqJsonLd, productJsonLd } from '../lib/jsonld';
+import { getSiteUrl } from '../lib/site';
+
+interface Props { entry: ProdukEntry; locale: Locale }
+const { entry, locale } = Astro.props;
+const { data } = entry;
+const d = t(locale);
+const { Content } = await render(entry);
+
+const copy = {
+  id: {
+    title: (n: string, a: string) => `${n} (${a}) Custom | Multitangki`,
+    ask: (p: string) => `Tanya ${p} via WhatsApp`,
+    facts: ['Dibuat sesuai pesanan', 'Workshop Bogor & Tangerang', 'Kirim ke seluruh Indonesia'],
+    customNote: 'Semua poin di bawah ditentukan sesuai kebutuhan Anda, tanpa ukuran baku.',
+    prepareNote: 'Informasi ini membantu kami menyiapkan rancangan dan penawaran lebih cepat saat Anda chat di WhatsApp.',
+    order: [
+      { title: 'Konsultasi', text: 'Ceritakan kebutuhan Anda lewat WhatsApp.' },
+      { title: 'Penawaran', text: 'Kami susun spesifikasi dan penawaran sesuai kebutuhan.' },
+      { title: 'Fabrikasi', text: 'Tangki dibuat di workshop kami di Bogor atau Tangerang.' },
+      { title: 'Pengiriman', text: 'Tangki dikirim ke lokasi Anda di seluruh Indonesia.' },
+    ],
+  },
+  en: {
+    title: (n: string, _a: string) => `Custom ${n} | Multitangki`,
+    ask: (p: string) => `Ask about ${p} on WhatsApp`,
+    facts: ['Built to order', 'Bogor & Tangerang workshops', 'Delivery across Indonesia'],
+    customNote: 'Everything below is set to your requirements, with no fixed sizes.',
+    prepareNote: 'Having this ready helps us prepare a design and quote faster when you chat with us on WhatsApp.',
+    order: [
+      { title: 'Consultation', text: 'Tell us what you need on WhatsApp.' },
+      { title: 'Quotation', text: 'We put together a specification and quote for your needs.' },
+      { title: 'Fabrication', text: 'The tank is built in our workshop in Bogor or Tangerang.' },
+      { title: 'Delivery', text: 'The tank is delivered to your site anywhere in Indonesia.' },
+    ],
+  },
+}[locale];
+
+const fullName = `${data.nama} (${data.namaAlternatif})`;
+const productName = locale === 'id' ? fullName : data.nama;
+const path = productPath(data.slug, locale);
+const site = getSiteUrl();
+const crumbs = [
+  { name: d.nav.home, path: pagePath('home', locale) },
+  { name: d.nav.products, path: pagePath('products', locale) },
+  { name: data.nama, path },
+];
+
+const related = (
+  await Promise.all(data.terkait.map((k) => getProdukByKey(k, locale)))
+).filter((p): p is ProdukEntry => Boolean(p));
+const relatedPosts = (await getPosts(locale))
+  .filter((p) => p.data.produkTerkait.includes(data.kunci))
+  .slice(0, 3);
+
+const jsonld = [
+  productJsonLd(site, {
+    nama: fullName,
+    ringkasan: data.ringkasan,
+    path,
+    gambar: data.gambar.map((g) => g.src.src),
+    locale,
+  }),
+  breadcrumbJsonLd(site, crumbs),
+  faqJsonLd(data.faq),
+];
+const h2 = 'text-2xl font-extrabold leading-tight';
+const check = 'M5 12.5l4.5 4.5L19 7.5';
+---
+<BaseLayout
+  title={copy.title(data.nama, data.namaAlternatif)}
+  description={data.deskripsiMeta}
+  locale={locale}
+  path={path}
+  alternates={produkAlternates(data.kunci)}
+  image={data.gambar[0].src.format === 'svg' ? undefined : data.gambar[0].src.src}
+  jsonld={jsonld}
+>
+  <section class="blueprint border-b border-border">
+    <div class="container-site py-8 sm:py-12">
+      <Breadcrumb items={crumbs} locale={locale} />
+      <div class="mt-8 grid items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
+        <div>
+          <p class="eyebrow text-accent-text">{d.nav.products}</p>
+          <h1 class="mt-3 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">{fullName}</h1>
+          <p class="mt-5 text-lg leading-relaxed text-muted">{data.ringkasan}</p>
+          <WaButton locale={locale} productName={productName} label={copy.ask(productName)} class="mt-8 h-auto whitespace-normal text-left" />
+          <ul class="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+            {copy.facts.map((f) => (
+              <li class="flex items-center gap-2">
+                <svg class="size-4 text-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={check} /></svg>
+                {f}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <Gallery images={data.gambar} priority />
+      </div>
+    </div>
+  </section>
+
+  <div class="container-site grid gap-14 py-14 sm:py-16">
+    <div class="grid gap-6 lg:grid-cols-2">
+      <section aria-labelledby="kegunaan" class="rounded-(--radius-card) border border-border bg-surface p-6 sm:p-8">
+        <h2 id="kegunaan" class={h2}>{d.product.uses}</h2>
+        <ul class="mt-5 space-y-3">
+          {data.aplikasi.map((a) => (
+            <li class="flex gap-3 leading-relaxed">
+              <span class="mt-2.5 size-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true"></span>
+              <span>{a}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section aria-labelledby="sesuaikan" class="rounded-(--radius-card) border border-border bg-surface p-6 sm:p-8">
+        <h2 id="sesuaikan" class={h2}>{d.product.customizable}</h2>
+        <p class="mt-2 text-sm text-muted">{copy.customNote}</p>
+        <ul class="mt-5 space-y-3">
+          {data.bisaDisesuaikan.map((a) => (
+            <li class="flex gap-3 leading-relaxed">
+              <svg class="mt-1 size-4 shrink-0 text-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={check} /></svg>
+              <span>{a}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-[1fr_22rem]">
+      <div class="prose-mt"><Content /></div>
+      <aside aria-labelledby="siapkan" class="blueprint blueprint-panel self-start rounded-(--radius-card) bg-panel p-6 text-panel-text sm:p-8">
+        <h2 id="siapkan" class="text-xl font-extrabold leading-tight">{d.product.prepare}</h2>
+        <p class="mt-2 text-sm text-panel-muted">{copy.prepareNote}</p>
+        <ol class="mt-5 space-y-3 text-sm">
+          {data.infoKonsultasi.map((a, i) => (
+            <li class="flex gap-3 leading-relaxed">
+              <span class="font-mono text-xs font-bold text-accent">{String(i + 1).padStart(2, '0')}</span>
+              <span>{a}</span>
+            </li>
+          ))}
+        </ol>
+        <WaButton locale={locale} productName={productName} class="mt-6 w-full" />
+      </aside>
+    </div>
+
+    <section aria-labelledby="alur">
+      <h2 id="alur" class={h2}>{d.product.orderFlow}</h2>
+      <ol class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {copy.order.map((s, i) => (
+          <li class="rounded-(--radius-card) border border-border bg-surface p-5">
+            <span class="grid size-9 place-items-center rounded-full bg-accent font-mono text-sm font-bold text-on-accent">{i + 1}</span>
+            <h3 class="mt-4 font-bold">{s.title}</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-muted">{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {data.youtube && (
+      <section aria-labelledby="video">
+        <h2 id="video" class={h2}>{d.content.videoTitle}</h2>
+        <div class="mt-6 max-w-3xl">
+          <YouTube id={data.youtube} title={fullName} locale={locale} />
+        </div>
+      </section>
+    )}
+
+    <section aria-labelledby="faq" class="grid gap-8 lg:grid-cols-[1fr_1.6fr]">
+      <h2 id="faq" class={h2}>{d.product.faq}</h2>
+      <Faq items={data.faq} />
+    </section>
+
+    {related.length > 0 && (
+      <section aria-labelledby="terkait">
+        <h2 id="terkait" class={h2}>{d.product.relatedProducts}</h2>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {related.map((p) => <li class="grid"><ProductCard entry={p} locale={locale} /></li>)}
+        </ul>
+      </section>
+    )}
+
+    {relatedPosts.length > 0 && (
+      <section aria-labelledby="artikel">
+        <h2 id="artikel" class={h2}>{d.product.relatedArticles}</h2>
+        <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {relatedPosts.map((p) => <li class="grid"><PostCard post={p} locale={locale} /></li>)}
+        </ul>
+      </section>
+    )}
+
+    <Cta locale={locale} productName={productName} />
+  </div>
+</BaseLayout>

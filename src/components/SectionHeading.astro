@@ -1,0 +1,11 @@
+---
+/** Eyebrow + h2 + optional lead, used to open page sections consistently. */
+interface Props { eyebrow?: string; title: string; lead?: string; id?: string; class?: string }
+const { eyebrow, title, lead, id, class: className = '' } = Astro.props;
+---
+<div class:list={['max-w-2xl', className]}>
+  {eyebrow && <p class="eyebrow text-accent-text">{eyebrow}</p>}
+  <h2 id={id} class:list={['text-2xl font-extrabold leading-tight sm:text-3xl', eyebrow && 'mt-3']}>{title}</h2>
+  {lead && <p class="mt-3 leading-relaxed text-muted">{lead}</p>}
+  <slot />
+</div>

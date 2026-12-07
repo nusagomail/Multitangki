@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import WaButton from '../components/WaButton.astro';
+import { t, type Locale } from '../i18n/ui';
+import { pagePath } from '../i18n/routes';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+import { getSiteUrl } from '../lib/site';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+
+const copy = {
+  id: {
+    title: 'Kebijakan Privasi | Multitangki',
+    description:
+      'Kebijakan privasi situs Multitangki: tanpa cookie, tanpa formulir, analitik tanpa cookie, dan cara kami menangani pesan WhatsApp Anda.',
+    h1: 'Kebijakan Privasi',
+    updated: 'Terakhir diperbarui: 7 Desember 2026',
+    sections: [
+      { title: 'Ringkasan', text: 'Situs ini dibuat sesederhana mungkin dari sisi data. Kami tidak memakai cookie, tidak memiliki formulir, dan tidak meminta Anda membuat akun.' },
+      { title: 'Cookie', text: 'Situs ini tidak memasang cookie. Pilihan tema terang atau gelap hanya disimpan di penyimpanan lokal browser Anda dan tidak dikirim ke kami.' },
+      { title: 'Analitik', text: 'Kami dapat memakai Cloudflare Web Analytics untuk melihat statistik kunjungan secara agregat, misalnya jumlah pengunjung per halaman. Layanan ini tidak memakai cookie dan tidak dipakai untuk mengenali Anda secara pribadi.' },
+      { title: 'Menghubungi kami lewat WhatsApp', text: 'Saat Anda menekan tombol WhatsApp, Anda berpindah ke WhatsApp. Pesan yang Anda kirim diproses oleh WhatsApp (Meta) sesuai kebijakan privasi mereka, dan kami hanya memakai isi pesan serta nomor Anda untuk menjawab pertanyaan dan menyiapkan penawaran.' },
+      { title: 'Pertanyaan', text: 'Jika ada pertanyaan tentang kebijakan ini, silakan hubungi kami lewat WhatsApp.' },
+    ],
+  },
+  en: {
+    title: 'Privacy Policy | Multitangki',
+    description:
+      'Multitangki website privacy policy: no cookies, no forms, cookieless analytics, and how we handle your WhatsApp messages.',
+    h1: 'Privacy Policy',
+    updated: 'Last updated: 7 December 2026',
+    sections: [
+      { title: 'Summary', text: 'This website is kept as simple as possible when it comes to data. We do not use cookies, we have no forms, and you never need to create an account.' },
+      { title: 'Cookies', text: 'This website does not set cookies. Your light or dark theme choice is stored only in your browser’s local storage and is never sent to us.' },
+      { title: 'Analytics', text: 'We may use Cloudflare Web Analytics to see aggregate visit statistics, such as the number of visitors per page. This service does not use cookies and is not used to identify you personally.' },
+      { title: 'Contacting us on WhatsApp', text: 'When you press a WhatsApp button, you leave this site for WhatsApp. Messages you send are processed by WhatsApp (Meta) under their privacy policy, and we only use your message and number to answer your questions and prepare a quote.' },
+      { title: 'Questions', text: 'If you have any questions about this policy, please contact us on WhatsApp.' },
+    ],
+  },
+}[locale];
+
+const path = pagePath('privacy', locale);
+const crumbs = [
+  { name: d.nav.home, path: pagePath('home', locale) },
+  { name: d.nav.privacy, path },
+];
+---
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  locale={locale}
+  path={path}
+  alternates={{ id: pagePath('privacy', 'id'), en: pagePath('privacy', 'en') }}
+  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs)]}
+>
+  <PageHeader crumbs={crumbs} locale={locale} title={copy.h1}>
+    <p class="mt-4 text-sm text-muted">{copy.updated}</p>
+  </PageHeader>
+
+  <div class="container-site py-12 sm:py-16">
+    <div class="prose-mt">
+      {copy.sections.map((s) => (
+        <>
+          <h2>{s.title}</h2>
+          <p>{s.text}</p>
+        </>
+      ))}
+    </div>
+    <WaButton locale={locale} class="mt-8" />
+  </div>
+</BaseLayout>

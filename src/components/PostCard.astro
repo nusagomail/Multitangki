@@ -8,7 +8,7 @@ interface Props { post: PostEntry; locale: Locale }
 const { post, locale } = Astro.props;
 const { data } = post;
 const href = blogPath(postSlug(post), locale);
-const date = new Intl.DateTimeFormat(locale === 'id' ? 'id-ID' : 'en-US', { dateStyle: 'long' }).format(data.terbit);
+const date = new Intl.DateTimeFormat(locale === 'id' ? 'id-ID' : 'en-US', { dateStyle: 'long', timeZone: 'UTC' }).format(data.terbit);
 ---
 <article class="group flex flex-col overflow-hidden rounded-xl border border-border bg-surface">
   <a href={href} class="block aspect-video overflow-hidden bg-surface-2" tabindex="-1" aria-hidden="true">

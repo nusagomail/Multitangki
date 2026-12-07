@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Wastewater treatment tank with baffled chambers">
+  <rect width="1200" height="800" fill="#f1f5f9"/>
+  <g fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M220 280h760v340H220z" fill="#e2e8f0"/>
+    <path d="M410 280v260M600 360v260M790 280v260"/>
+    <path d="M220 340h760" stroke="#94a3b8" stroke-dasharray="20 14"/>
+    <path d="M300 220v60M500 220v60M700 220v60M890 220v60M280 220h40M480 220h40M680 220h40M870 220h40"/>
+    <path d="M220 330h-100M980 380h100"/>
+    <path d="M300 460l40 40M480 520l40-40M680 460l40 40M860 520l40-40" stroke="#94a3b8"/>
+    <path d="M180 620h840"/>
+  </g>
+</svg>

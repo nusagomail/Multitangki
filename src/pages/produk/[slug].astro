@@ -1,0 +1,14 @@
+---
+import ProductView from '../../views/ProductView.astro';
+import { assertContentValid, getProduk, type ProdukEntry } from '../../lib/content';
+
+export async function getStaticPaths() {
+  await assertContentValid();
+  const entries = await getProduk('id');
+  return entries.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}
+
+interface Props { entry: ProdukEntry }
+const { entry } = Astro.props;
+---
+<ProductView entry={entry} locale="id" />

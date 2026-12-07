@@ -35,7 +35,7 @@ const ld = jsonld.map((o) => JSON.stringify(o).replace(/</g, '\\u003c'));
 ---
 <title>{title}</title>
 <meta name="description" content={description} />
-<link rel="canonical" href={canonical} />
+{!noindex && <link rel="canonical" href={canonical} />}
 {hreflangs.map((h) => <link rel="alternate" hreflang={h.lang} href={h.href} />)}
 {xDefault && <link rel="alternate" hreflang="x-default" href={xDefault} />}
 {robots && <meta name="robots" content="noindex, nofollow" />}

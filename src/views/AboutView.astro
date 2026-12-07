@@ -1,0 +1,119 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Cta from '../components/Cta.astro';
+import { t, type Locale } from '../i18n/ui';
+import { pagePath } from '../i18n/routes';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+import { getSiteUrl } from '../lib/site';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+
+const copy = {
+  id: {
+    title: 'Tentang Kami | Multitangki',
+    description:
+      'Multitangki adalah fabrikator tangki custom dengan workshop di Bogor dan Tangerang. Kami membuat tangki sesuai pesanan dan melayani seluruh Indonesia.',
+    eyebrow: 'Profil',
+    h1: 'Tentang Multitangki',
+    lead: 'Multitangki adalah fabrikator tangki custom. Kami membuat tangki untuk kebutuhan industri, bangunan, dan pengolahan air, sesuai spesifikasi yang Anda butuhkan.',
+    sections: [
+      {
+        title: 'Fabrikasi custom',
+        text: 'Kami tidak menjual tangki ukuran baku. Setiap pesanan dimulai dari kebutuhan Anda: fungsi tangki, kapasitas, ruang pemasangan, material, dan aksesori. Dari situ kami bantu menyusun spesifikasi, lalu tangki dibuat sesuai rancangan yang disepakati.',
+      },
+      {
+        title: 'Workshop Bogor dan Tangerang',
+        text: 'Fabrikasi dikerjakan di workshop kami sendiri di Bogor dan Tangerang. Dengan begitu, proses pembuatan bisa kami awasi langsung dari awal sampai tangki siap dikirim.',
+      },
+      {
+        title: 'Melayani seluruh Indonesia',
+        text: 'Walaupun workshop kami ada di Bogor dan Tangerang, kami menerima pesanan dari seluruh Indonesia. Lokasi dan jadwal pengiriman dibahas sejak awal konsultasi.',
+      },
+    ],
+    commitTitle: 'Komitmen kami',
+    commits: [
+      { title: 'Mendengarkan kebutuhan', text: 'Rancangan tangki disusun dari kebutuhan Anda di lapangan, bukan dari katalog ukuran.' },
+      { title: 'Komunikasi yang jelas', text: 'Spesifikasi, penawaran, dan jadwal dibicarakan terbuka sebelum fabrikasi dimulai.' },
+      { title: 'Pengerjaan yang teliti', text: 'Tangki diperiksa sebelum meninggalkan workshop.' },
+      { title: 'Mudah dihubungi', text: 'Konsultasi cukup lewat WhatsApp atau telepon pada jam operasional.' },
+    ],
+  },
+  en: {
+    title: 'About Us | Multitangki',
+    description:
+      'Multitangki is a custom tank fabricator with workshops in Bogor and Tangerang. We build tanks to order and serve customers across Indonesia.',
+    eyebrow: 'Profile',
+    h1: 'About Multitangki',
+    lead: 'Multitangki is a custom tank fabricator. We build tanks for industry, buildings, and water treatment, to the specification you need.',
+    sections: [
+      {
+        title: 'Custom fabrication',
+        text: 'We do not sell fixed-size tanks. Every order starts from your requirements: the tank’s purpose, capacity, installation space, material, and accessories. We help you put together a specification, then build the tank to the agreed design.',
+      },
+      {
+        title: 'Bogor and Tangerang workshops',
+        text: 'Fabrication is done in our own workshops in Bogor and Tangerang, so we can oversee the build directly from start until the tank is ready to ship.',
+      },
+      {
+        title: 'Serving all of Indonesia',
+        text: 'Although our workshops are in Bogor and Tangerang, we take orders from anywhere in Indonesia. Delivery location and schedule are discussed from the first consultation.',
+      },
+    ],
+    commitTitle: 'Our commitment',
+    commits: [
+      { title: 'Listening first', text: 'Tank designs are based on what you need on site, not on a catalogue of sizes.' },
+      { title: 'Clear communication', text: 'Specification, quote, and schedule are discussed openly before fabrication starts.' },
+      { title: 'Careful workmanship', text: 'Tanks are inspected before they leave the workshop.' },
+      { title: 'Easy to reach', text: 'Consultation is simply via WhatsApp or phone during business hours.' },
+    ],
+  },
+}[locale];
+
+const path = pagePath('about', locale);
+const crumbs = [
+  { name: d.nav.home, path: pagePath('home', locale) },
+  { name: d.nav.about, path },
+];
+---
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  locale={locale}
+  path={path}
+  alternates={{ id: pagePath('about', 'id'), en: pagePath('about', 'en') }}
+  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs)]}
+>
+  <PageHeader crumbs={crumbs} locale={locale} eyebrow={copy.eyebrow} title={copy.h1} lead={copy.lead} />
+
+  <div class="container-site grid gap-14 py-14 sm:py-16">
+    <div class="grid gap-5 md:grid-cols-3">
+      {copy.sections.map((s, i) => (
+        <section class="rounded-(--radius-card) border border-border bg-surface p-6 sm:p-7">
+          <span class="font-mono text-xs font-semibold tracking-widest text-accent-text">0{i + 1}</span>
+          <h2 class="mt-3 text-xl font-bold">{s.title}</h2>
+          <p class="mt-3 leading-relaxed text-muted">{s.text}</p>
+        </section>
+      ))}
+    </div>
+
+    <section aria-labelledby="komitmen">
+      <h2 id="komitmen" class="text-2xl font-extrabold leading-tight sm:text-3xl">{copy.commitTitle}</h2>
+      <ul class="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2">
+        {copy.commits.map((c) => (
+          <li class="flex gap-4">
+            <svg class="mt-1 size-5 shrink-0 text-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+            <div>
+              <h3 class="font-bold">{c.title}</h3>
+              <p class="mt-1 leading-relaxed text-muted">{c.text}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <Cta locale={locale} />
+  </div>
+</BaseLayout>

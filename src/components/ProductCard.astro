@@ -5,14 +5,14 @@ import { t } from '../i18n/ui';
 import { productPath } from '../i18n/routes';
 import type { ProdukEntry } from '../lib/content';
 
-interface Props { entry: ProdukEntry; locale: Locale }
-const { entry, locale } = Astro.props;
+interface Props { entry: ProdukEntry; locale: Locale; headingLevel?: 'h2' | 'h3' }
+const { entry, locale, headingLevel: Heading = 'h3' } = Astro.props;
 const { data } = entry;
 const img = data.gambar[0];
 const href = productPath(data.slug, locale);
 ---
-<article class="group flex flex-col overflow-hidden rounded-xl border border-border bg-surface">
-  <a href={href} class="block aspect-[4/3] overflow-hidden bg-surface-2" tabindex="-1" aria-hidden="true">
+<article class="group relative flex flex-col overflow-hidden rounded-(--radius-card) border border-border bg-surface transition-colors focus-within:border-accent-text hover:border-accent-text">
+  <div class="aspect-[3/2] overflow-hidden border-b border-border bg-surface-2">
     <Img
       src={img.src}
       alt=""
@@ -20,14 +20,16 @@ const href = productPath(data.slug, locale);
       sizes="(min-width: 1024px) 24rem, (min-width: 640px) 50vw, 100vw"
       class="size-full object-cover transition-transform duration-300 group-hover:scale-105"
     />
-  </a>
+  </div>
   <div class="flex flex-1 flex-col p-5">
-    <h3 class="text-lg font-bold">
-      <a href={href} class="after:absolute-none hover:text-accent-text">{data.nama}</a>
-    </h3>
-    <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">{data.ringkasan}</p>
-    <a href={href} class="mt-4 text-sm font-bold text-accent-text underline underline-offset-4" aria-label={`${t(locale).buttons.readMore}: ${data.nama}`}>
+    <p class="text-xs font-semibold tracking-wide text-muted">{data.namaAlternatif}</p>
+    <Heading class="mt-1 text-lg font-bold">
+      <a href={href} class="after:absolute after:inset-0 after:content-[''] group-hover:text-accent-text">{data.nama}</a>
+    </Heading>
+    <p class="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-muted">{data.ringkasan}</p>
+    <span class="mt-4 inline-flex items-center gap-1.5 text-sm font-bold text-accent-text" aria-hidden="true">
       {t(locale).buttons.readMore}
-    </a>
+      <svg class="size-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+    </span>
   </div>
 </article>

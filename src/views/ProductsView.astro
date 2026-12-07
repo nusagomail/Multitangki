@@ -1,0 +1,71 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumb from '../components/Breadcrumb.astro';
+import ProductCard from '../components/ProductCard.astro';
+import Cta from '../components/Cta.astro';
+import { t, type Locale } from '../i18n/ui';
+import { pagePath } from '../i18n/routes';
+import { getProduk } from '../lib/content';
+import { breadcrumbJsonLd } from '../lib/jsonld';
+import { getSiteUrl } from '../lib/site';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+
+const copy = {
+  id: {
+    title: 'Produk Tangki Custom | Multitangki',
+    description:
+      'Daftar tangki custom Multitangki: tangki solar, udara bertekanan, filter air, pencampur, penyimpanan, dan pengolahan air limbah. Dibuat sesuai pesanan.',
+    eyebrow: 'Produk',
+    h1: 'Produk Tangki Custom',
+    lead: 'Semua tangki di bawah ini dibuat sesuai pesanan. Pilih jenis tangki untuk melihat kegunaan, hal yang bisa disesuaikan, dan informasi yang perlu disiapkan saat konsultasi.',
+    other: 'Kebutuhan Anda tidak ada di daftar? Ceritakan saja lewat WhatsApp, kami bantu cek apakah tangkinya bisa kami buat.',
+  },
+  en: {
+    title: 'Custom Tank Products | Multitangki',
+    description:
+      'Multitangki custom tanks: fuel, air receiver, water filter, mixing, storage, and wastewater treatment tanks. Every tank is built to order.',
+    eyebrow: 'Products',
+    h1: 'Custom Tank Products',
+    lead: 'Every tank below is built to order. Choose a tank type to see its uses, what can be customized, and what to prepare for your consultation.',
+    other: 'Don’t see what you need? Tell us on WhatsApp and we will check whether we can build it for you.',
+  },
+}[locale];
+
+const produk = await getProduk(locale);
+const path = pagePath('products', locale);
+const crumbs = [
+  { name: d.nav.home, path: pagePath('home', locale) },
+  { name: d.nav.products, path },
+];
+---
+<BaseLayout
+  title={copy.title}
+  description={copy.description}
+  locale={locale}
+  path={path}
+  alternates={{ id: pagePath('products', 'id'), en: pagePath('products', 'en') }}
+  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs)]}
+>
+  <section class="blueprint border-b border-border">
+    <div class="container-site py-10 sm:py-14">
+      <Breadcrumb items={crumbs} locale={locale} />
+      <p class="eyebrow mt-8 text-accent-text">{copy.eyebrow}</p>
+      <h1 class="mt-3 text-3xl font-extrabold leading-tight sm:text-5xl">{copy.h1}</h1>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-muted">{copy.lead}</p>
+    </div>
+  </section>
+
+  <div class="container-site py-12 sm:py-16">
+    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {produk.map((p) => <li class="grid"><ProductCard entry={p} locale={locale} headingLevel="h2" /></li>)}
+    </ul>
+    <p class="mt-10 max-w-2xl text-muted">{copy.other}</p>
+  </div>
+
+  <div class="container-site pb-16 sm:pb-20">
+    <Cta locale={locale} />
+  </div>
+</BaseLayout>

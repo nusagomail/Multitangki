@@ -13,7 +13,7 @@ const { images, priority = false } = Astro.props;
         <Img
           src={img.src}
           alt={img.alt}
-              widths={[480, 800, 1200, 1600]}
+          widths={[480, 800, 1200, 1600]}
           sizes="(min-width: 1216px) 1216px, 100vw"
           loading={first ? 'eager' : 'lazy'}
           fetchpriority={first ? 'high' : 'auto'}
