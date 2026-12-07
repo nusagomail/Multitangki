@@ -1,9 +1,19 @@
 ---
+import Seo from '../components/Seo.astro';
+import { orgJsonLd } from '../lib/jsonld';
+import { getSiteUrl } from '../lib/site';
 ---
 <html lang="id">
   <head>
     <meta charset="utf-8" />
-    <title>Multitangki</title>
+    <Seo
+      title="Multitangki"
+      description="Fabrikator tangki custom."
+      locale="id"
+      path="/"
+      alternates={{ id: '/', en: '/en/' }}
+      jsonld={[orgJsonLd(getSiteUrl(), 'id')]}
+    />
   </head>
   <body>
     <h1>Multitangki</h1>
