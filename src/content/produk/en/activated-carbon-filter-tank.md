@@ -1,6 +1,7 @@
 ---
-# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
-# TODO-KONFIRMASI: media karbon aktif disediakan atau hanya tangki; air minum/food-grade belum diklaim
+# Dikonfirmasi pemilik: material plat besi dan stainless tersedia; tangki diperiksa sebelum dikirim
+# Dikonfirmasi pemilik: media karbon aktif disediakan sesuai permintaan
+# TODO-KONFIRMASI: air minum/food-grade belum diklaim
 kunci: activated-carbon-filter-tank
 slug: activated-carbon-filter-tank
 nama: Activated Carbon Filter Tank
@@ -20,6 +21,7 @@ bisaDisesuaikan:
   - "Diameter, height, and capacity to match flow rate and installation space"
   - "Tank shape and position, vertical or horizontal"
   - "Material, mild steel (carbon steel) or stainless steel, and plate thickness to suit the use"
+  - "Activated carbon media, supplied on request"
   - "Distributor and underdrain system that holds the media and spreads the flow evenly"
   - "Inlet, outlet, and backwash piping with valves"
   - "Manhole, media fill and discharge openings, and a pressure gauge"
@@ -38,8 +40,8 @@ faq:
     jawab: "Press the WhatsApp button on this page and share your requirements, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you prepare the specification."
   - tanya: "How long does it take to build?"
     jawab: "It depends on the specification you request. We discuss the estimated time together during the consultation, once your requirements are clear."
-  - tanya: "Is the activated carbon included?"
-    jawab: "We cover this during the consultation. We can build the tank, and the carbon media inside is chosen to suit your water condition and goal."
+  - tanya: "Can you supply the activated carbon media?"
+    jawab: "Yes, on request. We can supply activated carbon media with the tank, or prepare the tank for media you provide yourself. The type and quantity of media are matched to your water condition and goal."
   - tanya: "Should an activated carbon filter go after a sand filter?"
     jawab: "Usually yes, so the carbon media is not quickly clogged by particles. The exact order depends on your water condition and can be discussed during the consultation."
 terkait:

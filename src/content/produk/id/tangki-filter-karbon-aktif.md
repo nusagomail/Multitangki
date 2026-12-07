@@ -1,6 +1,7 @@
 ---
-# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
-# TODO-KONFIRMASI: media karbon aktif disediakan atau hanya tangki; air minum/food-grade belum diklaim
+# Dikonfirmasi pemilik: material plat besi dan stainless tersedia; tangki diperiksa sebelum dikirim
+# Dikonfirmasi pemilik: media karbon aktif disediakan sesuai permintaan
+# TODO-KONFIRMASI: air minum/food-grade belum diklaim
 kunci: activated-carbon-filter-tank
 slug: tangki-filter-karbon-aktif
 nama: Tangki Filter Karbon Aktif
@@ -20,6 +21,7 @@ bisaDisesuaikan:
   - "Diameter, tinggi, dan kapasitas sesuai debit dan ruang pemasangan"
   - "Bentuk dan posisi tangki, vertikal atau horizontal"
   - "Material, plat besi (carbon steel) atau stainless, serta ketebalan plat sesuai pemakaian"
+  - "Media karbon aktif, disediakan sesuai permintaan"
   - "Sistem distributor dan underdrain untuk menahan dan meratakan aliran melalui media"
   - "Perpipaan inlet, outlet, dan backwash beserta katupnya"
   - "Manhole, lubang pengisian dan pengeluaran media, serta pressure gauge"
@@ -38,8 +40,8 @@ faq:
     jawab: "Tekan tombol WhatsApp di halaman ini, lalu sampaikan kebutuhan Anda, seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
   - tanya: "Berapa lama pembuatannya?"
     jawab: "Waktu pembuatan bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
-  - tanya: "Apakah karbon aktifnya sudah termasuk?"
-    jawab: "Hal ini dibahas saat konsultasi. Kami dapat membuat tangkinya, dan kebutuhan media karbon di dalamnya disesuaikan dengan kondisi air serta tujuan Anda."
+  - tanya: "Apakah media karbon aktif dapat disediakan?"
+    jawab: "Dapat, sesuai permintaan. Media karbon aktif dapat kami sediakan bersama tangkinya, atau tangki disiapkan untuk media yang Anda sediakan sendiri. Jenis dan jumlah media disesuaikan dengan kondisi air serta tujuan Anda."
   - tanya: "Apakah filter karbon aktif perlu dipasang setelah filter pasir?"
     jawab: "Umumnya filter karbon aktif ditempatkan setelah filter pasir agar media karbon tidak cepat tertutup partikel. Urutan pastinya bergantung pada kondisi air Anda dan dapat dibahas saat konsultasi."
 terkait:

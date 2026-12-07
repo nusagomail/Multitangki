@@ -1,5 +1,5 @@
 ---
-# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# Dikonfirmasi pemilik: material plat besi dan stainless tersedia; tangki diperiksa sebelum dikirim
 # Dikonfirmasi pemilik: elemen pemanas, coil, termostat, dan katup pengaman disediakan sesuai permintaan klien
 kunci: hot-water-tank
 slug: tangki-air-panas

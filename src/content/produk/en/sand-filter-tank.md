@@ -1,6 +1,7 @@
 ---
-# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
-# TODO-KONFIRMASI: media filter dan katup otomatis disediakan atau hanya tangki
+# Dikonfirmasi pemilik: material plat besi dan stainless tersedia; tangki diperiksa sebelum dikirim
+# Dikonfirmasi pemilik: media filter disediakan sesuai permintaan
+# TODO-KONFIRMASI: katup otomatis disediakan atau tidak
 kunci: sand-filter-tank
 slug: sand-filter-tank
 nama: Sand Filter Tank
@@ -20,6 +21,7 @@ bisaDisesuaikan:
   - "Diameter, height, and capacity to match flow rate and installation space"
   - "Tank shape and position, vertical or horizontal"
   - "Material, mild steel (carbon steel) or stainless steel, and plate thickness to suit the use"
+  - "Filter media such as silica sand, supplied on request"
   - "Distributor and underdrain system inside the tank"
   - "Inlet, outlet, and backwash piping with valves"
   - "Manhole, media fill and discharge openings, and a pressure gauge"
@@ -38,8 +40,8 @@ faq:
     jawab: "Press the WhatsApp button on this page and share your requirements, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you prepare the specification."
   - tanya: "How long does it take to build?"
     jawab: "It depends on the specification you request. We discuss the estimated time together during the consultation, once your requirements are clear."
-  - tanya: "Is the sand media included?"
-    jawab: "We cover this during the consultation. We can build the tank, and the media inside is chosen to suit your water source and filtration goal."
+  - tanya: "Can you supply the filter media?"
+    jawab: "Yes, on request. We can supply filter media such as silica sand with the tank, or prepare the tank for media you provide yourself. The type and quantity of media are matched to your water source and filtration goal."
   - tanya: "What is backwash on a sand filter?"
     jawab: "Backwash reverses the water flow to flush trapped dirt out of the media so the filter can be used again. We can adapt the backwash piping and valves to your system."
 terkait:

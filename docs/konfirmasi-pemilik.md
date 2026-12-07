@@ -6,8 +6,8 @@ file produk di `src/content/produk/` (tidak tampil di situs).
 
 ## Umum (semua halaman produk dan beranda)
 
-- [ ] Pilihan material "plat besi atau stainless" pada semua halaman produk: benar ditawarkan?
-- [ ] Langkah "Pemeriksaan: tangki diperiksa sebelum dikirim" pada alur pemesanan: benar dilakukan?
+- [x] Material plat besi dan stainless: **keduanya tersedia** (dijawab pemilik).
+- [x] Tangki diperiksa sebelum dikirim: **ya** (dijawab pemilik).
 - [ ] "Workshop kami di Bogor dan Tangerang": benar workshop milik sendiri di kedua kota?
 - [ ] Spesifikasi dan perkembangan pesanan "dibahas langsung dengan tim kami": benar?
 - [ ] Teks keselamatan tangki bertekanan bersifat umum ("peraturan keselamatan kerja ... pihak berwenang/berkompeten"), tanpa menyebut peraturan tertentu: sudah sesuai?
@@ -15,8 +15,10 @@ file produk di `src/content/produk/` (tidak tampil di situs).
 
 ## Per produk
 
-- [ ] Filter karbon aktif: apakah media karbon aktif disediakan Multitangki atau hanya tangkinya? Konfirmasi juga apakah tangki dipakai untuk air minum (bahan/lapisan food-grade tidak diklaim saat ini).
-- [ ] Filter pasir: apakah media filter (pasir silika, dll.) dan katup otomatis disediakan Multitangki atau hanya tangkinya? FAQ saat ini menjawab umum, "dibahas saat konsultasi".
+- [x] Filter karbon aktif: media karbon aktif **disediakan sesuai permintaan** (dijawab pemilik). FAQ sudah diperbarui.
+- [ ] Filter karbon aktif: apakah tangki ditawarkan untuk air minum? Bahan/lapisan food-grade tidak diklaim saat ini.
+- [x] Filter pasir: media filter **disediakan sesuai permintaan** (dijawab pemilik). FAQ sudah diperbarui.
+- [ ] Filter pasir: apakah katup otomatis (multiport/kontrol otomatis) juga disediakan?
 - [x] Tangki air panas: elemen pemanas listrik, coil pemanas, termostat, dan katup pengaman disediakan **sesuai permintaan klien** (dijawab pemilik). FAQ sudah diperbarui.
 - [ ] Tangki air panas: material insulasi yang biasa dipakai (glasswool, polyurethane, dll.) dan apakah tangki bertekanan mengikuti standar tertentu? Tidak diklaim saat ini; teks menyebut insulasi secara umum.
 - [ ] Pengolahan air limbah: apakah Multitangki ikut merancang proses pengolahan (IPAL) atau hanya fabrikasi tangkinya? Tidak ada klaim kesesuaian baku mutu air limbah; teks menyatakan tangki dibuat sesuai spesifikasi dari klien.

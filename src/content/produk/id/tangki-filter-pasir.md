@@ -1,6 +1,7 @@
 ---
-# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
-# TODO-KONFIRMASI: media filter dan katup otomatis disediakan atau hanya tangki
+# Dikonfirmasi pemilik: material plat besi dan stainless tersedia; tangki diperiksa sebelum dikirim
+# Dikonfirmasi pemilik: media filter disediakan sesuai permintaan
+# TODO-KONFIRMASI: katup otomatis disediakan atau tidak
 kunci: sand-filter-tank
 slug: tangki-filter-pasir
 nama: Tangki Filter Pasir
@@ -20,6 +21,7 @@ bisaDisesuaikan:
   - "Diameter, tinggi, dan kapasitas sesuai debit dan ruang pemasangan"
   - "Bentuk dan posisi tangki, vertikal atau horizontal"
   - "Material, plat besi (carbon steel) atau stainless, serta ketebalan plat sesuai pemakaian"
+  - "Media filter seperti pasir silika, disediakan sesuai permintaan"
   - "Sistem distributor dan underdrain di dalam tangki"
   - "Perpipaan inlet, outlet, dan backwash beserta katupnya"
   - "Manhole, lubang pengisian dan pengeluaran media, serta pressure gauge"
@@ -38,8 +40,8 @@ faq:
     jawab: "Tekan tombol WhatsApp di halaman ini, lalu sampaikan kebutuhan Anda, seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
   - tanya: "Berapa lama pembuatannya?"
     jawab: "Waktu pembuatan bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
-  - tanya: "Apakah media pasirnya sudah termasuk?"
-    jawab: "Hal ini dibahas saat konsultasi. Kami dapat membuat tangkinya, dan kebutuhan media di dalamnya disesuaikan dengan sumber air serta tujuan penyaringan Anda."
+  - tanya: "Apakah media filter dapat disediakan?"
+    jawab: "Dapat, sesuai permintaan. Media filter seperti pasir silika dapat kami sediakan bersama tangkinya, atau tangki disiapkan untuk media yang Anda sediakan sendiri. Jenis dan jumlah media disesuaikan dengan sumber air serta tujuan penyaringan Anda."
   - tanya: "Apa fungsi backwash pada filter pasir?"
     jawab: "Backwash adalah aliran balik air untuk membersihkan media dari kotoran yang tertahan, sehingga filter dapat digunakan kembali. Perpipaan dan katup backwash dapat kami sesuaikan dengan sistem Anda."
 terkait:
