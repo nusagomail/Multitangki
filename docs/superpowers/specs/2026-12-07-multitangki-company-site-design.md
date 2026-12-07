@@ -22,6 +22,8 @@ Ukuran sukses:
 - SEO teknis lengkap dan optimasi AI/GEO.
 - Gambar teroptimasi otomatis dan video YouTube yang ringan.
 - Header keamanan yang ketat.
+- **Dua bahasa: Indonesia (utama) dan Inggris.**
+- **Mode terang dan gelap.**
 
 **Non-sasaran (untuk versi ini)**
 - Login, dashboard, CMS, atau database data.
@@ -29,7 +31,7 @@ Ukuran sukses:
 - Peta / titik Google Maps lokasi workshop.
 - Tabel spesifikasi angka baku (kapasitas, ketebalan) — semua custom.
 - Harga atau keranjang belanja.
-- Bahasa Inggris. Situs hanya Bahasa Indonesia, tapi nama produk dalam bahasa Inggris tetap ditulis karena juga dicari orang.
+- Bahasa selain Indonesia dan Inggris.
 
 **Anti-sasaran.** Hal-hal berikut dianggap gagal walaupun situsnya "jalan":
 - Halaman lambat karena JavaScript, font, atau iframe berat. Contohnya embed YouTube yang dimuat langsung saat halaman dibuka.
@@ -161,6 +163,22 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Tombol WhatsApp mengambang di pojok kanan bawah semua halaman, dengan label yang bisa dibaca screen reader.
 - Aksesibilitas: kontras WCAG AA, fokus keyboard terlihat, struktur heading benar, dan `prefers-reduced-motion` dihormati.
 
+### 6.4a Dua bahasa (ID/EN)
+- Bahasa Indonesia adalah default, tanpa prefix (`/produk/tangki-solar/`). Bahasa Inggris di bawah `/en/` dengan slug Inggris (`/en/products/fuel-tank/`, `/en/about/`, `/en/contact/`, `/en/blog/…`, `/en/privacy-policy/`). Memakai routing i18n bawaan Astro.
+- Setiap halaman punya pasangan di bahasa lain. Konten produk dan blog dihubungkan lewat field `kunci` (id terjemahan) di frontmatter; build gagal jika halaman utama/produk tidak punya pasangan.
+- Teks antarmuka (menu, tombol, label) di `src/i18n/id.ts` dan `en.ts`, dengan tipe yang memaksa kedua file berisi kunci yang sama.
+- Pengalih bahasa di header membawa ke **halaman yang sama** di bahasa lain, bukan ke beranda. Tidak ada redirect otomatis berdasarkan bahasa browser (buruk untuk SEO dan cache); bahasa dipilih pengguna.
+- SEO: `<html lang>` sesuai, `hreflang` id/en + `x-default` (ke versi Indonesia), canonical per bahasa, sitemap dengan alternatif bahasa, `og:locale` dan `og:locale:alternate`, `inLanguage` di JSON-LD.
+- GEO: `/llms.txt` memuat bagian Indonesia dan Inggris; `/llms-full.txt` (ID) dan `/en/llms-full.txt` (EN).
+- Pesan WhatsApp otomatis mengikuti bahasa halaman ("Hello Multitangki, I'm interested in *Fuel Tank*…").
+- Blog: artikel boleh hanya satu bahasa; hreflang hanya dipasang bila terjemahannya ada. Tiga artikel awal dibuat dalam dua bahasa.
+
+### 6.4b Mode terang & gelap
+- Default mengikuti pengaturan perangkat (`prefers-color-scheme`); tombol di header untuk memilih terang/gelap, pilihan disimpan di `localStorage`.
+- Skrip kecil di `<head>` menyetel tema sebelum halaman tampil, sehingga tidak ada kedipan warna. Skrip ini diizinkan CSP lewat hash.
+- Warna didefinisikan sebagai variabel CSS (token) dengan dua set nilai; Tailwind `dark:` memakai atribut `data-theme`. Kontras WCAG AA di kedua mode; aksen oranye disesuaikan agar tetap terbaca di latar gelap.
+- Logo/wordmark dan ikon SVG memakai `currentColor`; `<meta name="theme-color">` untuk kedua mode; `color-scheme` diset agar elemen bawaan browser ikut menyesuaikan.
+
 ### 6.5 WhatsApp
 - Link format `https://wa.me/6285186800193?text=<pesan ter-encode>`.
 - Pesan default: "Halo Multitangki, saya ingin bertanya tentang tangki."
@@ -202,7 +220,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
   - LCP < 2 detik, CLS < 0,05, INP < 200 ms.
   - JavaScript per halaman < 15 KB (gzip).
   - Berat halaman beranda < 500 KB, di luar gambar yang di-lazy-load.
-- **JavaScript:** default nol. Yang ada hanya skrip kecil untuk menu mobile dan facade YouTube.
+- **JavaScript:** default nol. Yang ada hanya skrip kecil untuk menu mobile, tombol tema (plus skrip anti-kedip di `<head>`), dan facade YouTube.
 - **Gambar:**
   - Komponen `<Picture>` Astro menghasilkan AVIF + WebP dengan `srcset` beberapa lebar.
   - `width`/`height` eksplisit untuk mencegah CLS.
@@ -240,7 +258,8 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Cek link internal (tidak ada 404).
 - Validasi JSON-LD dengan skrip yang mengurai semua blok `ld+json` di `dist/`.
 - Lighthouse CI pada beranda, 1 halaman produk, dan 1 artikel, dengan ambang batas sesuai §6.8.
-- Uji visual dengan Playwright di lebar 360, 768, dan 1280 px.
+- Uji visual dengan Playwright di lebar 360, 768, dan 1280 px, dalam mode terang dan gelap, untuk kedua bahasa.
+- Cek bahwa setiap halaman utama dan produk punya pasangan bahasa dan hreflang yang saling menunjuk.
 
 ## 7. Diserahkan ke builder
 - Struktur komponen, nama file, dan detail Tailwind.
@@ -259,6 +278,9 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Deploy otomatis via Workers Builds.
 - Tiga artikel awal.
 - Kebijakan Privasi singkat.
+- Terjemahan Inggris ditulis developer, ditinjau pemilik.
+- Bahasa Indonesia di root tanpa prefix; Inggris di `/en/` dengan slug Inggris; tanpa redirect otomatis berdasarkan bahasa browser.
+- Tema default mengikuti perangkat, dengan tombol pilihan manual.
 - Penulis blog: "Tim Multitangki" (tanpa halaman penulis). Nanti bisa diganti nama orang.
 - Pindah ke domain asli dilakukan setelah situs selesai (keputusan pemilik), sebagai langkah terpisah di akhir. Proyek ini disiapkan supaya perpindahannya cukup dengan: set `SITE_URL`, tambah custom domain di Cloudflare, lalu matikan URL `workers.dev` (`workers_dev: false`) agar tidak ada duplikat. Langkah ini akan didokumentasikan di README.
 - Akses deploy: pemilik menghubungkan repo GitHub ke Cloudflare Workers Builds di akun Cloudflare-nya, mengikuti checklist di README. Developer menyiapkan semua konfigurasinya.
@@ -268,3 +290,4 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Cakupan seluruh Indonesia. Jam Senin–Sabtu 08.00–17.00.
 - Nama cukup "Multitangki". Sosmed belum ada. Workshop di Bogor dan Tangerang; alamat/peta workshop tidak dicantumkan.
 - Domain asli setelah situs selesai.
+- Tambahan: situs dua bahasa (Indonesia & Inggris) dan mode terang/gelap.
