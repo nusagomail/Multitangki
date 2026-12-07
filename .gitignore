@@ -4,3 +4,4 @@
 /.astro
 /.wrangler
 /test-results
+/.lighthouseci
