@@ -4,7 +4,7 @@ Tanggal: 2026-12-07 · Status: draf untuk disetujui
 
 ## 1. Tujuan & alasan
 
-Multitangki adalah perusahaan fabrikasi tangki di Gunung Sindur, Kabupaten Bogor. Website ini adalah **company profile yang menghasilkan prospek**. Calon pembeli B2B (pabrik, kontraktor, pengelola gedung, operator genset/SPBU, pengolahan air) mencari di Google atau bertanya ke asisten AI, menemukan produk yang cocok, lalu **menghubungi via WhatsApp** untuk minta penawaran.
+Multitangki adalah perusahaan fabrikasi tangki dengan workshop di **Bogor dan Tangerang** (alamat utama: Gunung Sindur, Kabupaten Bogor). Website ini adalah **company profile yang menghasilkan prospek**. Calon pembeli B2B (pabrik, kontraktor, pengelola gedung, operator genset/SPBU, pengolahan air) mencari di Google atau bertanya ke asisten AI, menemukan produk yang cocok, lalu **menghubungi via WhatsApp** untuk minta penawaran.
 
 Semua produk dibuat **custom sesuai permintaan klien**: tidak ada spesifikasi baku maupun harga di situs. Klien menghubungi via WhatsApp untuk mendiskusikan kebutuhan dan biaya pembuatan. Pasar: **seluruh Indonesia**.
 
@@ -51,6 +51,7 @@ Ukuran sukses:
   - Jam operasional: Senin–Sabtu, 08.00–17.00 WIB.
   - Area layanan: seluruh Indonesia.
   - Media sosial: belum ada.
+  - Workshop: Bogor dan Tangerang — disebut sebagai kota saja, tanpa alamat atau peta workshop.
   - WhatsApp: 0851-8680-0193, ditulis sebagai `+62 851-8680-0193`, link `https://wa.me/6285186800193`.
 - **Logo:** wordmark teks "Multitangki" (SVG). **Favicon:** monogram "MT".
 - **Gambar produk:** dikirim pemilik belakangan. Sampai saat itu dipakai placeholder.
@@ -171,7 +172,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Gambar OG default bermerek. Halaman produk memakai gambar produknya.
 - `@astrojs/sitemap` (dengan `lastmod`), RSS untuk blog, dan breadcrumb yang terlihat di halaman.
 - JSON-LD:
-  - `Organization` dan `LocalBusiness` di semua halaman, berisi alamat (tanpa geo), telepon, `openingHours` `Mo-Sa 08:00-17:00`, `areaServed: Indonesia`, dan `logo`. `sameAs` ditambahkan saat media sosial ada.
+  - `Organization` dan `LocalBusiness` di semua halaman, berisi alamat utama Jl. Intan 1 (tanpa geo), telepon, `openingHours` `Mo-Sa 08:00-17:00`, `areaServed: Indonesia`, dan `logo`. `sameAs` ditambahkan saat media sosial ada.
   - `WebSite` di beranda.
   - `Product` di halaman produk, tanpa harga. Rich result Google untuk produk butuh harga, jadi tujuannya pemahaman entitas, bukan bintang di hasil pencarian.
   - `FAQPage` di halaman yang punya FAQ.
@@ -192,7 +193,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
   - FAQ dengan pertanyaan yang benar-benar diketik orang.
   - Tanggal terbit dan perbarui yang terlihat.
   - Penulis yang jelas.
-  - Entitas yang konsisten ("Multitangki, fabrikator tangki di Gunung Sindur, Bogor").
+  - Entitas yang konsisten ("Multitangki, fabrikator tangki dengan workshop di Bogor dan Tangerang").
 - HTML semantik (`article`, `section`, `nav`, `dl`/`ul` untuk daftar), sehingga konten terbaca tanpa JavaScript.
 
 ### 6.8 Performa & cache
@@ -251,7 +252,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Slug URL berbahasa Indonesia.
 - Domain sementara di-noindex.
 - Gaya visual navy + oranye dengan font Plus Jakarta Sans.
-- Kata kunci menyasar pasar nasional; Bogor tetap disebut sebagai asal workshop.
+- Kata kunci menyasar pasar nasional; Bogor dan Tangerang disebut sebagai lokasi workshop.
 - Halaman produk berisi penjelasan umum fungsi tangki (pengetahuan teknik umum, bukan klaim perusahaan) plus apa yang bisa disesuaikan.
 - FAQ di halaman produk fokus pada proses custom, pengiriman ke seluruh Indonesia, dan cara minta penawaran.
 - Cloudflare Web Analytics.
@@ -265,5 +266,5 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 ## 9. Jawaban pemilik (2026-12-07)
 - Fabrikasi sepenuhnya custom; klien menghubungi untuk diskusi kebutuhan dan biaya. Situs tayang tanpa menunggu data spesifikasi.
 - Cakupan seluruh Indonesia. Jam Senin–Sabtu 08.00–17.00.
-- Nama cukup "Multitangki". Sosmed belum ada. Lokasi workshop tidak dicantumkan di peta.
+- Nama cukup "Multitangki". Sosmed belum ada. Workshop di Bogor dan Tangerang; alamat/peta workshop tidak dicantumkan.
 - Domain asli setelah situs selesai.
