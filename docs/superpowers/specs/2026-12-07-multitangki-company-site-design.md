@@ -6,8 +6,10 @@ Tanggal: 2026-12-07 · Status: draf untuk disetujui
 
 Multitangki adalah perusahaan fabrikasi tangki di Gunung Sindur, Kabupaten Bogor. Website ini adalah **company profile yang menghasilkan prospek**. Calon pembeli B2B (pabrik, kontraktor, pengelola gedung, operator genset/SPBU, pengolahan air) mencari di Google atau bertanya ke asisten AI, menemukan produk yang cocok, lalu **menghubungi via WhatsApp** untuk minta penawaran.
 
+Semua produk dibuat **custom sesuai permintaan klien**: tidak ada spesifikasi baku maupun harga di situs. Klien menghubungi via WhatsApp untuk mendiskusikan kebutuhan dan biaya pembuatan. Pasar: **seluruh Indonesia**.
+
 Ukuran sukses:
-- Halaman produk muncul untuk pencarian seperti "fabrikasi tangki solar Bogor" atau "tangki sand filter custom".
+- Halaman produk muncul untuk pencarian nasional seperti "fabrikasi tangki solar" atau "tangki sand filter custom".
 - Situs dikutip dengan benar (nama, alamat, produk) oleh mesin AI seperti ChatGPT, Gemini, dan Perplexity.
 - Pengunjung bisa sampai ke chat WhatsApp dalam satu klik dari halaman mana pun.
 - Situs terasa instan di HP dengan sinyal 4G yang biasa saja.
@@ -23,27 +25,32 @@ Ukuran sukses:
 
 **Non-sasaran (untuk versi ini)**
 - Login, dashboard, CMS, atau database data.
-- Form online. Semua kontak lewat WhatsApp, telepon, dan peta.
+- Form online. Semua kontak lewat WhatsApp dan telepon.
+- Peta / titik Google Maps lokasi workshop.
+- Tabel spesifikasi angka baku (kapasitas, ketebalan) — semua custom.
 - Harga atau keranjang belanja.
 - Bahasa Inggris. Situs hanya Bahasa Indonesia, tapi nama produk dalam bahasa Inggris tetap ditulis karena juga dicari orang.
 
 **Anti-sasaran.** Hal-hal berikut dianggap gagal walaupun situsnya "jalan":
-- Halaman lambat karena JavaScript, font, atau iframe berat. Contohnya embed YouTube atau Google Maps yang dimuat langsung saat halaman dibuka.
+- Halaman lambat karena JavaScript, font, atau iframe berat. Contohnya embed YouTube yang dimuat langsung saat halaman dibuka.
 - Konten produk generik yang mengarang spesifikasi atau klaim, misalnya sertifikasi, yang tidak benar untuk Multitangki.
 - Situs di domain sementara terindeks Google, lalu menjadi duplikat saat pindah ke domain asli.
 
 ## 3. Batasan
 
 - **Stack:** Astro 7 (output statis), di-hosting di **Cloudflare Workers dengan static assets**. Untuk saat ini tidak memakai adapter atau server code.
-- **Domain sementara:** `*.workers.dev`. Domain asli belum ada. URL situs diatur lewat satu variabel konfigurasi (`SITE_URL`) supaya pindah domain cukup dengan mengubah satu nilai.
+- **Domain sementara:** `*.workers.dev`. Domain asli dipasang setelah situs selesai. URL situs diatur lewat satu variabel konfigurasi (`SITE_URL`) supaya pindah domain cukup dengan mengubah satu nilai.
 - **Penyimpanan media:**
   - Gambar disimpan di repo (`src/assets/`) dan dioptimasi Astro saat build.
   - Video berupa link YouTube.
   - Tidak memakai R2 atau Cloudflare Images.
 - **Tanpa dashboard:** semua konten (produk dan blog) berupa file Markdown/MDX di repo. Pemilik mengirim teks dan gambar, lalu developer memasukkannya.
 - **Data bisnis yang sudah pasti:**
-  - Nama: Multitangki.
-  - Alamat: Jl. Intan 1, Cidokom, Gunung Sindur, Kabupaten Bogor, Jawa Barat.
+  - Nama: Multitangki (tanpa PT/CV).
+  - Alamat: Jl. Intan 1, Cidokom, Gunung Sindur, Kabupaten Bogor, Jawa Barat — ditampilkan sebagai teks saja, tanpa peta.
+  - Jam operasional: Senin–Sabtu, 08.00–17.00 WIB.
+  - Area layanan: seluruh Indonesia.
+  - Media sosial: belum ada.
   - WhatsApp: 0851-8680-0193, ditulis sebagai `+62 851-8680-0193`, link `https://wa.me/6285186800193`.
 - **Logo:** wordmark teks "Multitangki" (SVG). **Favicon:** monogram "MT".
 - **Gambar produk:** dikirim pemilik belakangan. Sampai saat itu dipakai placeholder.
@@ -119,25 +126,27 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
   - Ringkasan *answer-first*: 2–3 kalimat yang langsung menjawab apa produk ini dan untuk apa, supaya mudah dikutip AI.
   - Galeri gambar.
   - Kegunaan/aplikasi.
-  - Opsi spesifikasi berupa tabel: material, kapasitas, bentuk, finishing, aksesori.
+  - "Yang bisa disesuaikan": kapasitas, dimensi, material, bentuk, finishing, aksesori — tanpa angka baku, ditegaskan *sesuai kebutuhan Anda*.
+  - "Siapkan info ini saat konsultasi": daftar singkat (fungsi, perkiraan kapasitas, lokasi pengiriman, jadwal) agar klien siap saat chat WhatsApp.
+  - Alur pemesanan (konsultasi → penawaran → fabrikasi → pengiriman).
   - Video (opsional).
   - FAQ produk (3–6 pertanyaan).
   - Produk terkait, artikel terkait, dan CTA WhatsApp dengan pesan otomatis yang menyebut produk.
 - **Tentang Kami:** profil, kemampuan workshop, area layanan, nilai/komitmen.
 - **Kontak:**
   - Tombol WhatsApp dan telepon.
-  - Alamat lengkap.
-  - Peta: gambar statis yang tertaut ke Google Maps. Iframe tidak dimuat sampai diklik.
-  - Jam operasional.
+  - Alamat (teks, tanpa peta).
+  - Jam operasional Senin–Sabtu 08.00–17.00 WIB.
+  - Area layanan seluruh Indonesia.
 - **Blog:** daftar artikel dengan kartu bergambar. Halaman artikel memuat penulis, tanggal terbit/perbarui, daftar isi, produk terkait, dan CTA.
 
 ### 6.3 Model konten (Astro Content Collections, divalidasi Zod)
 - `src/content/produk/*.md`
-  - Field: `nama`, `namaInggris`, `slug`, `urutan`, `ringkasan`, `deskripsiMeta`, `gambar[]` (path dan alt), `aplikasi[]`, `spesifikasi[]` (label dan nilai), `faq[]` (tanya dan jawab), `youtube?`, `terkait[]`.
+  - Field: `nama`, `namaInggris`, `slug`, `urutan`, `ringkasan`, `deskripsiMeta`, `gambar[]` (path dan alt), `aplikasi[]`, `bisaDisesuaikan[]`, `infoKonsultasi[]`, `faq[]` (tanya dan jawab), `youtube?`, `terkait[]`.
   - Isi Markdown dipakai untuk penjelasan panjang.
 - `src/content/blog/*.mdx`
   - Field: `judul`, `deskripsi`, `terbit`, `diperbarui?`, `sampul`, `tag[]`, `produkTerkait[]`, `draft`.
-- `src/data/bisnis.ts` adalah satu sumber kebenaran untuk nama, alamat, telepon, WhatsApp, koordinat, jam operasional, dan media sosial. Semua halaman, JSON-LD, `llms.txt`, dan footer membaca dari sini, supaya data NAP (nama, alamat, telepon) konsisten di mana-mana.
+- `src/data/bisnis.ts` adalah satu sumber kebenaran untuk nama, alamat, telepon, WhatsApp, jam operasional, area layanan, dan media sosial (kosong untuk saat ini). Semua halaman, JSON-LD, `llms.txt`, dan footer membaca dari sini, supaya data NAP (nama, alamat, telepon) konsisten di mana-mana.
 
 ### 6.4 Tampilan
 - Gaya **industrial-modern**:
@@ -162,7 +171,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Gambar OG default bermerek. Halaman produk memakai gambar produknya.
 - `@astrojs/sitemap` (dengan `lastmod`), RSS untuk blog, dan breadcrumb yang terlihat di halaman.
 - JSON-LD:
-  - `Organization` dan `LocalBusiness` di semua halaman, berisi alamat, telepon, geo, jam, `areaServed`, `sameAs`, dan `logo`.
+  - `Organization` dan `LocalBusiness` di semua halaman, berisi alamat (tanpa geo), telepon, `openingHours` `Mo-Sa 08:00-17:00`, `areaServed: Indonesia`, dan `logo`. `sameAs` ditambahkan saat media sosial ada.
   - `WebSite` di beranda.
   - `Product` di halaman produk, tanpa harga. Rich result Google untuk produk butuh harga, jadi tujuannya pemahaman entitas, bukan bintang di hasil pencarian.
   - `FAQPage` di halaman yang punya FAQ.
@@ -179,12 +188,12 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - `/llms.txt` berisi ringkasan bisnis dan daftar produk dengan link. `/llms-full.txt` berisi teks lengkap produk dan FAQ dalam Markdown polos. Keduanya digenerate saat build dari content collections.
 - Gaya penulisan:
   - Paragraf pembuka *answer-first*.
-  - Fakta spesifik dalam tabel/daftar (material, kapasitas, standar).
+  - Fakta spesifik dalam daftar (fungsi, aplikasi, apa yang bisa disesuaikan).
   - FAQ dengan pertanyaan yang benar-benar diketik orang.
   - Tanggal terbit dan perbarui yang terlihat.
   - Penulis yang jelas.
   - Entitas yang konsisten ("Multitangki, fabrikator tangki di Gunung Sindur, Bogor").
-- HTML semantik (`article`, `section`, `nav`, `table` untuk spesifikasi), sehingga konten terbaca tanpa JavaScript.
+- HTML semantik (`article`, `section`, `nav`, `dl`/`ul` untuk daftar), sehingga konten terbaca tanpa JavaScript.
 
 ### 6.8 Performa & cache
 - **Target:**
@@ -212,7 +221,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 ### 6.9 Keamanan
 - Situs statis tanpa server code, form, database, atau login, sehingga permukaan serangannya minimal.
 - Header keamanan lewat `_headers`:
-  - `Content-Security-Policy` ketat: `default-src 'self'`; gambar dari `'self' data: i.ytimg.com`; `frame-src` `youtube-nocookie.com` dan `google.com/maps`; skrip hanya `'self'` (tanpa inline, atau dengan hash); `frame-ancestors 'none'`; `base-uri 'self'`; `form-action 'none'`.
+  - `Content-Security-Policy` ketat: `default-src 'self'`; gambar dari `'self' data: i.ytimg.com`; `frame-src` `youtube-nocookie.com`; skrip hanya `'self'` (tanpa inline, atau dengan hash); `frame-ancestors 'none'`; `base-uri 'self'`; `form-action 'none'`.
   - `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, dan `Permissions-Policy` yang mematikan kamera, mikrofon, geolokasi, dan lainnya.
   - `Cross-Origin-Opener-Policy: same-origin`.
 - Lainnya:
@@ -242,16 +251,19 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 - Slug URL berbahasa Indonesia.
 - Domain sementara di-noindex.
 - Gaya visual navy + oranye dengan font Plus Jakarta Sans.
-- Peta sebagai gambar statis/klik-untuk-muat.
+- Kata kunci menyasar pasar nasional; Bogor tetap disebut sebagai asal workshop.
+- Halaman produk berisi penjelasan umum fungsi tangki (pengetahuan teknik umum, bukan klaim perusahaan) plus apa yang bisa disesuaikan.
+- FAQ di halaman produk fokus pada proses custom, pengiriman ke seluruh Indonesia, dan cara minta penawaran.
 - Cloudflare Web Analytics.
 - Deploy otomatis via Workers Builds.
 - Tiga artikel awal.
 - Kebijakan Privasi singkat.
 - Penulis blog: "Tim Multitangki" (tanpa halaman penulis). Nanti bisa diganti nama orang.
-- Pindah ke domain asli **tidak termasuk** proyek ini. Proyek ini disiapkan supaya perpindahannya cukup dengan: set `SITE_URL`, tambah custom domain di Cloudflare, lalu matikan URL `workers.dev` (`workers_dev: false`) agar tidak ada duplikat. Langkah ini akan didokumentasikan di README.
+- Pindah ke domain asli dilakukan setelah situs selesai (keputusan pemilik), sebagai langkah terpisah di akhir. Proyek ini disiapkan supaya perpindahannya cukup dengan: set `SITE_URL`, tambah custom domain di Cloudflare, lalu matikan URL `workers.dev` (`workers_dev: false`) agar tidak ada duplikat. Langkah ini akan didokumentasikan di README.
 - Akses deploy: pemilik menghubungkan repo GitHub ke Cloudflare Workers Builds di akun Cloudflare-nya, mengikuti checklist di README. Developer menyiapkan semua konfigurasinya.
 
-## 9. Pertanyaan terbuka (menunggu jawaban pemilik)
-1. Sumber data produk: apakah ada brosur, katalog, atau penawaran lama? Dan apakah situs boleh tayang sebelum spesifikasi dikonfirmasi?
-2. Detail bisnis: area layanan, jam operasional, nama badan usaha (PT/CV), titik Google Maps, dan akun media sosial.
-3. Kapan domain asli tersedia?
+## 9. Jawaban pemilik (2026-12-07)
+- Fabrikasi sepenuhnya custom; klien menghubungi untuk diskusi kebutuhan dan biaya. Situs tayang tanpa menunggu data spesifikasi.
+- Cakupan seluruh Indonesia. Jam Senin–Sabtu 08.00–17.00.
+- Nama cukup "Multitangki". Sosmed belum ada. Lokasi workshop tidak dicantumkan di peta.
+- Domain asli setelah situs selesai.
