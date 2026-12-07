@@ -38,6 +38,8 @@ export const id = {
     relatedArticles: 'Artikel Terkait',
   },
   footer: {
+    tagline: 'Fabrikator tangki custom dengan workshop di Bogor dan Tangerang, melayani seluruh Indonesia.',
+    pages: 'Halaman',
     hours: 'Jam Operasional',
     serviceArea: 'Area Layanan',
     serviceAreaValue: 'Seluruh Indonesia',

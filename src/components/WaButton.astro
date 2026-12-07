@@ -1,0 +1,25 @@
+---
+import type { Locale } from '../i18n/ui';
+import { t } from '../i18n/ui';
+import { waLink } from '../lib/whatsapp';
+import WaIcon from './WaIcon.astro';
+
+interface Props {
+  locale: Locale;
+  productName?: string;
+  variant?: 'primary' | 'ghost';
+  class?: string;
+  label?: string;
+}
+const { locale, productName, variant = 'primary', class: className = '', label } = Astro.props;
+---
+<a
+  href={waLink(locale, productName)}
+  target="_blank"
+  rel="noopener noreferrer"
+  class:list={['btn', variant === 'primary' ? 'btn-primary' : 'btn-ghost', className]}
+  data-wa-button
+>
+  <WaIcon class="size-5 shrink-0" />
+  <span>{label ?? t(locale).buttons.whatsapp}</span>
+</a>

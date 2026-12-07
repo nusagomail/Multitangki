@@ -40,6 +40,8 @@ export const en: Dict = {
     relatedArticles: 'Related Articles',
   },
   footer: {
+    tagline: 'Custom tank fabricator with workshops in Bogor and Tangerang, serving all of Indonesia.',
+    pages: 'Pages',
     hours: 'Business Hours',
     serviceArea: 'Service Area',
     serviceAreaValue: 'All across Indonesia',

@@ -1,0 +1,115 @@
+---
+import type { Locale } from '../i18n/ui';
+import { t } from '../i18n/ui';
+import { pagePath, type Alternates, type PageKey } from '../i18n/routes';
+import { bisnis } from '../data/bisnis';
+import Logo from './Logo.astro';
+import LangSwitcher from './LangSwitcher.astro';
+import ThemeToggle from './ThemeToggle.astro';
+import WaButton from './WaButton.astro';
+
+interface Props {
+  locale: Locale;
+  path: string;
+  alternates: Alternates;
+  langFallback?: string;
+}
+const { locale, path, alternates, langFallback } = Astro.props;
+const d = t(locale);
+const keys: PageKey[] = ['home', 'products', 'about', 'blog', 'contact'];
+const links = keys.map((k) => {
+  const href = pagePath(k, locale);
+  const current = k === 'home' ? path === href : path.startsWith(href);
+  return { href, label: d.nav[k], current, exact: path === href };
+});
+const homeHref = pagePath('home', locale);
+---
+<div class="blueprint blueprint-panel hidden bg-panel text-panel-muted md:block">
+  <div class="container-site flex h-9 items-center justify-between gap-6 text-xs font-medium">
+    <p class="flex items-center gap-5">
+      <span class="flex items-center gap-2">
+        <span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+        {d.footer.workshop}: <span class="text-panel-text">{d.footer.workshopValue}</span>
+      </span>
+      <span class="hidden lg:inline">{bisnis.jam[locale]}</span>
+      <span class="hidden lg:inline">{d.footer.serviceArea}: <span class="text-panel-text">{d.footer.serviceAreaValue}</span></span>
+    </p>
+    <a href={bisnis.teleponHref} class="font-semibold text-panel-text tabular-nums hover:text-accent">
+      {bisnis.teleponTampil}
+    </a>
+  </div>
+</div>
+
+<header class="sticky top-0 z-40 border-b border-border bg-bg/85 backdrop-blur-md supports-[not(backdrop-filter:blur(1px))]:bg-bg">
+  <div class="container-site flex h-16 items-center justify-between gap-4 lg:h-[4.5rem]">
+    <a href={homeHref} class="-m-1 shrink-0 rounded-md p-1 text-text" aria-label={`Multitangki — ${d.nav.home}`}>
+      <Logo class="h-7 w-auto lg:h-8" />
+    </a>
+
+    <nav aria-label={d.nav.main} class="hidden lg:block">
+      <ul class="flex items-center gap-1">
+        {links.map((l) => (
+          <li>
+            <a
+              href={l.href}
+              aria-current={l.exact ? 'page' : undefined}
+              class:list={[
+                'relative rounded-md px-3 py-2 text-[0.9375rem] font-semibold transition-colors',
+                'after:absolute after:inset-x-3 after:-bottom-[1px] after:h-0.5 after:origin-left after:rounded-full after:bg-accent after:transition-transform',
+                l.current ? 'text-text after:scale-x-100' : 'text-muted hover:text-text after:scale-x-0 hover:after:scale-x-100',
+              ]}
+            >{l.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <div class="hidden lg:block">
+        <LangSwitcher locale={locale} alternates={alternates} fallback={langFallback} />
+      </div>
+      <ThemeToggle locale={locale} />
+      <WaButton locale={locale} class="hidden lg:inline-flex" label="WhatsApp" />
+
+      <details class="group lg:hidden">
+        <summary
+          class="inline-grid size-11 cursor-pointer list-none place-items-center rounded-lg border border-border text-text transition-colors hover:bg-surface-2 [&::-webkit-details-marker]:hidden"
+        >
+          <span class="sr-only group-open:hidden">{d.nav.openMenu}</span>
+          <span class="sr-only hidden group-open:inline">{d.nav.closeMenu}</span>
+          <svg class="size-5 group-open:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" /></svg>
+          <svg class="hidden size-5 group-open:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </summary>
+
+        <div class="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-border bg-surface shadow-xl shadow-black/10">
+          <nav aria-label={d.nav.main} class="container-site py-3">
+            <ul class="divide-y divide-border">
+              {links.map((l) => (
+                <li>
+                  <a
+                    href={l.href}
+                    aria-current={l.exact ? 'page' : undefined}
+                    class:list={[
+                      'flex items-center justify-between py-3.5 text-base font-semibold',
+                      l.current ? 'text-text' : 'text-muted hover:text-text',
+                    ]}
+                  >
+                    <span>{l.label}</span>
+                    <svg class:list={['size-4', l.current ? 'text-accent' : 'text-border']} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <div class="container-site flex flex-wrap items-center justify-between gap-3 border-t border-border py-4">
+            <LangSwitcher locale={locale} alternates={alternates} fallback={langFallback} />
+            <a href={bisnis.teleponHref} class="text-sm font-semibold text-text tabular-nums">{bisnis.teleponTampil}</a>
+          </div>
+          <div class="container-site pb-5">
+            <WaButton locale={locale} class="w-full" />
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>

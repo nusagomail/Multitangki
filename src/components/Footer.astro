@@ -1,0 +1,70 @@
+---
+import type { Locale } from '../i18n/ui';
+import { t } from '../i18n/ui';
+import { pagePath, type PageKey } from '../i18n/routes';
+import { bisnis } from '../data/bisnis';
+import Logo from './Logo.astro';
+import WaButton from './WaButton.astro';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const d = t(locale);
+const keys: PageKey[] = ['home', 'products', 'about', 'blog', 'contact'];
+const year = new Date().getFullYear();
+const heading = 'mb-4 text-xs font-bold uppercase tracking-[0.14em] text-panel-muted';
+---
+<footer class="blueprint blueprint-panel mt-auto bg-panel text-panel-text">
+  <div class="h-1 bg-accent" aria-hidden="true"></div>
+  <div class="container-site grid gap-10 pt-14 pb-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+    <div class="sm:col-span-2 lg:col-span-4">
+      <a href={pagePath('home', locale)} class="inline-block text-panel-text" aria-label={`Multitangki — ${d.nav.home}`}>
+        <Logo class="h-8 w-auto" />
+      </a>
+      <p class="mt-4 max-w-sm text-sm leading-relaxed text-panel-muted">{d.footer.tagline}</p>
+      <WaButton locale={locale} class="mt-6" />
+    </div>
+
+    <div class="lg:col-span-3">
+      <h2 class={heading}>{d.footer.contact}</h2>
+      <dl class="space-y-4 text-sm">
+        <div>
+          <dt class="sr-only">{d.footer.address}</dt>
+          <dd><address class="leading-relaxed not-italic">{bisnis.alamatSatuBaris}</address></dd>
+        </div>
+        <div>
+          <dt class="sr-only">{d.buttons.call}</dt>
+          <dd><a href={bisnis.teleponHref} class="font-semibold tabular-nums underline decoration-panel-border underline-offset-4 hover:text-accent hover:decoration-accent">{bisnis.teleponTampil}</a></dd>
+        </div>
+        <div>
+          <dt class="text-panel-muted">{d.footer.hours}</dt>
+          <dd class="mt-1">{bisnis.jam[locale]}</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="lg:col-span-3">
+      <h2 class={heading}>{d.footer.serviceArea}</h2>
+      <p class="text-lg font-bold">{d.footer.serviceAreaValue}</p>
+      <p class="mt-3 flex items-center gap-2 text-sm text-panel-muted">
+        <span class="size-1.5 rounded-full bg-accent" aria-hidden="true"></span>
+        <span>{d.footer.workshop}: <span class="text-panel-text">{d.footer.workshopValue}</span></span>
+      </p>
+    </div>
+
+    <nav class="lg:col-span-2" aria-label={d.footer.pages}>
+      <h2 class={heading}>{d.footer.pages}</h2>
+      <ul class="space-y-2.5 text-sm">
+        {keys.map((k) => (
+          <li><a href={pagePath(k, locale)} class="hover:text-accent">{d.nav[k]}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+
+  <div class="border-t border-panel-border">
+    <div class="container-site flex flex-col gap-2 pt-6 pb-24 text-xs text-panel-muted sm:flex-row sm:items-center sm:justify-between sm:pb-6">
+      <p>© {year} Multitangki. {d.footer.rights}</p>
+      <a href={pagePath('privacy', locale)} class="hover:text-panel-text">{d.nav.privacy}</a>
+    </div>
+  </div>
+</footer>

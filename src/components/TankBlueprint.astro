@@ -1,0 +1,45 @@
+---
+/** Decorative line drawing of a horizontal tank in technical-drawing style. */
+interface Props { class?: string }
+const { class: className = '' } = Astro.props;
+---
+<svg class={className} viewBox="0 0 480 340" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <g stroke="currentColor" stroke-width="1.25" stroke-linejoin="round">
+    <!-- centre line -->
+    <path d="M28 180h424" stroke-dasharray="18 5 3 5" opacity="0.45" />
+    <path d="M240 70v250" stroke-dasharray="18 5 3 5" opacity="0.3" />
+    <!-- shell with dished heads -->
+    <path d="M100 110h280a42 70 0 0 1 0 140H100a42 70 0 0 1 0-140Z" stroke-width="1.75" />
+    <path d="M100 110a14 70 0 0 1 0 140M380 110a14 70 0 0 0 0 140" stroke-dasharray="4 4" opacity="0.6" />
+    <!-- circumferential seams -->
+    <path d="M193 110v140M287 110v140" opacity="0.55" />
+    <!-- manhole + nozzles -->
+    <path d="M218 110V92h44v18M212 92h56" stroke-width="1.5" />
+    <path d="M140 110v-12h16v12M136 98h24M330 110v-10h12v10M326 100h20" />
+    <path d="M352 250v14h12v-14M348 264h20" />
+    <!-- saddles -->
+    <path d="M128 244l-14 46h64l-14-46M318 244l-14 46h64l-14-46" />
+    <path d="M96 292h288" stroke-width="1.5" />
+    <path d="M96 292l-6 6M120 292l-6 6M144 292l-6 6M168 292l-6 6M312 292l-6 6M336 292l-6 6M360 292l-6 6M384 292l-6 6" opacity="0.5" />
+    <!-- dimension: length -->
+    <g opacity="0.7">
+      <path d="M58 300v32M422 300v32M58 322h364" />
+      <path d="M58 322l9-3v6zM422 322l-9-3v6z" fill="currentColor" />
+    </g>
+    <!-- dimension: diameter -->
+    <g opacity="0.7">
+      <path d="M392 110h66M392 250h66M450 110v140" />
+      <path d="M450 110l-3 9h6zM450 250l-3-9h6z" fill="currentColor" />
+    </g>
+  </g>
+  <g fill="currentColor" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" opacity="0.8">
+    <text x="236" y="318" text-anchor="middle">L</text>
+    <text x="462" y="184">Ø</text>
+  </g>
+  <!-- callout -->
+  <g stroke="var(--color-accent)" stroke-width="1.5">
+    <circle cx="240" cy="94" r="26" stroke-dasharray="5 4" />
+    <path d="M258 75l34-34h58" />
+  </g>
+  <text x="296" y="35" fill="var(--color-accent)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.5">DETAIL A</text>
+</svg>

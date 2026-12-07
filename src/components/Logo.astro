@@ -1,0 +1,37 @@
+---
+interface Props {
+  class?: string;
+  /** Show the tank mark next to the wordmark. */
+  mark?: boolean;
+}
+const { class: className = '', mark = true } = Astro.props;
+const width = mark ? 196 : 156;
+---
+<svg
+  class={className}
+  viewBox={`0 0 ${width} 32`}
+  height="32"
+  width={width}
+  role="img"
+  aria-label="Multitangki"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  {mark && (
+    <g aria-hidden="true">
+      <rect x="9" y="1" width="8" height="4" rx="1" fill="currentColor" />
+      <rect x="2" y="4" width="22" height="27" rx="5" fill="var(--color-accent)" />
+      <path d="M2 13.5h22M2 21.5h22" stroke="var(--color-on-accent)" stroke-width="1.75" opacity="0.55" />
+    </g>
+  )}
+  <text
+    x={mark ? 36 : 0}
+    y="24"
+    fill="currentColor"
+    font-family="'Plus Jakarta Sans Variable','Plus Jakarta Sans Fallback',system-ui,sans-serif"
+    font-size="23"
+    font-weight="800"
+    letter-spacing="-0.6"
+    textLength="156"
+    lengthAdjust="spacingAndGlyphs"
+  >Multitangki</text>
+</svg>
