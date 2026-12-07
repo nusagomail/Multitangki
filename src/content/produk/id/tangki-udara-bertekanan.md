@@ -6,7 +6,7 @@ slug: tangki-udara-bertekanan
 nama: Tangki Udara Bertekanan
 namaAlternatif: Air Receiver Tank
 urutan: 2
-ringkasan: "Tangki udara bertekanan (air receiver) menampung udara dari kompresor agar suplai ke peralatan pneumatik lebih stabil. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, posisi, material, sampai kelengkapan, dan mengirimkannya ke seluruh Indonesia."
+ringkasan: "Tangki udara bertekanan (air receiver) menampung udara dari kompresor agar suplai ke peralatan pneumatik lebih stabil. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, posisi, material, hingga kelengkapan, dan mengirimkannya ke seluruh Indonesia."
 deskripsiMeta: "Tangki udara bertekanan (air receiver) custom untuk kompresor dan sistem pneumatik. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
   - src: ../../../assets/produk/air-receiver-tank/placeholder.svg
@@ -24,19 +24,19 @@ bisaDisesuaikan:
   - "Perlengkapan seperti safety valve, pressure gauge, drain valve, serta nozzle inlet dan outlet"
   - "Manhole atau lubang inspeksi dan titik penyambungan sesuai kebutuhan"
 infoKonsultasi:
-  - "Tekanan kerja yang dibutuhkan dan jenis kompresor yang dipakai"
+  - "Tekanan kerja yang dibutuhkan dan jenis kompresor yang digunakan"
   - "Perkiraan kapasitas dan ukuran ruang pemasangan"
   - "Posisi tangki (vertikal atau horizontal) dan kondisi lingkungan pemasangan"
   - "Perlengkapan yang dibutuhkan dan lokasi pengiriman"
 faq:
-  - tanya: "Apakah tangki udara bertekanan bisa dibuat sesuai ukuran saya?"
-    jawab: "Bisa. Setiap tangki Multitangki dibuat khusus sesuai permintaan Anda, jadi kapasitas, dimensi, bentuk, material, dan perlengkapannya mengikuti kebutuhan di lapangan. Tidak ada ukuran baku yang harus diikuti."
-  - tanya: "Apakah bisa dikirim ke luar Bogor dan Tangerang?"
-    jawab: "Bisa. Workshop kami ada di Bogor dan Tangerang, tetapi tangki dapat dikirim ke seluruh Indonesia. Lokasi pengiriman cukup disampaikan saat konsultasi."
+  - tanya: "Apakah tangki udara bertekanan dapat dibuat sesuai ukuran yang saya butuhkan?"
+    jawab: "Ya. Setiap tangki Multitangki dibuat khusus sesuai permintaan Anda, sehingga kapasitas, dimensi, bentuk, material, dan perlengkapannya mengikuti kebutuhan di lapangan. Tidak ada ukuran baku yang harus diikuti."
+  - tanya: "Apakah tangki dapat dikirim ke luar Bogor dan Tangerang?"
+    jawab: "Ya. Workshop kami berada di Bogor dan Tangerang, tetapi tangki dapat dikirim ke seluruh Indonesia. Lokasi pengiriman cukup disampaikan saat konsultasi."
   - tanya: "Bagaimana cara meminta penawaran?"
-    jawab: "Klik tombol WhatsApp di halaman ini, lalu ceritakan kebutuhan Anda seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
+    jawab: "Tekan tombol WhatsApp di halaman ini, lalu sampaikan kebutuhan Anda, seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
   - tanya: "Berapa lama pembuatannya?"
-    jawab: "Lamanya bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
+    jawab: "Waktu pembuatan bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
   - tanya: "Perlengkapan apa saja yang biasa dipasang pada tangki udara bertekanan?"
     jawab: "Umumnya tangki dilengkapi safety valve sebagai pengaman tekanan, pressure gauge untuk memantau tekanan, dan drain valve untuk membuang kondensat air. Perlengkapan lain disesuaikan dengan sistem Anda dan dibahas saat konsultasi."
   - tanya: "Mengapa tangki udara bertekanan perlu dirancang sesuai tekanan kerja?"
@@ -51,12 +51,12 @@ Tangki udara bertekanan (air receiver) adalah bejana tertutup yang menampung uda
 
 ## Dibuat sesuai pesanan
 
-Di Multitangki, tangki udara bertekanan dibuat khusus untuk Anda. Anda menentukan kapasitas dan dimensi, memilih posisi vertikal atau horizontal, lalu menentukan material plat besi atau stainless dan ketebalan plat yang sesuai tekanan kerja. Finishing dan pengecatan juga bisa disesuaikan.
+Di Multitangki, tangki udara bertekanan dibuat khusus untuk Anda. Anda menentukan kapasitas dan dimensi, memilih posisi vertikal atau horizontal, lalu menentukan material plat besi atau stainless dan ketebalan plat yang sesuai tekanan kerja. Finishing dan pengecatan juga dapat disesuaikan.
 
-## Perlengkapan yang bisa ditambahkan
+## Perlengkapan yang dapat ditambahkan
 
-Tangki dapat dilengkapi safety valve, pressure gauge, drain valve, serta nozzle inlet dan outlet. Manhole atau lubang inspeksi juga bisa ditambahkan. Daftar perlengkapan kita susun bersama saat konsultasi.
+Tangki dapat dilengkapi safety valve, pressure gauge, drain valve, serta nozzle inlet dan outlet. Manhole atau lubang inspeksi juga dapat ditambahkan. Daftar perlengkapan akan kami susun bersama Anda saat konsultasi.
 
 ## Cara memesan
 
-Hubungi kami lewat WhatsApp dan ceritakan kebutuhan Anda, termasuk tekanan kerja. Kami akan membantu menyusun spesifikasi, lalu membuat tangki di workshop Bogor atau Tangerang dan mengirimkannya ke lokasi Anda di seluruh Indonesia.
+Hubungi kami melalui WhatsApp dan sampaikan kebutuhan Anda, termasuk tekanan kerja. Kami akan membantu menyusun spesifikasi, lalu membuat tangki di workshop Bogor atau Tangerang dan mengirimkannya ke lokasi Anda di seluruh Indonesia.

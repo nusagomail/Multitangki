@@ -30,8 +30,8 @@ export const en: Dict = {
     next: 'Next',
     page: 'Page',
     ctaTitle: 'Need a tank built to your requirements?',
-    ctaText: 'Tell us what you need on WhatsApp. Our team will help you settle on the right design.',
-    ctaTextProduct: 'Tell us what you need for {product} on WhatsApp. Our team is ready to help.',
+    ctaText: 'Share your requirements on WhatsApp. Our team will help you determine the right design.',
+    ctaTextProduct: 'Share your {product} requirements on WhatsApp. Our team is ready to help.',
   },
   theme: {
     light: 'Light mode',

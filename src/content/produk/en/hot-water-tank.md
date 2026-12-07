@@ -1,6 +1,6 @@
 ---
 # TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
-# TODO-KONFIRMASI: elemen pemanas, coil, termostat, dan safety valve disediakan atau hanya tangki dan insulasi
+# Dikonfirmasi pemilik: elemen pemanas, coil, termostat, dan katup pengaman disediakan sesuai permintaan klien
 kunci: hot-water-tank
 slug: hot-water-tank
 nama: Hot Water Tank
@@ -21,9 +21,9 @@ bisaDisesuaikan:
   - "Tank shape and position, vertical or horizontal"
   - "Material, mild steel (carbon steel) or stainless steel, and plate thickness to suit the use"
   - "Thermal insulation and outer cladding to keep the water hot"
-  - "Mounting for an electric heating element or a heating coil (heat exchanger)"
+  - "An electric heating element or heating coil (heat exchanger), supplied on request"
   - "Nozzles for cold water inlet, hot water outlet, circulation, and drain"
-  - "Mountings for a thermometer, thermostat, pressure gauge, and safety valve"
+  - "A thermometer, thermostat, pressure gauge, and safety valve, supplied on request"
   - "A manhole or inspection opening, and tank legs or saddles"
 infoKonsultasi:
   - "Estimated daily hot water use and the temperature you need"
@@ -34,15 +34,15 @@ faq:
   - tanya: "Can Multitangki build a hot water tank to my own size?"
     jawab: "Yes. Every tank is made to your request, so capacity, dimensions, shape, material, and fittings follow what you need on site. There are no fixed sizes you have to choose from."
   - tanya: "Can you deliver outside Bogor and Tangerang?"
-    jawab: "Yes. Our workshops are in Bogor and Tangerang, but tanks can be delivered anywhere in Indonesia. Just tell us the delivery location during the consultation."
-  - tanya: "How do I request a quote?"
-    jawab: "Click the WhatsApp button on this page and tell us what you need, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you work out the specification."
+    jawab: "Yes. Our workshops are located in Bogor and Tangerang, and tanks can be delivered anywhere in Indonesia. Simply let us know the delivery location during the consultation."
+  - tanya: "How do I request a quotation?"
+    jawab: "Press the WhatsApp button on this page and share your requirements, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you prepare the specification."
   - tanya: "How long does it take to build?"
     jawab: "It depends on the specification you request. We discuss the estimated time together during the consultation, once your requirements are clear."
   - tanya: "Does a hot water tank need insulation?"
     jawab: "Usually, yes. Insulation helps keep the water hot and reduces wasted heat. The type and thickness of insulation are discussed during the consultation to suit your use."
-  - tanya: "Is the heater included?"
-    jawab: "We cover this during the consultation. The tank can be prepared for an electric heating element, a coil from a boiler, or another heat source to suit your system."
+  - tanya: "Can you supply the heating element, thermostat, and safety valve?"
+    jawab: "Yes, on request. We can supply an electric heating element, heating coil, thermostat, and safety valve, or prepare the tank for equipment you already have. We match the options to your system during the consultation."
 terkait:
   - water-storage-tank
   - air-receiver-tank
@@ -58,7 +58,7 @@ At Multitangki, hot water tanks are made specifically for you. You decide the si
 
 ## Parts and fittings
 
-A tank can be fitted with a mounting for a heating element or heating coil, inlet, outlet, circulation, and drain nozzles, mountings for a thermometer, thermostat, pressure gauge, and safety valve, a manhole, and tank legs or saddles. We work out the arrangement together during the consultation.
+On request, the tank can be supplied with an electric heating element or heating coil, a thermostat, thermometer, pressure gauge, and safety valve. It also comes with inlet, outlet, circulation, and drain nozzles, a manhole, and tank legs or saddles. We will finalize the arrangement with you during the consultation.
 
 ## Safety
 

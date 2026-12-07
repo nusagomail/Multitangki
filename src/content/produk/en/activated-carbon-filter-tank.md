@@ -33,9 +33,9 @@ faq:
   - tanya: "Can Multitangki build an activated carbon filter tank to my own size?"
     jawab: "Yes. Every tank is made to your request, so capacity, dimensions, shape, material, and fittings follow what you need on site. There are no fixed sizes you have to choose from."
   - tanya: "Can you deliver outside Bogor and Tangerang?"
-    jawab: "Yes. Our workshops are in Bogor and Tangerang, but tanks can be delivered anywhere in Indonesia. Just tell us the delivery location during the consultation."
-  - tanya: "How do I request a quote?"
-    jawab: "Click the WhatsApp button on this page and tell us what you need, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you work out the specification."
+    jawab: "Yes. Our workshops are located in Bogor and Tangerang, and tanks can be delivered anywhere in Indonesia. Simply let us know the delivery location during the consultation."
+  - tanya: "How do I request a quotation?"
+    jawab: "Press the WhatsApp button on this page and share your requirements, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you prepare the specification."
   - tanya: "How long does it take to build?"
     jawab: "It depends on the specification you request. We discuss the estimated time together during the consultation, once your requirements are clear."
   - tanya: "Is the activated carbon included?"
@@ -57,7 +57,7 @@ At Multitangki, activated carbon filter tanks are made specifically for you. You
 
 ## Parts and fittings
 
-A tank can be fitted with a distributor and underdrain inside, inlet, outlet, and backwash piping with valves, a manhole for maintenance, media fill openings, and a pressure gauge. We work out the arrangement together during the consultation.
+A tank can be fitted with a distributor and underdrain inside, inlet, outlet, and backwash piping with valves, a manhole for maintenance, media fill openings, and a pressure gauge. We will finalize the arrangement with you during the consultation.
 
 ## How to order
 

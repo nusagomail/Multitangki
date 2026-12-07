@@ -19,7 +19,7 @@ const items = locales.map((l) => ({
   current: l === locale,
 }));
 ---
-<nav aria-label={d.label} class:list={['inline-flex items-center rounded-lg border border-border p-0.5 text-xs font-bold tracking-wider', className]}>
+<nav aria-label={d.label} class:list={['inline-flex shrink-0 items-center rounded-lg border border-border p-0.5 text-xs font-bold tracking-wider', className]}>
   {items.map((it) => (
     <a
       href={it.href}
@@ -28,8 +28,8 @@ const items = locales.map((l) => ({
       aria-current={it.current ? 'true' : undefined}
       title={it.name}
       class:list={[
-        'grid h-9 min-w-10 place-items-center rounded-md px-2 uppercase transition-colors',
-        it.current ? 'bg-text text-bg' : 'text-muted hover:text-text',
+        'grid h-8 min-w-9 place-items-center rounded-md px-1.5 uppercase transition-colors sm:h-9 sm:min-w-10 sm:px-2',
+        it.current ? 'bg-text text-bg' : 'text-text hover:bg-surface-2',
       ]}
     >
       <span aria-hidden="true">{it.locale}</span>

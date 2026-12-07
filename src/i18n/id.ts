@@ -29,8 +29,8 @@ export const id = {
     next: 'Berikutnya',
     page: 'Halaman',
     ctaTitle: 'Butuh tangki sesuai kebutuhan Anda?',
-    ctaText: 'Ceritakan kebutuhan Anda lewat WhatsApp. Tim kami siap membantu menentukan rancangan yang sesuai.',
-    ctaTextProduct: 'Ceritakan kebutuhan Anda untuk {product} lewat WhatsApp. Tim kami siap membantu.',
+    ctaText: 'Sampaikan kebutuhan Anda melalui WhatsApp. Tim kami siap membantu menentukan rancangan yang tepat.',
+    ctaTextProduct: 'Sampaikan kebutuhan {product} Anda melalui WhatsApp. Tim kami siap membantu.',
   },
   theme: {
     light: 'Mode terang',
@@ -44,8 +44,8 @@ export const id = {
   },
   product: {
     uses: 'Kegunaan',
-    customizable: 'Yang Bisa Disesuaikan',
-    prepare: 'Siapkan Info Ini Saat Konsultasi',
+    customizable: 'Yang Dapat Disesuaikan',
+    prepare: 'Informasi yang Perlu Disiapkan',
     orderFlow: 'Alur Pemesanan',
     faq: 'Pertanyaan Umum',
     relatedProducts: 'Produk Terkait',

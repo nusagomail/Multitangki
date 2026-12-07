@@ -24,13 +24,13 @@ const { Content } = await render(entry);
 const copy = {
   id: {
     title: (n: string, a: string) => `${n} (${a}) Custom | Multitangki`,
-    ask: (p: string) => `Tanya ${p} via WhatsApp`,
+    ask: (p: string) => `Konsultasikan ${p} via WhatsApp`,
     facts: ['Dibuat sesuai pesanan', 'Workshop Bogor & Tangerang', 'Kirim ke seluruh Indonesia'],
-    customNote: 'Semua poin di bawah ditentukan sesuai kebutuhan Anda, tanpa ukuran baku.',
-    prepareNote: 'Informasi ini membantu kami menyiapkan rancangan dan penawaran lebih cepat saat Anda chat di WhatsApp.',
+    customNote: 'Seluruh poin berikut ditentukan sesuai kebutuhan Anda, tanpa ukuran baku.',
+    prepareNote: 'Informasi ini membantu kami menyiapkan rancangan dan penawaran lebih cepat saat Anda menghubungi kami melalui WhatsApp.',
     order: [
-      { title: 'Konsultasi', text: 'Ceritakan kebutuhan Anda lewat WhatsApp.' },
-      { title: 'Penawaran', text: 'Kami susun spesifikasi dan penawaran sesuai kebutuhan.' },
+      { title: 'Konsultasi', text: 'Sampaikan kebutuhan Anda melalui WhatsApp.' },
+      { title: 'Penawaran', text: 'Kami menyusun spesifikasi dan penawaran sesuai kebutuhan Anda.' },
       { title: 'Fabrikasi', text: 'Tangki dibuat di workshop kami di Bogor atau Tangerang.' },
       { title: 'Pengiriman', text: 'Tangki dikirim ke lokasi Anda di seluruh Indonesia.' },
     ],
@@ -40,10 +40,10 @@ const copy = {
     ask: (p: string) => `Ask about ${p} on WhatsApp`,
     facts: ['Built to order', 'Bogor & Tangerang workshops', 'Delivery across Indonesia'],
     customNote: 'Everything below is set to your requirements, with no fixed sizes.',
-    prepareNote: 'Having this ready helps us prepare a design and quote faster when you chat with us on WhatsApp.',
+    prepareNote: 'Having this information ready helps us prepare a design and quotation faster when you contact us on WhatsApp.',
     order: [
-      { title: 'Consultation', text: 'Tell us what you need on WhatsApp.' },
-      { title: 'Quotation', text: 'We put together a specification and quote for your needs.' },
+      { title: 'Consultation', text: 'Share your requirements on WhatsApp.' },
+      { title: 'Quotation', text: 'We prepare a specification and quotation for your needs.' },
       { title: 'Fabrication', text: 'The tank is built in our workshop in Bogor or Tangerang.' },
       { title: 'Delivery', text: 'The tank is delivered to your site anywhere in Indonesia.' },
     ],

@@ -17,7 +17,7 @@ file produk di `src/content/produk/` (tidak tampil di situs).
 
 - [ ] Filter karbon aktif: apakah media karbon aktif disediakan Multitangki atau hanya tangkinya? Konfirmasi juga apakah tangki dipakai untuk air minum (bahan/lapisan food-grade tidak diklaim saat ini).
 - [ ] Filter pasir: apakah media filter (pasir silika, dll.) dan katup otomatis disediakan Multitangki atau hanya tangkinya? FAQ saat ini menjawab umum, "dibahas saat konsultasi".
-- [ ] Tangki air panas: apakah elemen pemanas listrik, coil pemanas, termostat, dan katup pengaman (safety valve) disediakan Multitangki atau hanya tangki dan insulasinya? Saat ini ditulis sebagai opsi yang "dibahas saat konsultasi".
+- [x] Tangki air panas: elemen pemanas listrik, coil pemanas, termostat, dan katup pengaman disediakan **sesuai permintaan klien** (dijawab pemilik). FAQ sudah diperbarui.
 - [ ] Tangki air panas: material insulasi yang biasa dipakai (glasswool, polyurethane, dll.) dan apakah tangki bertekanan mengikuti standar tertentu? Tidak diklaim saat ini; teks menyebut insulasi secara umum.
 - [ ] Pengolahan air limbah: apakah Multitangki ikut merancang proses pengolahan (IPAL) atau hanya fabrikasi tangkinya? Tidak ada klaim kesesuaian baku mutu air limbah; teks menyatakan tangki dibuat sesuai spesifikasi dari klien.
 - [ ] Penyimpanan air: apakah tangki untuk air minum (food-grade) ditawarkan? Tidak diklaim saat ini; FAQ menjawab "bergantung material dan lapisan".

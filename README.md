@@ -88,6 +88,17 @@ Job Lighthouse di GitHub Actions bersifat advisory (`continue-on-error`): kegaga
    Untuk video YouTube: `import YouTube from '../../../components/YouTube.astro';` lalu `<YouTube id="XXXXXXXXXXX" title="..." locale="id" />`.
 4. Jangan cantumkan harga, angka spesifikasi baku, atau klaim sertifikasi. Teks yang belum pasti tandai
    `TODO-KONFIRMASI` (`npm run test:dist` gagal bila penanda ini lolos ke `dist/`).
+5. Daftarkan kata kunci artikel di `src/data/kata-kunci.ts` (`kataKunciArtikel`, dengan nilai `kunci` yang sama).
+
+## Kata kunci per halaman
+
+Setiap halaman punya satu kata kunci utama per bahasa, tercatat di `src/data/kata-kunci.ts`
+(beranda, produk, tentang, kontak, blog, tiap produk, dan tiap artikel). Kata kunci utama wajib
+muncul di judul halaman (`<title>`), H1, deskripsi meta, dan paragraf pembuka.
+
+`npm run test:dist` memeriksa aturan ini pada hasil build. Jika Anda mengubah judul, deskripsi,
+atau paragraf pembuka sebuah halaman, pastikan kata kuncinya tetap ada, atau ubah kata kuncinya
+di file tersebut. Kata kunci pendukung dipakai secara alami di isi halaman, tidak diuji.
 
 ## Deploy ke Cloudflare (Workers Builds)
 
