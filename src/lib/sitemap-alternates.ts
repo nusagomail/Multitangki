@@ -1,5 +1,6 @@
 // Sitemap hreflang alternates. @astrojs/sitemap's i18n option only pairs identical paths, but our
 // ID/EN slugs differ, so we build the pairs from the route map, product slugId and blog `kunci`.
+import { execFileSync } from 'node:child_process';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { locales, type Locale } from '../i18n/ui';
@@ -10,6 +11,9 @@ export interface BlogMeta {
   locale: Locale;
   slug: string;
   kunci?: string;
+  /** Raw frontmatter dates (YYYY-MM-DD). */
+  terbit?: string;
+  diperbarui?: string;
 }
 
 export interface SitemapLink {
@@ -72,8 +76,68 @@ export function readBlogMeta(roots: string[]): BlogMeta[] {
       const fm = /^---\r?\n([\s\S]*?)\r?\n---/.exec(readFileSync(file, 'utf8'))?.[1] ?? '';
       if (/^draft:\s*true\s*$/m.test(fm)) continue;
       const kunci = /^kunci:\s*["']?([^"'\r\n]+?)["']?\s*$/m.exec(fm)?.[1];
-      out.push({ locale: locale as Locale, slug: rest.join('/'), ...(kunci ? { kunci } : {}) });
+      const date = (k: string) => new RegExp(`^${k}:\\s*["']?([^"'\\r\\n]+?)["']?\\s*$`, 'm').exec(fm)?.[1];
+      const terbit = date('terbit');
+      const diperbarui = date('diperbarui');
+      out.push({
+        locale: locale as Locale,
+        slug: rest.join('/'),
+        ...(kunci ? { kunci } : {}),
+        ...(terbit ? { terbit } : {}),
+        ...(diperbarui ? { diperbarui } : {}),
+      });
     }
   }
   return out;
+}
+
+export interface LastmodContext {
+  blog: BlogMeta[];
+  /** ISO date of the product page's last change, or undefined when unknown. */
+  productDate: (path: string) => string | undefined;
+}
+
+const iso = (d: string): string | undefined => {
+  const t = new Date(d);
+  return Number.isNaN(t.getTime()) ? undefined : t.toISOString();
+};
+
+/** Content file behind a product URL path (`/produk/<slug>/` or `/en/products/<key>/`), if it is one. */
+export function productFileFor(path: string): string | undefined {
+  for (const l of locales) {
+    const base = pagePath('products', l);
+    if (!path.startsWith(base) || path === base) continue;
+    const slug = path.slice(base.length).replace(/\/$/, '');
+    if (slug.includes('/')) continue;
+    return `src/content/produk/${l}/${slug}.md`;
+  }
+  return undefined;
+}
+
+/** Last git commit date (ISO) of a file; undefined when git or history is unavailable. */
+export function gitLastCommit(file: string): string | undefined {
+  try {
+    const out = execFileSync('git', ['log', '-1', '--format=%cI', '--', file], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).trim();
+    return out || undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+/** <lastmod> for a sitemap URL path: blog posts, blog index and product pages only. */
+export function lastmodFor(path: string, ctx: LastmodContext): string | undefined {
+  const postDate = (p: BlogMeta) => iso(p.diperbarui ?? p.terbit ?? '');
+  for (const l of locales) {
+    const mine = ctx.blog.filter((p) => p.locale === l);
+    if (path === blogIndexPath(l)) {
+      const dates = mine.map(postDate).filter((d): d is string => !!d).sort();
+      return dates[dates.length - 1];
+    }
+    const post = mine.find((p) => blogPath(p.slug, l) === path);
+    if (post) return postDate(post);
+  }
+  return productFileFor(path) ? ctx.productDate(path) : undefined;
 }

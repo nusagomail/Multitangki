@@ -16,7 +16,10 @@ npm run preview      # sajikan dist/ lewat wrangler di http://localhost:8787 (de
 
 `SITE_URL` dibaca saat build (default `http://localhost:4321`). Situs hanya bisa diindeks mesin pencari
 bila host-nya bukan `localhost`/`127.0.0.1` dan tidak berakhiran `workers.dev`; selain itu semua halaman
-otomatis `noindex` dan `robots.txt` memblokir semuanya.
+otomatis `noindex` dan `robots.txt` memblokir semuanya. Bila `CI` atau `WORKERS_CI` aktif tanpa `SITE_URL`,
+build sengaja gagal agar canonical tidak pernah mengarah ke localhost.
+
+Daftar hal yang perlu dikonfirmasi pemilik sebelum rilis: [docs/konfirmasi-pemilik.md](docs/konfirmasi-pemilik.md).
 
 ## Pengujian
 
@@ -26,6 +29,9 @@ npm run test:dist                 # build preview + produksi, lalu cek isi dist/
 npx playwright test --trace off   # end-to-end, responsif 360 px, aksesibilitas (axe) terang & gelap
 npm audit --omit=dev              # harus 0 kerentanan high/critical
 ```
+
+`npm run test:e2e` membangun ulang `dist/` dengan fixture pengujian (`INCLUDE_FIXTURES=1`) dan `SITE_URL`
+lokal. Jangan pernah men-deploy `dist/` hasil perintah itu secara manual; selalu build ulang lewat `npm run build`.
 
 Screenshot untuk ditinjau (beranda, produk, artikel; 360/768/1280 px; terang/gelap) tersimpan di
 `test-results/responsive/`.
@@ -39,6 +45,7 @@ npx lhci autorun     # konfigurasi di lighthouserc.json, laporan di test-results
 ```
 
 Bila Chrome tidak ditemukan otomatis, set `CHROME_PATH=/path/ke/chrome`.
+Job Lighthouse di GitHub Actions bersifat advisory (`continue-on-error`): kegagalannya tidak menggagalkan workflow.
 
 ## Menambah foto produk
 
@@ -89,17 +96,21 @@ Bila Chrome tidak ditemukan otomatis, set `CHROME_PATH=/path/ke/chrome`.
 - [ ] Build command: `npm run build`
 - [ ] Deploy command: `npx wrangler deploy`
 - [ ] Variabel lingkungan build:
-  - `SITE_URL=https://multitangki.<subdomain>.workers.dev`
+  - `SITE_URL=https://multitangki.<subdomain>.workers.dev` (setel sebagai **Build variable** di Workers Builds;
+    variabel runtime tidak berpengaruh karena nilainya dibaca saat build)
   - (opsional) `CF_ANALYTICS_TOKEN=<token Cloudflare Web Analytics>`
 - [ ] Simpan dan jalankan deploy. Buka URL `workers.dev`, cek beberapa halaman dan tombol WhatsApp.
       Selama di `workers.dev` situs sengaja `noindex`.
 
 ## Checklist pindah ke domain sendiri
 
-- [ ] Ubah variabel `SITE_URL` menjadi domain final, misalnya `https://multitangki.com`.
+- [ ] Ubah `SITE_URL` menjadi domain final, misalnya `https://multitangki.com`. Harus berupa **Build variable**
+      di Workers Builds (Settings → Build → Variables and secrets); variabel runtime tidak berpengaruh.
 - [ ] Worker → **Settings** → **Domains & Routes** → **Add** → **Custom Domain**, isi domain (dan `www` bila perlu).
 - [ ] Di `wrangler.jsonc` ubah `"workers_dev": true` menjadi `"workers_dev": false`, commit dan push.
       Wajib: build produksi bisa diindeks, jadi bila tetap tersaji di `*.workers.dev` akan muncul konten duplikat.
+- [ ] Buat redirect `www` → apex (mis. Redirect Rule `https://www.multitangki.com/*` → `https://multitangki.com/${1}`, 301)
+      agar hanya satu host yang dikanonikalkan.
 - [ ] Redeploy (push ke branch produksi atau **Retry deployment**), lalu cek `https://<domain>/robots.txt` berisi
       `Allow: /` dan halaman tidak lagi `noindex`.
 - [ ] Google Search Console: tambahkan properti domain, verifikasi lewat DNS, submit `https://<domain>/sitemap-index.xml`.

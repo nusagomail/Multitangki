@@ -9,6 +9,8 @@ export interface LlmsProduct {
   aplikasi: string[];
   bisaDisesuaikan: string[];
   faq: { tanya: string; jawab: string }[];
+  /** Markdown body text of the product page. */
+  body?: string;
 }
 
 const abs = (site: URL, path: string) => new URL(path, site).href;
@@ -60,12 +62,13 @@ export function buildLlmsFull(site: URL, locale: Locale, produk: LlmsProduct[]):
   const l = labels[locale];
   const sections = produk.map((p) => {
     const faq = p.faq.map((f) => `**${f.tanya}**\n${f.jawab}`).join('\n\n');
+    const body = p.body?.trim() ? `\n${p.body.trim()}\n` : '';
     return `## ${p.nama}
 
 ${abs(site, p.path)}
 
 ${p.ringkasan}
-
+${body}
 ### ${l.uses}
 
 ${p.aplikasi.map((a) => `- ${a}`).join('\n')}

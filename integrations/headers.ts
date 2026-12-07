@@ -43,7 +43,7 @@ export function buildHeaders({ indexable, scriptHashes, analytics }: HeadersOpts
     ...(indexable ? [] : ['X-Robots-Tag: noindex, nofollow']),
   ];
   const immutable = (path: string) => `${path}\n  ! Cache-Control\n  Cache-Control: ${IMMUTABLE}`;
-  return `/*\n${all.map((l) => `  ${l}`).join('\n')}\n\n${immutable('/_astro/*')}\n\n${immutable('/fonts/*')}\n`;
+  return `/*\n${all.map((l) => `  ${l}`).join('\n')}\n\n${immutable('/_astro/*')}\n`;
 }
 
 const SCRIPT_RE = /<script\b([^>]*)>([\s\S]*?)<\/script>/gi;

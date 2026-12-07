@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: media filter dan katup otomatis disediakan atau hanya tangki
 kunci: sand-filter-tank
 slug: tangki-filter-pasir
 nama: Tangki Filter Pasir

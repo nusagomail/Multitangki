@@ -1,7 +1,14 @@
 export function getSiteUrl(
   env: Record<string, string | undefined> = process.env,
 ): URL {
-  const raw = env.SITE_URL?.trim() || 'http://localhost:4321';
+  const configured = env.SITE_URL?.trim();
+  if (!configured && (env.CI || env.WORKERS_CI)) {
+    throw new Error(
+      'SITE_URL is not set but CI/WORKERS_CI is. Set SITE_URL as a *build* variable (e.g. https://multitangki.com) ' +
+        'so canonical URLs and the sitemap never point at localhost.',
+    );
+  }
+  const raw = configured || 'http://localhost:4321';
   return new URL(raw);
 }
 

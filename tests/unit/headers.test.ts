@@ -26,7 +26,7 @@ describe('buildHeaders', () => {
   it('detaches cache-control for immutable assets', () => {
     const h = buildHeaders(base);
     expect(h).toMatch(/\/_astro\/\*\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable/);
-    expect(h).toMatch(/\/fonts\/\*\n  ! Cache-Control\n  Cache-Control: public, max-age=31536000, immutable/);
+    expect(h).not.toContain('/fonts/');
     expect(h).toContain('Cache-Control: public, max-age=0, must-revalidate');
   });
 });

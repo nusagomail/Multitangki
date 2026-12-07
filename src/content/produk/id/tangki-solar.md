@@ -1,4 +1,5 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
 kunci: fuel-tank
 slug: tangki-solar
 nama: Tangki Solar

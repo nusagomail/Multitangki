@@ -12,6 +12,7 @@ export async function loadLlmsProducts(locale: Locale): Promise<LlmsProduct[]> {
     path: productPath(e.data.slug, locale),
     aplikasi: e.data.aplikasi,
     bisaDisesuaikan: e.data.bisaDisesuaikan,
+    body: e.body,
     faq: e.data.faq.map((f) => ({ tanya: f.tanya, jawab: f.jawab })),
   }));
 }

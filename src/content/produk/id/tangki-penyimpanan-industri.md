@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: batas ukuran tangki (workshop vs. on-site)
 kunci: industrial-storage-tank
 slug: tangki-penyimpanan-industri
 nama: Tangki Penyimpanan Industri

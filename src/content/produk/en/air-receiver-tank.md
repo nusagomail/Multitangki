@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: standar tangki bertekanan (uji hidrostatik/acuan bejana tekan) boleh disebut atau tidak
 kunci: air-receiver-tank
 slug: air-receiver-tank
 nama: Air Receiver Tank

@@ -1,3 +1,4 @@
+import { bisnis } from '../data/bisnis';
 import type { Dict } from './id';
 
 export const en: Dict = {
@@ -52,13 +53,13 @@ export const en: Dict = {
     relatedArticles: 'Related Articles',
   },
   footer: {
-    tagline: 'Custom tank fabricator with workshops in Bogor and Tangerang, serving all of Indonesia.',
+    tagline: `Custom tank fabricator with workshops in ${bisnis.workshop.join(' and ')}, serving all of Indonesia.`,
     pages: 'Pages',
     hours: 'Business Hours',
     serviceArea: 'Service Area',
     serviceAreaValue: 'All across Indonesia',
     workshop: 'Workshop',
-    workshopValue: 'Bogor & Tangerang',
+    workshopValue: bisnis.workshop.join(' & '),
     address: 'Address',
     contact: 'Contact',
     rights: 'All rights reserved.',

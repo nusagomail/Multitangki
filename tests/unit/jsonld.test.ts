@@ -45,6 +45,15 @@ describe('jsonld', () => {
     expect(p.image[0]).toBe('https://x.com/a.png');
     expect(rt(p)).toEqual(p);
   });
+  it('product and blog images fall back to og-default.png for SVG', () => {
+    const p: any = productJsonLd(site, { nama: 'N', ringkasan: 'R', path: '/produk/n/', gambar: ['/_astro/p.abc.svg', '/a.png'], locale: 'id' });
+    expect(p.image).toEqual(['https://x.com/og-default.png', 'https://x.com/a.png']);
+    const b: any = blogPostingJsonLd(site, { judul: 'J', deskripsi: 'D', path: '/blog/j/', terbit: new Date(), gambar: '/_astro/c.def.svg', locale: 'id' });
+    expect(b.image).toBe('https://x.com/og-default.png');
+  });
+  it('org description derives workshop cities from bisnis', () => {
+    expect((orgJsonLd(site, 'id') as any).description).toContain('Bogor dan Tangerang');
+  });
   it('blog', () => {
     const d = new Date('2026-01-02T00:00:00Z');
     const b: any = blogPostingJsonLd(site, { judul: 'J', deskripsi: 'D', path: '/blog/j/', terbit: d, gambar: '/i.png', locale: 'id' });

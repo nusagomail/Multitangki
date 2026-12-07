@@ -11,6 +11,7 @@ const mk = (locale: 'id' | 'en'): LlmsProduct[] =>
     aplikasi: ['A1', 'A2'],
     bisaDisesuaikan: ['B1'],
     faq: [{ tanya: 'Q?', jawab: 'J.' }],
+    body: `Isi badan ${k}.`,
   }));
 
 describe('buildLlmsTxt', () => {
@@ -35,6 +36,7 @@ describe('buildLlmsFull', () => {
     expect(out).toContain('# Multitangki');
     expect(out.match(/^## /gm)).toHaveLength(9);
     expect(out).toContain('Q?');
+    expect(out).toContain('Isi badan fuel-tank.');
     expect(out).toContain('https://multitangki.com/produk/tangki-solar/');
   });
 });

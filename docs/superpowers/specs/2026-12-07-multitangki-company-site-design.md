@@ -165,6 +165,7 @@ Slug memakai kata kunci Bahasa Indonesia, karena itulah yang diketik pembeli.
 
 ### 6.4a Dua bahasa (ID/EN)
 - Bahasa Indonesia adalah default, tanpa prefix (`/produk/tangki-solar/`). Bahasa Inggris di bawah `/en/` dengan slug Inggris (`/en/products/fuel-tank/`, `/en/about/`, `/en/contact/`, `/en/blog/…`, `/en/privacy-policy/`). Memakai routing i18n bawaan Astro.
+- Deviasi yang diterima: implementasi memakai peta rute kustom (`src/i18n/routes.ts`), bukan routing i18n bawaan Astro, karena slug diterjemahkan per bahasa (mis. `/produk/tangki-solar/` vs `/en/products/fuel-tank/`).
 - Setiap halaman punya pasangan di bahasa lain. Konten produk dan blog dihubungkan lewat field `kunci` (id terjemahan) di frontmatter; build gagal jika halaman utama/produk tidak punya pasangan.
 - Teks antarmuka (menu, tombol, label) di `src/i18n/id.ts` dan `en.ts`, dengan tipe yang memaksa kedua file berisi kunci yang sama.
 - Pengalih bahasa di header membawa ke **halaman yang sama** di bahasa lain, bukan ke beranda. Tidak ada redirect otomatis berdasarkan bahasa browser (buruk untuk SEO dan cache); bahasa dipilih pengguna.

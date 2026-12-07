@@ -1,3 +1,5 @@
+import { bisnis } from '../data/bisnis';
+
 export const id = {
   meta: { skipToContent: 'Lewati ke konten utama' },
   nav: {
@@ -50,13 +52,13 @@ export const id = {
     relatedArticles: 'Artikel Terkait',
   },
   footer: {
-    tagline: 'Fabrikator tangki custom dengan workshop di Bogor dan Tangerang, melayani seluruh Indonesia.',
+    tagline: `Fabrikator tangki custom dengan workshop di ${bisnis.workshop.join(' dan ')}, melayani seluruh Indonesia.`,
     pages: 'Halaman',
     hours: 'Jam Operasional',
     serviceArea: 'Area Layanan',
     serviceAreaValue: 'Seluruh Indonesia',
     workshop: 'Workshop',
-    workshopValue: 'Bogor & Tangerang',
+    workshopValue: bisnis.workshop.join(' & '),
     address: 'Alamat',
     contact: 'Kontak',
     rights: 'Hak cipta dilindungi.',

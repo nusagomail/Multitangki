@@ -4,9 +4,13 @@ import type { Locale } from '../i18n/ui';
 const abs = (site: URL, p: string): string => new URL(p, site).href;
 const orgId = (site: URL): string => abs(site, '/#organization');
 
+// Structured-data crawlers do not reliably render SVG, so fall back to the default raster social image.
+const imageUrl = (site: URL, p: string): string =>
+  /\.svg(\?|#|$)/i.test(p) ? abs(site, '/og-default.png') : abs(site, p);
+
 const orgDesc: Record<Locale, string> = {
-  id: 'Multitangki adalah fabrikator tangki custom dengan workshop di Bogor dan Tangerang, melayani seluruh Indonesia.',
-  en: 'Multitangki is a custom tank fabricator with workshops in Bogor and Tangerang, serving all of Indonesia.',
+  id: `${bisnis.nama} adalah fabrikator tangki custom dengan workshop di ${bisnis.workshop.join(' dan ')}, melayani seluruh Indonesia.`,
+  en: `${bisnis.nama} is a custom tank fabricator with workshops in ${bisnis.workshop.join(' and ')}, serving all of Indonesia.`,
 };
 
 export function orgJsonLd(site: URL, locale: Locale): object {
@@ -78,7 +82,7 @@ export function productJsonLd(
     name: p.nama,
     description: p.ringkasan,
     url: abs(site, p.path),
-    image: p.gambar.map((g) => abs(site, g)),
+    image: p.gambar.map((g) => imageUrl(site, g)),
     inLanguage: p.locale,
     brand: { '@id': orgId(site) },
     manufacturer: { '@id': orgId(site) },
@@ -99,7 +103,7 @@ export function blogPostingJsonLd(
     description: p.deskripsi,
     url: abs(site, p.path),
     mainEntityOfPage: abs(site, p.path),
-    image: abs(site, p.gambar),
+    image: imageUrl(site, p.gambar),
     datePublished: p.terbit.toISOString(),
     dateModified: (p.diperbarui ?? p.terbit).toISOString(),
     inLanguage: p.locale,

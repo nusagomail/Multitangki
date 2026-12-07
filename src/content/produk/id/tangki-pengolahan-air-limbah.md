@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: ikut merancang proses IPAL atau hanya fabrikasi tangki
 kunci: wastewater-treatment-tank
 slug: tangki-pengolahan-air-limbah
 nama: Tangki Pengolahan Air Limbah

@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: pengaduk/motor dan jaket pemanas disediakan atau hanya tangki dan dudukan
 kunci: mixing-tank
 slug: mixing-tank
 nama: Mixing Tank

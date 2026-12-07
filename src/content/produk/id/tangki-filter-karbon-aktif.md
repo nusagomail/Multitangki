@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: media karbon aktif disediakan atau hanya tangki; air minum/food-grade belum diklaim
 kunci: activated-carbon-filter-tank
 slug: tangki-filter-karbon-aktif
 nama: Tangki Filter Karbon Aktif

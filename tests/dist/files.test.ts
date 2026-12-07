@@ -134,3 +134,14 @@ describe.each([PREVIEW, PROD])('JS budget (%s)', (folder) => {
     }
   });
 });
+
+describe('sitemap lastmod (production build)', () => {
+  it('blog posts and the blog index carry lastmod', () => {
+    const sm = readDist('sitemap-0.xml', PROD);
+    const lastmod = (loc: string) =>
+      new RegExp(`<url><loc>${loc}</loc>[\\s\\S]*?</url>`).exec(sm)?.[0].match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];
+    expect(lastmod('https://multitangki.com/blog/perawatan-air-receiver-tank/')).toMatch(/^\d{4}-\d{2}-\d{2}T/);
+    expect(lastmod('https://multitangki.com/blog/')).toMatch(/^\d{4}-\d{2}-\d{2}T/);
+    expect(lastmod('https://multitangki.com/tentang-kami/')).toBeUndefined();
+  });
+});

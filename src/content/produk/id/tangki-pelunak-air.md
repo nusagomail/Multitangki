@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: resin dan katup kontrol disediakan atau hanya tangki dan tangki garam
 kunci: water-softener-tank
 slug: tangki-pelunak-air
 nama: Tangki Pelunak Air

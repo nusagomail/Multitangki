@@ -1,4 +1,6 @@
 ---
+# TODO-KONFIRMASI: pilihan material "plat besi atau stainless" dan alur "Pemeriksaan" (lihat docs/konfirmasi-pemilik.md)
+# TODO-KONFIRMASI: tangki air minum (food-grade) ditawarkan atau tidak
 kunci: water-storage-tank
 slug: tangki-penyimpanan-air
 nama: Tangki Penyimpanan Air

@@ -41,7 +41,32 @@ describe('sitemap alternates', () => {
   });
   it('reads blog frontmatter and skips drafts', () => {
     const meta = readBlogMeta(['src/content/blog']);
-    expect(meta).toContainEqual({ locale: 'id', slug: 'perawatan-air-receiver-tank', kunci: 'perawatan-air-receiver-tank' });
-    expect(meta).toContainEqual({ locale: 'en', slug: 'air-receiver-tank-maintenance', kunci: 'perawatan-air-receiver-tank' });
+    expect(meta).toContainEqual(expect.objectContaining({ locale: 'id', slug: 'perawatan-air-receiver-tank', kunci: 'perawatan-air-receiver-tank', terbit: '2026-12-07' }));
+    expect(meta).toContainEqual(expect.objectContaining({ locale: 'en', slug: 'air-receiver-tank-maintenance', kunci: 'perawatan-air-receiver-tank', terbit: '2026-12-07' }));
+  });
+});
+
+import { lastmodFor } from '../../src/lib/sitemap-alternates';
+
+describe('lastmodFor', () => {
+  const blog = [
+    { locale: 'id' as const, slug: 'a', terbit: '2026-01-01', diperbarui: '2026-03-01' },
+    { locale: 'id' as const, slug: 'b', terbit: '2026-02-01' },
+    { locale: 'en' as const, slug: 'c', terbit: '2026-05-01' },
+  ];
+  const ctx = { blog, productDate: (_p: string) => '2026-06-01T00:00:00+00:00' as string | undefined };
+  it('uses diperbarui ?? terbit for posts', () => {
+    expect(lastmodFor('/blog/a/', ctx)).toBe(new Date('2026-03-01').toISOString());
+    expect(lastmodFor('/blog/b/', ctx)).toBe(new Date('2026-02-01').toISOString());
+  });
+  it('blog index = newest post of that locale', () => {
+    expect(lastmodFor('/blog/', ctx)).toBe(new Date('2026-03-01').toISOString());
+    expect(lastmodFor('/en/blog/', ctx)).toBe(new Date('2026-05-01').toISOString());
+  });
+  it('products use file date, others omitted', () => {
+    expect(lastmodFor('/produk/tangki-solar/', ctx)).toBe('2026-06-01T00:00:00+00:00');
+    expect(lastmodFor('/en/products/fuel-tank/', ctx)).toBe('2026-06-01T00:00:00+00:00');
+    expect(lastmodFor('/tentang-kami/', ctx)).toBeUndefined();
+    expect(lastmodFor('/blog/unknown/', ctx)).toBeUndefined();
   });
 });
