@@ -8,7 +8,7 @@ export default defineConfig({
   output: 'static',
   site: getSiteUrl().href,
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  build: { format: 'directory', inlineStylesheets: 'never' },
   prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   integrations: [mdx(), sitemap()],
   vite: { plugins: [tailwindcss()] },

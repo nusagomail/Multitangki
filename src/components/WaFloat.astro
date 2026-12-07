@@ -14,8 +14,7 @@ const { locale } = Astro.props;
   aria-label={t(locale).buttons.whatsapp}
   title={t(locale).buttons.whatsapp}
   data-wa-float
-  class="fixed z-50 grid size-14 place-items-center rounded-full bg-wa text-white shadow-(--shadow-float) ring-4 ring-bg/70 transition-transform hover:scale-105 focus-visible:scale-105"
-  style="right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom));"
+  class="fixed right-[max(1rem,env(safe-area-inset-right))] bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 grid size-14 place-items-center rounded-full bg-wa text-white shadow-(--shadow-float) ring-4 ring-bg/70 transition-transform hover:scale-105 focus-visible:scale-105"
 >
   <WaIcon class="size-7" />
 </a>
