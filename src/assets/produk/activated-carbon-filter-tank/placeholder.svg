@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Vertical activated carbon filter column with valve manifold">
-  <rect width="1200" height="800" fill="#f1f5f9"/>
-  <g fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M520 190a100 50 0 0 1 200 0v400a100 50 0 0 1-200 0z" fill="#e2e8f0"/>
-    <path d="M520 380h200" stroke="#94a3b8"/>
-    <path d="M550 420h140M550 460h140M550 500h140M550 540h140" stroke="#94a3b8" stroke-dasharray="6 14"/>
+  <g fill="none" stroke="#7b8ba1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 190a100 50 0 0 1 200 0v400a100 50 0 0 1-200 0z" fill="#8494a8" fill-opacity="0.16"/>
+    <path d="M520 380h200" stroke="#8494a8" stroke-opacity="0.7"/>
+    <path d="M550 420h140M550 460h140M550 500h140M550 540h140" stroke="#8494a8" stroke-opacity="0.7" stroke-dasharray="6 14"/>
     <path d="M620 140v-40h-240v460h140"/>
     <path d="M380 260h-60M380 420h-60"/>
     <circle cx="380" cy="260" r="18"/>

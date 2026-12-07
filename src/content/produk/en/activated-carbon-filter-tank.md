@@ -4,43 +4,59 @@ slug: activated-carbon-filter-tank
 nama: Activated Carbon Filter Tank
 namaAlternatif: Tangki Filter Karbon Aktif
 urutan: 4
-ringkasan: "An activated carbon filter tank holds activated carbon media that helps reduce unwanted odor, color, and taste in water. Multitangki builds each one to order and delivers anywhere in Indonesia."
-deskripsiMeta: "Custom activated carbon filter tanks to help reduce odor, color, and taste in water. Built in Bogor and Tangerang, delivered anywhere in Indonesia."
+ringkasan: "An activated carbon filter tank is a vessel filled with activated carbon media that adsorbs odor, taste, color, and chlorine from water. Multitangki builds each one to your request, from size and material to piping, and delivers anywhere in Indonesia."
+deskripsiMeta: "Custom-made activated carbon filter tanks to remove odor, color, and chlorine from water. Built in Bogor and Tangerang, delivered anywhere in Indonesia."
 gambar:
   - src: ../../../assets/produk/activated-carbon-filter-tank/placeholder.svg
     alt: "Illustration of a vertical activated carbon filter column with pipes and valves on the front"
 aplikasi:
-  - "Reducing odor and color in clean water"
-  - "A follow-up stage after sand filtration in water treatment"
-  - "Treating water for industrial processes"
+  - "Removing odor, taste, and color from clean water"
+  - "Reducing chlorine before water reaches sensitive equipment"
+  - "A follow-up stage after a sand filter in a water treatment line"
+  - "Water polishing for industrial processes and drinking water systems"
 bisaDisesuaikan:
-  - "Capacity and dimensions to match your water flow"
-  - "Tank material to suit the water being treated"
-  - "Piping and valve arrangement"
-  - "Finishing and coating"
-  - "Accessories such as a manhole and sampling points"
+  - "Diameter, height, and capacity to match flow rate and installation space"
+  - "Tank shape and position, vertical or horizontal"
+  - "Material, mild steel (carbon steel) or stainless steel, and plate thickness to suit the use"
+  - "Distributor and underdrain system that holds the media and spreads the flow evenly"
+  - "Inlet, outlet, and backwash piping with valves"
+  - "Manhole, media fill and discharge openings, and a pressure gauge"
+  - "Internal lining and exterior finish to suit the water and environment"
 infoKonsultasi:
-  - "The water problem you want to solve, such as odor or color"
-  - "Estimated water flow you need"
-  - "Available installation space"
-  - "Delivery location and schedule"
+  - "The water source and the problem to solve (odor, taste, color, chlorine)"
+  - "Estimated water flow rate and the result you expect"
+  - "The installation space and any existing piping"
+  - "The media you plan to use and the delivery location"
 faq:
-  - tanya: "Can an activated carbon filter tank be built to my requirements?"
-    jawab: "Yes. Size, material, and piping are tailored to your water treatment system."
-  - tanya: "How is it different from a sand filter?"
-    jawab: "A sand filter removes particles and dirt, while activated carbon helps reduce odor, color, and taste. The two are often installed in sequence."
+  - tanya: "Can Multitangki build a activated carbon filter tank to my own size?"
+    jawab: "Yes. Every tank is made to your request, so capacity, dimensions, shape, material, and fittings follow what you need on site. There are no fixed sizes you have to choose from."
   - tanya: "Can you deliver outside Bogor and Tangerang?"
-    jawab: "Yes. Tanks can be delivered anywhere in Indonesia."
+    jawab: "Yes. Our workshops are in Bogor and Tangerang, but tanks can be delivered anywhere in Indonesia. Just tell us the delivery location during the consultation."
+  - tanya: "How do I request a quote?"
+    jawab: "Click the WhatsApp button on this page and tell us what you need, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you work out the specification."
+  - tanya: "How long does it take to build?"
+    jawab: "It depends on the specification you request. We discuss the estimated time together during the consultation, once your requirements are clear."
+  - tanya: "Is the activated carbon included?"
+    jawab: "We cover this during the consultation. We can build the tank, and the carbon media inside is chosen to suit your water condition and goal."
+  - tanya: "Should an activated carbon filter go after a sand filter?"
+    jawab: "Usually yes, so the carbon media is not quickly clogged by particles. The exact order depends on your water condition and can be discussed during the consultation."
 terkait:
-  - "sand-filter-tank"
-  - "water-softener-tank"
-  - "water-storage-tank"
+  - sand-filter-tank
+  - water-softener-tank
 ---
 
 ## What is an activated carbon filter tank?
 
-An activated carbon filter tank passes water through activated carbon media to help reduce unwanted odor, color, and taste.
+An activated carbon filter tank is a vessel filled with activated carbon media that adsorbs the substances causing odor, taste, color, and chlorine in the water passing through it. It is commonly installed as a later stage in a water treatment line.
 
 ## Made to order
 
-We tailor the tank size, material, and piping to your needs. Contact us on WhatsApp for a consultation.
+At Multitangki, activated carbon filter tanks are made specifically for you. You decide the size and capacity, choose a vertical or horizontal position, and select the material, mild steel plate or stainless steel, and plate thickness that suit your use. The internal lining and exterior finish can be customized too.
+
+## Parts and fittings
+
+A tank can be fitted with a distributor and underdrain inside, inlet, outlet, and backwash piping with valves, a manhole for maintenance, media fill openings, and a pressure gauge. We work out the arrangement together during the consultation.
+
+## How to order
+
+Contact us on WhatsApp and tell us about your water and what you need. We will help you put together the specification, then build the tank in our Bogor or Tangerang workshop and deliver it to your location anywhere in Indonesia.

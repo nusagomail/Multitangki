@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Horizontal cylindrical tank">
-  <rect width="1200" height="800" fill="#f1f5f9"/>
-  <g fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M250 330h700a70 70 0 0 1 70 70v0a70 70 0 0 1-70 70H250a70 70 0 0 1-70-70v0a70 70 0 0 1 70-70z" fill="#e2e8f0"/>
+  <g fill="none" stroke="#7b8ba1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M250 330h700a70 70 0 0 1 70 70v0a70 70 0 0 1-70 70H250a70 70 0 0 1-70-70v0a70 70 0 0 1 70-70z" fill="#8494a8" fill-opacity="0.16"/>
     <path d="M330 330v140M870 330v140"/>
     <path d="M520 330v-40h160v40"/>
     <path d="M560 290h80" stroke-width="10"/>
     <path d="M950 400h100v90"/>
     <path d="M250 470l-40 150M950 470l40 150M180 620h110M910 620h110"/>
-    <path d="M400 400h120" stroke="#94a3b8"/>
-    <path d="M680 400h120" stroke="#94a3b8"/>
+    <path d="M400 400h120" stroke="#8494a8" stroke-opacity="0.7"/>
+    <path d="M680 400h120" stroke="#8494a8" stroke-opacity="0.7"/>
   </g>
 </svg>

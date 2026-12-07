@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Mixing tank with top agitator">
-  <rect width="1200" height="800" fill="#f1f5f9"/>
-  <g fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M440 250h320v300l-60 80H500l-60-80z" fill="#e2e8f0"/>
+  <g fill="none" stroke="#7b8ba1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M440 250h320v300l-60 80H500l-60-80z" fill="#8494a8" fill-opacity="0.16"/>
     <path d="M420 250h360"/>
-    <path d="M550 170h100v80H550z" fill="#cbd5e1"/>
+    <path d="M550 170h100v80H550z" fill="#8494a8" fill-opacity="0.28"/>
     <path d="M600 250v330"/>
     <path d="M520 560l80-25 80 25M520 510l80 25 80-25"/>
     <path d="M520 430l80-20 80 20M520 390l80 20 80-20"/>

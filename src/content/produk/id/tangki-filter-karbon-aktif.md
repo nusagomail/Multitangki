@@ -4,43 +4,59 @@ slug: tangki-filter-karbon-aktif
 nama: Tangki Filter Karbon Aktif
 namaAlternatif: Activated Carbon Filter Tank
 urutan: 4
-ringkasan: "Tangki filter karbon aktif (activated carbon filter tank) adalah tangki berisi media karbon aktif untuk membantu mengurangi bau, warna, dan rasa yang tidak diinginkan pada air. Multitangki membuatnya sesuai pesanan."
-deskripsiMeta: "Tangki filter karbon aktif custom untuk mengurangi bau, warna, dan rasa pada air. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
+ringkasan: "Tangki filter karbon aktif adalah bejana berisi media karbon aktif untuk menyerap bau, rasa, warna, dan klorin dari air. Multitangki membuatnya sesuai pesanan Anda, mulai dari ukuran, material, sampai perpipaan, dan mengirimkannya ke seluruh Indonesia."
+deskripsiMeta: "Tangki filter karbon aktif custom untuk menyerap bau, warna, dan klorin dari air. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
   - src: ../../../assets/produk/activated-carbon-filter-tank/placeholder.svg
     alt: "Ilustrasi tangki filter karbon aktif berbentuk kolom vertikal dengan pipa dan katup di bagian depan"
 aplikasi:
-  - "Mengurangi bau dan warna pada air bersih"
-  - "Tahap lanjutan setelah filter pasir dalam pengolahan air"
-  - "Pengolahan air untuk kebutuhan proses industri"
+  - "Menghilangkan bau, rasa, dan warna pada air bersih"
+  - "Mengurangi klorin sebelum air masuk ke peralatan yang sensitif"
+  - "Tahap lanjutan setelah filter pasir pada sistem pengolahan air"
+  - "Penjernihan air untuk proses industri dan sistem air minum"
 bisaDisesuaikan:
-  - "Kapasitas dan dimensi sesuai debit air"
-  - "Material tangki sesuai jenis air yang diolah"
-  - "Susunan pipa dan katup"
-  - "Finishing dan pelapisan"
-  - "Aksesori seperti manhole dan titik pengambilan sampel"
+  - "Diameter, tinggi, dan kapasitas sesuai debit dan ruang pemasangan"
+  - "Bentuk dan posisi tangki, vertikal atau horizontal"
+  - "Material, plat besi (carbon steel) atau stainless, serta ketebalan plat sesuai pemakaian"
+  - "Sistem distributor dan underdrain untuk menahan dan meratakan aliran melalui media"
+  - "Perpipaan inlet, outlet, dan backwash beserta katupnya"
+  - "Manhole, lubang pengisian dan pengeluaran media, serta pressure gauge"
+  - "Lapisan dalam dan finishing luar sesuai kondisi air dan lingkungan"
 infoKonsultasi:
-  - "Masalah air yang ingin diatasi, misalnya bau atau warna"
-  - "Perkiraan kebutuhan debit air"
-  - "Ruang pemasangan yang tersedia"
-  - "Lokasi pengiriman dan jadwal"
+  - "Sumber air dan masalah yang ingin diatasi (bau, rasa, warna, klorin)"
+  - "Perkiraan debit air dan hasil yang diharapkan"
+  - "Ruang pemasangan dan sistem perpipaan yang sudah ada"
+  - "Jenis media yang akan dipakai dan lokasi pengiriman"
 faq:
-  - tanya: "Apakah tangki filter karbon aktif bisa dibuat sesuai kebutuhan saya?"
-    jawab: "Bisa. Ukuran, material, dan susunan pipa disesuaikan dengan sistem pengolahan air Anda."
-  - tanya: "Apa bedanya dengan filter pasir?"
-    jawab: "Filter pasir menyaring partikel dan kotoran, sedangkan karbon aktif membantu mengurangi bau, warna, dan rasa. Keduanya sering dipasang berurutan."
+  - tanya: "Apakah tangki filter karbon aktif bisa dibuat sesuai ukuran saya?"
+    jawab: "Bisa. Setiap tangki Multitangki dibuat khusus sesuai permintaan Anda, jadi kapasitas, dimensi, bentuk, material, dan perlengkapannya mengikuti kebutuhan di lapangan. Tidak ada ukuran baku yang harus diikuti."
   - tanya: "Apakah bisa dikirim ke luar Bogor dan Tangerang?"
-    jawab: "Bisa. Tangki dapat dikirim ke seluruh Indonesia."
+    jawab: "Bisa. Workshop kami ada di Bogor dan Tangerang, tetapi tangki dapat dikirim ke seluruh Indonesia. Lokasi pengiriman cukup disampaikan saat konsultasi."
+  - tanya: "Bagaimana cara meminta penawaran?"
+    jawab: "Klik tombol WhatsApp di halaman ini, lalu ceritakan kebutuhan Anda seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
+  - tanya: "Berapa lama pembuatannya?"
+    jawab: "Lamanya bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
+  - tanya: "Apakah karbon aktifnya sudah termasuk?"
+    jawab: "Hal ini dibahas saat konsultasi. Kami dapat membuat tangkinya, dan kebutuhan media karbon di dalamnya disesuaikan dengan kondisi air serta tujuan Anda."
+  - tanya: "Apakah filter karbon aktif perlu dipasang setelah filter pasir?"
+    jawab: "Umumnya filter karbon aktif ditempatkan setelah filter pasir agar media karbon tidak cepat tertutup partikel. Urutan pastinya bergantung pada kondisi air Anda dan dapat dibahas saat konsultasi."
 terkait:
-  - "sand-filter-tank"
-  - "water-softener-tank"
-  - "water-storage-tank"
+  - sand-filter-tank
+  - water-softener-tank
 ---
 
 ## Apa itu tangki filter karbon aktif?
 
-Tangki filter karbon aktif mengalirkan air melalui media karbon aktif untuk membantu mengurangi bau, warna, dan rasa yang tidak diinginkan.
+Tangki filter karbon aktif adalah bejana berisi media karbon aktif yang menyerap zat penyebab bau, rasa, warna, dan klorin dari air yang mengalir melaluinya. Filter ini biasa dipasang sebagai tahap lanjutan dalam rangkaian pengolahan air.
 
 ## Dibuat sesuai pesanan
 
-Ukuran tangki, material, dan susunan pipanya kami sesuaikan dengan kebutuhan Anda. Hubungi kami lewat WhatsApp untuk konsultasi.
+Di Multitangki, tangki filter karbon aktif dibuat khusus untuk Anda. Anda menentukan ukuran dan kapasitas, posisi vertikal atau horizontal, lalu memilih material plat besi atau stainless dan ketebalan plat yang sesuai pemakaian. Lapisan dalam dan finishing luar juga bisa disesuaikan.
+
+## Bagian dan perlengkapan
+
+Tangki dapat dilengkapi distributor dan underdrain di dalam, perpipaan inlet, outlet, dan backwash lengkap dengan katup, manhole untuk perawatan, lubang pengisian media, serta pressure gauge. Susunannya kita bahas bersama saat konsultasi.
+
+## Cara memesan
+
+Hubungi kami lewat WhatsApp dan ceritakan kondisi air serta kebutuhan Anda. Kami akan membantu menyusun spesifikasi, lalu membuat tangki di workshop Bogor atau Tangerang dan mengirimkannya ke lokasi Anda di seluruh Indonesia.

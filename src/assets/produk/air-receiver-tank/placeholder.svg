@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Vertical air receiver tank">
-  <rect width="1200" height="800" fill="#f1f5f9"/>
-  <g fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M500 230a100 60 0 0 1 200 0v340a100 60 0 0 1-200 0z" fill="#e2e8f0"/>
-    <path d="M500 300h200M500 500h200" stroke="#94a3b8"/>
+  <g fill="none" stroke="#7b8ba1" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 230a100 60 0 0 1 200 0v340a100 60 0 0 1-200 0z" fill="#8494a8" fill-opacity="0.16"/>
+    <path d="M500 300h200M500 500h200" stroke="#8494a8" stroke-opacity="0.7"/>
     <path d="M600 170v-50M570 120h60"/>
     <circle cx="600" cy="95" r="25"/>
     <path d="M700 330h120v-60M700 470h90"/>

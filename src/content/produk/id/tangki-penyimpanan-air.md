@@ -4,42 +4,58 @@ slug: tangki-penyimpanan-air
 nama: Tangki Penyimpanan Air
 namaAlternatif: Water Storage Tank
 urutan: 7
-ringkasan: "Tangki penyimpanan air (water storage tank) adalah tangki untuk menampung air bersih atau air proses di pabrik, gedung, dan kawasan. Multitangki membuatnya sesuai kebutuhan dan ruang Anda, dan mengirim ke seluruh Indonesia."
-deskripsiMeta: "Tangki penyimpanan air (water storage tank) custom untuk pabrik, gedung, dan kawasan. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
+ringkasan: "Tangki penyimpanan air adalah tangki untuk menampung air bersih, air baku, atau air proses agar tersedia saat dibutuhkan. Multitangki membuatnya sesuai pesanan Anda, mulai dari kapasitas, bentuk, material, sampai aksesori, dan mengirimkannya ke seluruh Indonesia."
+deskripsiMeta: "Tangki penyimpanan air custom sesuai pesanan untuk air bersih, air baku, dan air proses. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
 gambar:
   - src: ../../../assets/produk/water-storage-tank/placeholder.svg
     alt: "Ilustrasi tangki penyimpanan air silinder vertikal dengan tangga di sisi dan pipa di bagian bawah"
 aplikasi:
-  - "Penampungan air bersih untuk pabrik dan gedung"
-  - "Cadangan air untuk kebutuhan operasional"
-  - "Penampungan air proses sebelum dipakai"
+  - "Penampung air bersih untuk pabrik, gedung, dan permukiman"
+  - "Penampung air baku sebelum masuk ke unit pengolahan"
+  - "Cadangan air untuk proses produksi dan pendinginan"
+  - "Penampung air untuk kebutuhan proyek, pertanian, atau cadangan darurat"
 bisaDisesuaikan:
   - "Kapasitas dan dimensi sesuai kebutuhan dan ruang yang tersedia"
-  - "Bentuk dan posisi tangki"
-  - "Material dan pelapisan bagian dalam"
-  - "Finishing dan pengecatan"
-  - "Aksesori seperti tangga, manhole, level indicator, dan pipa"
+  - "Bentuk tangki, silinder atau kotak, dengan posisi vertikal atau horizontal"
+  - "Material, plat besi (carbon steel) atau stainless, serta ketebalan plat sesuai pemakaian"
+  - "Lapisan dalam dan finishing luar untuk melindungi dari karat"
+  - "Aksesori seperti manhole, level indicator, tangga, dan pipa inlet, outlet, serta pengurasan"
+  - "Penyangga atau menara untuk tangki yang dipasang di ketinggian"
 infoKonsultasi:
-  - "Jenis air yang akan disimpan"
-  - "Perkiraan kapasitas dan ruang pemasangan"
-  - "Lokasi tangki, di dalam atau di luar ruangan"
-  - "Lokasi pengiriman dan jadwal"
+  - "Jenis air yang akan disimpan dan tujuan pemakaiannya"
+  - "Perkiraan kapasitas dan ukuran ruang pemasangan"
+  - "Posisi tangki (di atas tanah atau di ketinggian, di dalam atau di luar ruangan)"
+  - "Aksesori yang dibutuhkan dan lokasi pengiriman"
 faq:
   - tanya: "Apakah tangki penyimpanan air bisa dibuat sesuai ukuran saya?"
-    jawab: "Bisa. Kapasitas, dimensi, dan perlengkapannya mengikuti kebutuhan dan ruang yang tersedia."
-  - tanya: "Apakah tangki bisa dilengkapi tangga dan level indicator?"
-    jawab: "Bisa. Aksesori disesuaikan dengan pemakaian dan dibahas saat konsultasi."
+    jawab: "Bisa. Setiap tangki Multitangki dibuat khusus sesuai permintaan Anda, jadi kapasitas, dimensi, bentuk, material, dan perlengkapannya mengikuti kebutuhan di lapangan. Tidak ada ukuran baku yang harus diikuti."
   - tanya: "Apakah bisa dikirim ke luar Bogor dan Tangerang?"
-    jawab: "Bisa. Tangki dapat dikirim ke seluruh Indonesia."
+    jawab: "Bisa. Workshop kami ada di Bogor dan Tangerang, tetapi tangki dapat dikirim ke seluruh Indonesia. Lokasi pengiriman cukup disampaikan saat konsultasi."
+  - tanya: "Bagaimana cara meminta penawaran?"
+    jawab: "Klik tombol WhatsApp di halaman ini, lalu ceritakan kebutuhan Anda seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
+  - tanya: "Berapa lama pembuatannya?"
+    jawab: "Lamanya bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
+  - tanya: "Apakah tangki ini bisa dipakai untuk air minum?"
+    jawab: "Hal ini bergantung pada material dan lapisan dalam yang dipilih. Sampaikan peruntukan air Anda saat konsultasi agar kami bantu menyusun spesifikasi yang sesuai."
+  - tanya: "Bagaimana agar tangki tahan karat?"
+    jawab: "Pilihan material, lapisan dalam, dan finishing luar dapat disesuaikan dengan jenis air dan lingkungan pemasangan. Detailnya kita bahas saat konsultasi."
 terkait:
-  - "sand-filter-tank"
-  - "industrial-storage-tank"
+  - industrial-storage-tank
+  - sand-filter-tank
 ---
 
 ## Apa itu tangki penyimpanan air?
 
-Tangki penyimpanan air menampung air bersih atau air proses sampai dibutuhkan, di pabrik, gedung, maupun kawasan.
+Tangki penyimpanan air adalah wadah tertutup untuk menampung air, baik air bersih, air baku, maupun air proses, sampai air itu dibutuhkan. Tangki ini dipakai di pabrik, gedung, area proyek, dan fasilitas lain.
 
 ## Dibuat sesuai pesanan
 
-Ukuran tangki, material, dan perlengkapannya kami sesuaikan dengan kebutuhan Anda. Hubungi kami lewat WhatsApp untuk konsultasi.
+Di Multitangki, tangki penyimpanan air dibuat khusus untuk Anda. Anda menentukan kapasitas dan dimensi, memilih bentuk silinder atau kotak, posisi vertikal atau horizontal, lalu menentukan material plat besi atau stainless dan ketebalan plat yang sesuai pemakaian. Lapisan dalam dan finishing juga bisa disesuaikan.
+
+## Aksesori yang bisa ditambahkan
+
+Tangki dapat dilengkapi manhole untuk pembersihan dan pemeriksaan, level indicator, tangga, pipa inlet, outlet, dan pengurasan, serta penyangga atau menara bila dipasang di ketinggian. Daftarnya kita susun bersama saat konsultasi.
+
+## Cara memesan
+
+Hubungi kami lewat WhatsApp dan ceritakan kebutuhan Anda. Kami akan membantu menyusun spesifikasi, lalu membuat tangki di workshop Bogor atau Tangerang dan mengirimkannya ke lokasi Anda di seluruh Indonesia.
