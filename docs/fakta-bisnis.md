@@ -42,8 +42,14 @@ Jangan diklaim. Teks situs sengaja ditulis umum untuk poin-poin ini.
 
 ## Gaya bahasa
 
-- Bahasa Indonesia formal untuk pembeli B2B ("Anda", "kami"), jelas dan tanpa hiperbola. Versi Inggris setara.
+- Bahasa Indonesia formal untuk pembeli B2B ("Anda", "kami"), jelas, tanpa hiperbola, mengikuti kaidah baku (EYD).
+  Versi Inggris setara.
+- **Istilah pasar dan teknis dipertahankan apa adanya**, jangan diganti padanan Indonesia: custom, workshop,
+  fabrikasi, material, finishing, stainless, carbon steel, fuel tank, air receiver tank, sand filter,
+  activated carbon filter, hot water tank, water storage tank, wastewater treatment tank, manhole, inlet, outlet,
+  drain, vent, overflow, underdrain, distributor, backwash, pressure gauge, safety valve, level indicator, genset,
+  cookie, website.
 - Tanpa emoji, tanpa tanda seru, tanpa "terbaik/nomor 1" atau klaim lain yang tidak ada buktinya.
-- Istilah seragam: "indikator level", "plat besi (carbon steel) atau stainless", "inlet dan outlet".
+- Istilah seragam: "level indicator", "plat besi (carbon steel) atau stainless", "inlet dan outlet".
   Penutup artikel memakai judul "Kesimpulan".
 - Versi Inggris memakai ejaan Inggris (colour, odour, grey, aluminium, enquiry).

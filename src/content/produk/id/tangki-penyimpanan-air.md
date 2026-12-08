@@ -12,7 +12,7 @@ ringkasan: "Tangki penyimpanan air digunakan untuk menampung air bersih, air bak
 deskripsiMeta: "Fabrikasi tangki penyimpanan air custom untuk air bersih, air baku, dan air proses. Sesuaikan kapasitas, material, dimensi, dan koneksi pipa."
 gambar:
   - src: ../../../assets/produk/water-storage-tank/utama.jpg
-    alt: "Tangki penyimpanan air vertikal berwarna abu-abu dengan atap kerucut biru tua, tangga bersangkar oranye, indikator level, dan katup outlet"
+    alt: "Tangki penyimpanan air vertikal berwarna abu-abu dengan atap kerucut biru tua, tangga bersangkar oranye, level indicator, dan katup outlet"
 aplikasi:
   - "Penyimpanan air bersih untuk kebutuhan fasilitas."
   - "Penampungan air baku sebelum proses pengolahan."

@@ -24,6 +24,8 @@ description: Gunakan saat mengubah teks, judul, FAQ, spesifikasi, atau foto di s
   persetujuan pemilik.
 - Meta description: 50–160 karakter. Ikuti batas lain di `src/content.config.ts`.
 - Gaya formal B2B: "Anda" dan "kami", tanpa emoji, tanpa tanda seru, tanpa klaim "terbaik/nomor 1".
+- Pertahankan istilah pasar dan teknis yang tercantum di `docs/fakta-bisnis.md` (bagian "Gaya bahasa").
+  Jangan menggantinya dengan padanan Indonesia.
 - YAML: beri tanda kutip pada nilai yang mengandung titik dua.
 
 ## 3. Kasus khusus

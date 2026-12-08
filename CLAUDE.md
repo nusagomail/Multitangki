@@ -16,6 +16,8 @@ masuk ke `docs/fakta-bisnis.md`; cara kerja baru masuk ke file ini atau ke skill
 ## Aturan yang paling sering dilanggar
 
 - **Dua bahasa selalu bersamaan.** Setiap perubahan teks, foto, atau FAQ dilakukan di versi ID dan EN.
+- **Istilah pasar dan teknis** (custom, workshop, pressure gauge, safety valve, dll.) dipertahankan; daftarnya di
+  `docs/fakta-bisnis.md` bagian "Gaya bahasa". Jangan diganti padanan Indonesia.
 - **Jangan menulis ulang teks yang tidak diminta.** Ubah hanya kalimat yang diminta, dengan gaya yang sama.
 - **Tanpa harga, angka spesifikasi baku, atau sertifikasi.** Semua tangki custom; biaya dibahas lewat WhatsApp.
 - **Kata kunci utama** tiap halaman (`src/data/kata-kunci.ts`) wajib ada di `<title>`, H1, meta description, dan

@@ -11,7 +11,7 @@ ringkasan: "Tangki solar (fuel tank) digunakan untuk menyimpan bahan bakar bagi 
 deskripsiMeta: "Fabrikasi tangki solar custom untuk genset, alat berat, dan industri. Sesuaikan kapasitas, bentuk, material, koneksi, dan aksesori."
 gambar:
   - src: ../../../assets/produk/fuel-tank/utama.jpg
-    alt: "Tangki solar horizontal berwarna abu-abu terang di atas dudukan biru tua, dengan manhole, pipa ventilasi, indikator level, dan katup bertuas oranye"
+    alt: "Tangki solar horizontal berwarna abu-abu terang di atas dudukan biru tua, dengan manhole, pipa ventilasi, level indicator, dan katup bertuas oranye"
 aplikasi:
   - "Penyimpanan bahan bakar untuk genset."
   - "Tangki suplai bahan bakar untuk alat berat dan kebutuhan industri."
@@ -20,7 +20,7 @@ bisaDisesuaikan:
   - "Kapasitas dan dimensi tangki."
   - "Bentuk dan konfigurasi horizontal atau vertikal sesuai ruang."
   - "Material, ketebalan plat, serta finishing."
-  - "Inlet, outlet, drain, vent, indikator level, manhole, dan aksesori lain sesuai rancangan."
+  - "Inlet, outlet, drain, vent, level indicator, manhole, dan aksesori lain sesuai rancangan."
   - "Dudukan dan titik koneksi mengikuti kebutuhan instalasi."
 infoKonsultasi:
   - "Jenis penggunaan: genset, alat berat, atau kebutuhan industri lain."
@@ -30,8 +30,8 @@ infoKonsultasi:
 faq:
   - tanya: "Apakah tangki solar bisa dibuat sesuai kapasitas genset?"
     jawab: "Kapasitas dibahas berdasarkan kebutuhan bahan bakar, pola operasi, dan ruang pemasangan."
-  - tanya: "Apakah tangki dapat dilengkapi indikator level?"
-    jawab: "Aksesori seperti indikator level dapat dibahas sesuai rancangan."
+  - tanya: "Apakah tangki dapat dilengkapi level indicator?"
+    jawab: "Aksesori seperti level indicator dapat dibahas sesuai rancangan."
   - tanya: "Apa yang perlu disiapkan untuk penawaran?"
     jawab: "Sampaikan kapasitas, penggunaan, ruang pemasangan, koneksi, dan lokasi pengiriman."
 cta: "Konsultasikan kebutuhan tangki solar untuk genset atau fasilitas industri Anda."
