@@ -12,7 +12,7 @@ ringkasan: "A wastewater treatment tank is a compartmented vessel used to suppor
 deskripsiMeta: "Custom compartmented wastewater treatment tanks. Discuss dimensions, material, internal partitions, inlets, outlets, and site requirements."
 gambar:
   - src: ../../../assets/produk/wastewater-treatment-tank/utama.jpg
-    alt: "Rectangular blue-gray wastewater treatment tank with orange handrails and ladder, manholes, and inlet and outlet pipes"
+    alt: "Rectangular blue-grey wastewater treatment tank with orange handrails and ladder, manholes, and inlet and outlet pipes"
 aplikasi:
   - "Holding wastewater at different treatment stages."
   - "Separating process stages using internal compartments or partitions."

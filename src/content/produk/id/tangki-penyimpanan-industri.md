@@ -8,14 +8,14 @@ namaAlternatif: Industrial Storage Tank
 urutan: 7
 judulSeo: "Tangki Penyimpanan Industri Custom | Multitangki"
 h1: "Tangki Penyimpanan Industri (Industrial Storage Tank) Custom"
-ringkasan: "Tangki penyimpanan industri digunakan untuk menampung cairan atau bahan curah di pabrik dan fasilitas industri. Multitangki memfabrikasi tangki berdasarkan karakteristik material yang disimpan, kapasitas, serta kondisi lokasi."
+ringkasan: "Tangki penyimpanan industri digunakan untuk menampung cairan atau bahan curah di pabrik dan fasilitas industri. Multitangki memfabrikasi tangki berdasarkan karakteristik bahan yang disimpan, kapasitas, serta kondisi lokasi."
 deskripsiMeta: "Pesan tangki penyimpanan industri custom untuk fasilitas pabrik. Kapasitas, dimensi, material, akses inspeksi, dan koneksi disesuaikan."
 gambar:
   - src: ../../../assets/produk/industrial-storage-tank/utama.jpg
     alt: "Tangki penyimpanan industri besar berwarna putih gading dengan tangga spiral dan pagar pengaman oranye di area pabrik"
 aplikasi:
   - "Penyimpanan cairan untuk kebutuhan proses atau operasional pabrik."
-  - "Penampungan bahan curah sesuai karakteristik material."
+  - "Penampungan bahan curah sesuai karakteristik bahannya."
   - "Penyimpanan pada fasilitas industri dan utilitas."
 bisaDisesuaikan:
   - "Kapasitas, dimensi, bentuk, dan orientasi tangki."

@@ -11,7 +11,7 @@ ringkasan: "A fuel tank stores diesel for generators, heavy equipment, and indus
 deskripsiMeta: "Custom fuel tank fabrication for generators, heavy equipment, and industry. Configure capacity, shape, material, connections, and fittings."
 gambar:
   - src: ../../../assets/produk/fuel-tank/utama.jpg
-    alt: "Light gray horizontal fuel tank on navy saddle supports, with a manhole, vent pipe, level indicator, and orange-handled valves"
+    alt: "Light grey horizontal fuel tank on navy saddle supports, with a manhole, vent pipe, level indicator, and orange-handled valves"
 aplikasi:
   - "Fuel storage for generator sets."
   - "Fuel supply for heavy equipment and industrial operations."

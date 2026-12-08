@@ -13,7 +13,7 @@ ringkasan: "A sand filter tank is a filter vessel that removes suspended particl
 deskripsiMeta: "Custom sand filter tanks to remove suspended particles and reduce water turbidity. Configure media, material, underdrain, and piping."
 gambar:
   - src: ../../../assets/produk/sand-filter-tank/utama.jpg
-    alt: "Blue vertical sand filter tank with gray pipework, orange-handled valves, a pressure gauge, and a manhole"
+    alt: "Blue vertical sand filter tank with grey pipework, orange-handled valves, a pressure gauge, and a manhole"
 aplikasi:
   - "Pre-treatment for well water or raw water before further treatment."
   - "Removal of suspended particles and reduction of turbidity."

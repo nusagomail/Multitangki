@@ -44,3 +44,6 @@ Jangan diklaim. Teks situs sengaja ditulis umum untuk poin-poin ini.
 
 - Bahasa Indonesia formal untuk pembeli B2B ("Anda", "kami"), jelas dan tanpa hiperbola. Versi Inggris setara.
 - Tanpa emoji, tanpa tanda seru, tanpa "terbaik/nomor 1" atau klaim lain yang tidak ada buktinya.
+- Istilah seragam: "indikator level", "plat besi (carbon steel) atau stainless", "inlet dan outlet".
+  Penutup artikel memakai judul "Kesimpulan".
+- Versi Inggris memakai ejaan Inggris (colour, odour, grey, aluminium, enquiry).

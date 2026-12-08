@@ -9,7 +9,7 @@ urutan: 8
 judulSeo: "Tangki Pengolahan Air Limbah Custom | Multitangki"
 h1: "Tangki Pengolahan Air Limbah (Wastewater Treatment Tank)"
 ringkasan: "Tangki pengolahan air limbah merupakan tangki bersekat untuk mendukung tahapan pengolahan, seperti pengendapan, penyaringan, atau penampungan. Multitangki membuat tangki berdasarkan susunan proses dan kebutuhan instalasi Anda."
-deskripsiMeta: "Fabrikasi tangki pengolahan air limbah custom dengan kompartemen sesuai proses. Bahas dimensi, material, sekat, inlet-outlet, dan kebutuhan lokasi."
+deskripsiMeta: "Fabrikasi tangki pengolahan air limbah custom dengan kompartemen sesuai proses. Bahas dimensi, material, sekat, inlet dan outlet, dan kebutuhan lokasi."
 gambar:
   - src: ../../../assets/produk/wastewater-treatment-tank/utama.jpg
     alt: "Tangki pengolahan air limbah persegi berwarna abu kebiruan dengan pagar pengaman dan tangga oranye, manhole, serta pipa inlet dan outlet"

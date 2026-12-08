@@ -12,7 +12,7 @@ ringkasan: "Tangki penyimpanan air digunakan untuk menampung air bersih, air bak
 deskripsiMeta: "Fabrikasi tangki penyimpanan air custom untuk air bersih, air baku, dan air proses. Sesuaikan kapasitas, material, dimensi, dan koneksi pipa."
 gambar:
   - src: ../../../assets/produk/water-storage-tank/utama.jpg
-    alt: "Tangki penyimpanan air vertikal berwarna abu-abu dengan atap kerucut biru tua, tangga bersangkar oranye, level indicator, dan katup outlet"
+    alt: "Tangki penyimpanan air vertikal berwarna abu-abu dengan atap kerucut biru tua, tangga bersangkar oranye, indikator level, dan katup outlet"
 aplikasi:
   - "Penyimpanan air bersih untuk kebutuhan fasilitas."
   - "Penampungan air baku sebelum proses pengolahan."
@@ -32,9 +32,9 @@ faq:
   - tanya: "Apakah tangki air dibuat sesuai kapasitas yang diminta?"
     jawab: "Ya. Kapasitas dan dimensi ditentukan berdasarkan kebutuhan dan ruang pemasangan."
   - tanya: "Apakah tersedia pilihan stainless dan plat besi?"
-    jawab: "Pilihan material dibahas berdasarkan kebutuhan penggunaan dan spesifikasi proyek."
-  - tanya: "Apakah bisa dikirim ke luar Bogor?"
-    jawab: "Pengiriman dapat dibahas untuk tujuan di seluruh Indonesia."
+    jawab: "Ya. Tangki dapat dibuat dari plat besi maupun stainless. Pilihan material dibahas sesuai kebutuhan penggunaan dan spesifikasi proyek."
+  - tanya: "Apakah tangki bisa dikirim ke luar Jawa?"
+    jawab: "Bisa. Kami melayani pengiriman ke seluruh Indonesia. Tujuan dan cara pengiriman dibahas saat konsultasi."
 cta: "Hubungi Multitangki untuk membahas kapasitas dan spesifikasi tangki penyimpanan air."
 terkait:
   - industrial-storage-tank
