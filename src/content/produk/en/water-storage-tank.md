@@ -12,7 +12,7 @@ ringkasan: "A water storage tank holds clean water, raw water, or process water 
 deskripsiMeta: "Custom water storage tanks for clean, raw, and process water. Configure capacity, material, dimensions, and pipe connections."
 gambar:
   - src: ../../../assets/produk/water-storage-tank/utama.jpg
-    alt: "Gray vertical water storage tank with a navy cone roof, orange caged ladder, level indicator, and outlet valves"
+    alt: "Grey vertical water storage tank with a navy cone roof, orange caged ladder, level indicator, and outlet valves"
 aplikasi:
   - "Storage of clean water for facility use."
   - "Holding raw water before treatment."
@@ -29,8 +29,8 @@ faq:
   - tanya: "Can the tank be made to a required capacity?"
     jawab: "Yes. Capacity and dimensions can be discussed based on water use, storage needs, and available installation space."
   - tanya: "Are stainless steel and carbon steel options available?"
-    jawab: "Material options are discussed according to the intended use and project specifications."
-  - tanya: "Can the tank be delivered outside Bogor?"
+    jawab: "Yes. Tanks can be made from carbon steel or stainless steel. The choice is discussed according to the intended use and project specifications."
+  - tanya: "Can the tank be delivered outside Java?"
     jawab: "Multitangki accepts orders for delivery throughout Indonesia. Delivery arrangements are discussed during consultation."
 cta: "Contact Multitangki to discuss the capacity and specifications of your water storage tank."
 terkait:

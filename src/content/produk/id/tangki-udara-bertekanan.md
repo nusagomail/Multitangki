@@ -6,7 +6,7 @@ slug: tangki-udara-bertekanan
 nama: Tangki Udara Bertekanan
 namaAlternatif: Air Receiver Tank
 urutan: 2
-judulSeo: "Air Receiver Tank Custom | Tangki Udara Bertekanan | Multitangki"
+judulSeo: "Air Receiver Tank Custom (Tangki Udara Bertekanan) | Multitangki"
 h1: "Tangki Udara Bertekanan (Air Receiver Tank) Custom"
 ringkasan: "Air receiver tank adalah tangki udara bertekanan yang menampung udara dari kompresor. Tangki membantu menyediakan cadangan udara dan menstabilkan suplai ke peralatan pneumatik. Multitangki membuat tangki berdasarkan kebutuhan sistem dan spesifikasi yang dikonfirmasi."
 deskripsiMeta: "Fabrikasi tangki udara bertekanan (air receiver tank) custom untuk sistem kompresor. Bahas kapasitas, tekanan desain, material, koneksi, dan perlengkapan."
@@ -21,7 +21,7 @@ bisaDisesuaikan:
   - "Kapasitas dan konfigurasi pemasangan."
   - "Tekanan kerja dan tekanan desain yang ditetapkan perancang sistem."
   - "Material, ketebalan, dan detail konstruksi berdasarkan persyaratan teknis."
-  - "Koneksi inlet-outlet, drain kondensat, manhole, dan aksesori."
+  - "Koneksi inlet dan outlet, drain kondensat, manhole, dan aksesori."
   - "Pressure gauge, safety valve, serta perlengkapan lain sesuai desain."
 infoKonsultasi:
   - "Kapasitas dan spesifikasi kompresor."

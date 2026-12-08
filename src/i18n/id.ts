@@ -28,7 +28,7 @@ export const id = {
     prev: 'Sebelumnya',
     next: 'Berikutnya',
     page: 'Halaman',
-    ctaTitle: 'Butuh tangki sesuai kebutuhan Anda?',
+    ctaTitle: 'Siap membahas tangki untuk proyek Anda?',
     ctaText: 'Sampaikan kebutuhan Anda melalui WhatsApp. Tim kami siap membantu menentukan rancangan yang tepat.',
     ctaTextProduct: 'Sampaikan kebutuhan {product} Anda melalui WhatsApp. Tim kami siap membantu.',
   },

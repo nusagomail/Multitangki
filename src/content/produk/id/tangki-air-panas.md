@@ -31,10 +31,10 @@ infoKonsultasi:
 faq:
   - tanya: "Apakah ukuran tangki air panas bisa custom?"
     jawab: "Ya. Kapasitas dan dimensi dibahas berdasarkan kebutuhan sistem dan ruang pemasangan."
-  - tanya: "Apakah tangki dapat menggunakan insulasi?"
+  - tanya: "Apakah tangki bisa diberi insulasi?"
     jawab: "Ya. Insulasi dan finishing luar dapat dibahas sesuai kebutuhan menjaga suhu dan kondisi lokasi."
   - tanya: "Apakah opsi pemanas tersedia?"
-    jawab: "Opsi pemanas dan perlengkapannya perlu disesuaikan dengan rancangan sistem; sampaikan kebutuhan Anda saat konsultasi."
+    jawab: "Ya. Elemen pemanas listrik, coil pemanas, termostat, dan katup pengaman dapat disediakan sesuai permintaan. Jenis dan ukurannya disesuaikan dengan rancangan sistem Anda."
 cta: "Konsultasikan kebutuhan hot water tank Anda dengan Multitangki."
 terkait:
   - water-storage-tank

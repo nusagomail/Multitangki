@@ -22,7 +22,7 @@ aplikasi:
 bisaDisesuaikan:
   - "Diameter, tinggi, dan kapasitas sesuai debit serta ruang pemasangan."
   - "Bentuk dan posisi vertikal atau horizontal."
-  - "Material carbon steel atau stainless dan ketebalan plat."
+  - "Material plat besi (carbon steel) atau stainless dan ketebalan plat."
   - "Media filter seperti pasir silika sesuai permintaan."
   - "Distributor, underdrain, inlet, outlet, backwash, katup, manhole, lubang media, pressure gauge, lapisan dalam, dan finishing luar."
 infoKonsultasi:

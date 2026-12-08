@@ -29,7 +29,7 @@ export const en: Dict = {
     prev: 'Previous',
     next: 'Next',
     page: 'Page',
-    ctaTitle: 'Need a tank built to your requirements?',
+    ctaTitle: 'Ready to discuss a tank for your project?',
     ctaText: 'Share your requirements on WhatsApp. Our team will help you determine the right design.',
     ctaTextProduct: 'Share your {product} requirements on WhatsApp. Our team is ready to help.',
   },

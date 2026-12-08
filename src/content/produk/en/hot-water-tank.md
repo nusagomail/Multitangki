@@ -32,7 +32,7 @@ faq:
   - tanya: "Can the tank include insulation?"
     jawab: "Insulation type and thickness can be discussed based on the required operating temperature and site conditions."
   - tanya: "Are heating elements available?"
-    jawab: "Heating options and fittings need to suit the system design; share your requirements during consultation."
+    jawab: "Yes. Electric heating elements, heating coils, thermostats, and safety valves can be supplied on request, sized to suit your system design."
 cta: "Talk to Multitangki about a hot water tank configured for your system."
 terkait:
   - water-storage-tank

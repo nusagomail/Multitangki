@@ -32,9 +32,9 @@ faq:
   - tanya: "Apakah tangki air dibuat sesuai kapasitas yang diminta?"
     jawab: "Ya. Kapasitas dan dimensi ditentukan berdasarkan kebutuhan dan ruang pemasangan."
   - tanya: "Apakah tersedia pilihan stainless dan plat besi?"
-    jawab: "Pilihan material dibahas berdasarkan kebutuhan penggunaan dan spesifikasi proyek."
-  - tanya: "Apakah bisa dikirim ke luar Bogor?"
-    jawab: "Pengiriman dapat dibahas untuk tujuan di seluruh Indonesia."
+    jawab: "Ya. Tangki dapat dibuat dari plat besi maupun stainless. Pilihan material dibahas sesuai kebutuhan penggunaan dan spesifikasi proyek."
+  - tanya: "Apakah tangki bisa dikirim ke luar Jawa?"
+    jawab: "Bisa. Kami melayani pengiriman ke seluruh Indonesia. Tujuan dan cara pengiriman dibahas saat konsultasi."
 cta: "Hubungi Multitangki untuk membahas kapasitas dan spesifikasi tangki penyimpanan air."
 terkait:
   - industrial-storage-tank

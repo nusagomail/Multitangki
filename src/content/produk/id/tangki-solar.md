@@ -30,8 +30,8 @@ infoKonsultasi:
 faq:
   - tanya: "Apakah tangki solar bisa dibuat sesuai kapasitas genset?"
     jawab: "Kapasitas dibahas berdasarkan kebutuhan bahan bakar, pola operasi, dan ruang pemasangan."
-  - tanya: "Apakah tangki dapat dilengkapi indikator level?"
-    jawab: "Aksesori seperti indikator level dapat dibahas sesuai rancangan."
+  - tanya: "Apakah tangki dapat dilengkapi level indicator?"
+    jawab: "Aksesori seperti level indicator dapat dibahas sesuai rancangan."
   - tanya: "Apa yang perlu disiapkan untuk penawaran?"
     jawab: "Sampaikan kapasitas, penggunaan, ruang pemasangan, koneksi, dan lokasi pengiriman."
 cta: "Konsultasikan kebutuhan tangki solar untuk genset atau fasilitas industri Anda."
