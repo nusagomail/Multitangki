@@ -3,10 +3,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import ProductCard from '../components/ProductCard.astro';
 import Cta from '../components/Cta.astro';
+import Faq from '../components/Faq.astro';
 import { t, type Locale } from '../i18n/ui';
 import { pagePath } from '../i18n/routes';
 import { getProduk } from '../lib/content';
-import { breadcrumbJsonLd } from '../lib/jsonld';
+import { breadcrumbJsonLd, faqJsonLd } from '../lib/jsonld';
 import { getSiteUrl } from '../lib/site';
 
 interface Props { locale: Locale }
@@ -17,20 +18,50 @@ const copy = {
   id: {
     title: 'Produk Tangki Industri Custom | Multitangki',
     description:
-      'Produk tangki industri Multitangki: tangki solar, udara bertekanan, filter air, air panas, penyimpanan, dan pengolahan air limbah. Semua dibuat sesuai pesanan.',
+      'Lihat pilihan tangki industri custom dari Multitangki: fuel tank, air receiver, hot water tank, filter tank, water storage, dan lainnya.',
     eyebrow: 'Produk',
-    h1: 'Produk Tangki Industri',
-    lead: 'Setiap tangki industri di bawah ini dibuat sesuai pesanan. Pilih jenis tangki untuk melihat kegunaannya, bagian yang dapat disesuaikan, dan informasi yang perlu disiapkan untuk konsultasi.',
-    other: 'Kebutuhan Anda tidak tercantum dalam daftar? Sampaikan melalui WhatsApp, dan kami akan memeriksa apakah tangki tersebut dapat kami buat.',
+    h1: 'Produk Tangki Industri Custom',
+    lead: 'Multitangki memfabrikasi berbagai jenis tangki industri sesuai kebutuhan operasional, utilitas gedung, dan pengolahan air. Pilih jenis tangki untuk melihat fungsi, opsi penyesuaian, serta informasi yang perlu disiapkan sebelum konsultasi.',
+    rangeTitle: 'Pilihan Tangki',
+    specTitle: 'Fabrikasi Sesuai Spesifikasi',
+    specText: 'Setiap tangki dibuat berdasarkan kebutuhan. Dimensi, kapasitas, bentuk, material, ketebalan plat, lapisan, perpipaan, dan aksesori dibahas sesuai jenis tangki dan kondisi pemakaian.',
+    prepTitle: 'Informasi untuk Konsultasi',
+    prep: [
+      'Jenis dan fungsi tangki.',
+      'Perkiraan kapasitas atau debit yang dibutuhkan.',
+      'Jenis fluida atau kondisi air yang akan ditangani.',
+      'Ruang pemasangan dan sistem perpipaan yang tersedia.',
+      'Lokasi pengiriman.',
+    ],
+    faqTitle: 'Pertanyaan Umum',
+    faq: [] as { tanya: string; jawab: string }[],
+    cta: 'Belum yakin jenis tangki yang dibutuhkan? Hubungi kami dan ceritakan proses atau kebutuhan di lokasi Anda.',
   },
   en: {
     title: 'Custom Industrial Tank Products | Multitangki',
     description:
-      'Multitangki industrial tank products: fuel, air receiver, water filter, hot water, storage, and wastewater treatment tanks. Every tank is built to order.',
+      'Explore Multitangki’s custom industrial tanks: fuel, air receiver, hot water, filter, water storage, industrial storage, and wastewater tanks.',
     eyebrow: 'Products',
-    h1: 'Industrial Tank Products',
-    lead: 'Every industrial tank below is built to order. Choose a tank type to see its applications, the options you can customize, and the information to prepare for your consultation.',
-    other: 'Can’t find what you need? Send us the details on WhatsApp and we will confirm whether we can build it for you.',
+    h1: 'Custom Industrial Tank Products',
+    lead: 'Multitangki fabricates a range of industrial tank types for operations, building utilities, and water treatment. Choose a tank type to learn about its application, configurable features, and the information to prepare before requesting a quotation.',
+    rangeTitle: 'Our Tank Range',
+    specTitle: 'Made to Your Specifications',
+    specText: 'Each tank is built to order. Dimensions, capacity, shape, material, plate thickness, lining, piping, and accessories are discussed according to tank type and operating conditions.',
+    prepTitle: 'What to Prepare',
+    prep: [
+      'Tank type and intended application.',
+      'Estimated capacity or required flow rate.',
+      'Fluid type or water conditions.',
+      'Available installation space and existing pipework.',
+      'Delivery location.',
+    ],
+    faqTitle: 'Frequently Asked Questions',
+    faq: [
+      { tanya: 'Can Multitangki help identify the right tank type?', jawab: 'Share the intended application, stored material or water conditions, estimated capacity or flow rate, and installation space so the team can discuss a suitable tank type.' },
+      { tanya: 'Are all tanks made to order?', jawab: 'Yes. Tank dimensions, capacity, shape, material, and accessories are discussed according to the project requirements.' },
+      { tanya: 'What should I prepare before requesting a quotation?', jawab: 'Prepare the tank type and application, estimated capacity or flow rate, fluid or water conditions, available installation space, and delivery location.' },
+    ],
+    cta: 'Not sure which tank suits your application? Tell us about your process and site requirements.',
   },
 }[locale];
 
@@ -47,7 +78,7 @@ const crumbs = [
   locale={locale}
   path={path}
   alternates={{ id: pagePath('products', 'id'), en: pagePath('products', 'en') }}
-  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs)]}
+  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs), ...(copy.faq.length ? [faqJsonLd(copy.faq)] : [])]}
 >
   <section class="blueprint border-b border-border">
     <div class="container-site py-10 sm:py-14">
@@ -58,14 +89,39 @@ const crumbs = [
     </div>
   </section>
 
-  <div class="container-site py-12 sm:py-16">
-    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {produk.map((p) => <li class="grid"><ProductCard entry={p} locale={locale} headingLevel="h2" /></li>)}
-    </ul>
-    <p class="mt-10 max-w-2xl text-muted">{copy.other}</p>
-  </div>
+  <div class="container-site grid gap-14 py-12 sm:py-16">
+    <section aria-labelledby="pilihan">
+      <h2 id="pilihan" class="text-2xl font-extrabold leading-tight sm:text-3xl">{copy.rangeTitle}</h2>
+      <ul class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {produk.map((p) => <li class="grid"><ProductCard entry={p} locale={locale} headingLevel="h3" /></li>)}
+      </ul>
+    </section>
 
-  <div class="container-site pb-16 sm:pb-20">
-    <Cta locale={locale} />
+    <div class="grid gap-6 lg:grid-cols-2">
+      <section aria-labelledby="spesifikasi" class="rounded-(--radius-card) border border-border bg-surface p-6 sm:p-8">
+        <h2 id="spesifikasi" class="text-2xl font-extrabold leading-tight">{copy.specTitle}</h2>
+        <p class="mt-4 leading-relaxed text-muted">{copy.specText}</p>
+      </section>
+      <section aria-labelledby="siapkan" class="blueprint blueprint-panel rounded-(--radius-card) bg-panel p-6 text-panel-text sm:p-8">
+        <h2 id="siapkan" class="text-2xl font-extrabold leading-tight">{copy.prepTitle}</h2>
+        <ol class="mt-5 space-y-3 text-sm">
+          {copy.prep.map((a, i) => (
+            <li class="flex gap-3 leading-relaxed">
+              <span class="font-mono text-xs font-bold text-accent">{String(i + 1).padStart(2, '0')}</span>
+              <span>{a}</span>
+            </li>
+          ))}
+        </ol>
+      </section>
+    </div>
+
+    {copy.faq.length > 0 && (
+      <section aria-labelledby="faq" class="grid gap-8 lg:grid-cols-[1fr_1.6fr]">
+        <h2 id="faq" class="text-2xl font-extrabold leading-tight sm:text-3xl">{copy.faqTitle}</h2>
+        <Faq items={copy.faq} />
+      </section>
+    )}
+
+    <Cta locale={locale} text={copy.cta} />
   </div>
 </BaseLayout>

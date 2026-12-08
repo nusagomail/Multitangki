@@ -2,9 +2,11 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import Cta from '../components/Cta.astro';
+import Faq from '../components/Faq.astro';
+import WaButton from '../components/WaButton.astro';
 import { t, type Locale } from '../i18n/ui';
 import { pagePath } from '../i18n/routes';
-import { breadcrumbJsonLd } from '../lib/jsonld';
+import { breadcrumbJsonLd, faqJsonLd } from '../lib/jsonld';
 import { getSiteUrl } from '../lib/site';
 
 interface Props { locale: Locale }
@@ -13,62 +15,60 @@ const d = t(locale);
 
 const copy = {
   id: {
-    title: 'Tentang Kami: Fabrikator Tangki Bogor & Tangerang | Multitangki',
+    title: 'Tentang Multitangki | Fabrikator Tangki Custom Indonesia',
     description:
-      'Multitangki adalah fabrikator tangki custom dengan workshop di Bogor dan Tangerang. Kami membuat tangki sesuai pesanan dan melayani seluruh Indonesia.',
+      'Kenali Multitangki, fabrikator tangki custom dengan workshop di Bogor dan Tangerang. Kami membuat tangki industri sesuai spesifikasi untuk seluruh Indonesia.',
     eyebrow: 'Profil',
     h1: 'Tentang Multitangki, Fabrikator Tangki Custom',
-    lead: 'Multitangki adalah fabrikator tangki custom yang membuat tangki untuk kebutuhan industri, gedung, dan pengolahan air sesuai spesifikasi yang Anda perlukan.',
+    lead: 'Multitangki adalah fabrikator tangki custom untuk kebutuhan industri, gedung, dan pengolahan air. Kami memulai setiap pekerjaan dari fungsi dan kebutuhan lapangan agar spesifikasi tangki dapat dibahas dengan jelas sebelum fabrikasi.',
     sections: [
-      {
-        title: 'Fabrikasi sesuai pesanan',
-        text: 'Kami tidak menjual tangki berukuran baku. Setiap pesanan berangkat dari kebutuhan Anda: fungsi tangki, kapasitas, ruang pemasangan, material, dan aksesori. Berdasarkan informasi tersebut, kami membantu menyusun spesifikasi, kemudian membuat tangki sesuai rancangan yang telah disepakati.',
-      },
-      {
-        title: 'Workshop di Bogor dan Tangerang',
-        text: 'Fabrikasi dikerjakan di workshop kami di Bogor dan Tangerang. Spesifikasi dan perkembangan pengerjaan dikomunikasikan langsung oleh tim kami, sejak awal hingga tangki siap dikirim.',
-      },
-      {
-        title: 'Melayani seluruh Indonesia',
-        text: 'Meskipun workshop kami berada di Bogor dan Tangerang, kami menerima pesanan dari seluruh Indonesia. Tujuan dan jadwal pengiriman dibahas sejak tahap konsultasi.',
-      },
+      { title: 'Fabrikasi Berdasarkan Pesanan', text: 'Kami tidak membatasi pilihan pada ukuran tangki standar. Kapasitas, dimensi, bentuk, material, dan perlengkapan dibahas sesuai kebutuhan penggunaan dan ruang pemasangan.' },
+      { title: 'Workshop Bogor dan Tangerang', text: 'Pengerjaan dilakukan di workshop Multitangki di Bogor dan Tangerang. Detail spesifikasi dan perkembangan pekerjaan dikomunikasikan bersama pelanggan.' },
+      { title: 'Melayani Pengiriman ke Seluruh Indonesia', text: 'Walaupun workshop berada di Bogor dan Tangerang, kami menerima pesanan dari berbagai wilayah Indonesia. Tujuan dan kebutuhan pengiriman dibicarakan sejak konsultasi.' },
     ],
-    commitTitle: 'Komitmen kami',
-    commits: [
-      { title: 'Memahami kebutuhan', text: 'Rancangan tangki disusun berdasarkan kebutuhan Anda di lapangan, bukan dari katalog ukuran.' },
-      { title: 'Komunikasi yang jelas', text: 'Spesifikasi, penawaran, dan jadwal dibahas secara terbuka sebelum fabrikasi dimulai.' },
-      { title: 'Pengerjaan yang teliti', text: 'Setiap tangki diperiksa sebelum dikirim.' },
-      { title: 'Mudah dihubungi', text: 'Konsultasi dapat dilakukan melalui WhatsApp atau telepon pada jam operasional.' },
+    typesTitle: 'Jenis Tangki yang Kami Buat',
+    types: [
+      'Tangki solar dan tangki penyimpanan industri.',
+      'Air receiver tank dan hot water tank.',
+      'Tangki filter pasir dan filter karbon aktif.',
+      'Tangki penyimpanan air dan tangki pengolahan air limbah.',
     ],
+    startTitle: 'Mulai dengan Konsultasi',
+    startText: 'Sampaikan fungsi tangki, kapasitas perkiraan, material atau kondisi fluida bila sudah diketahui, ruang pemasangan, dan lokasi pengiriman. Tim kami akan membantu membahas spesifikasi awal.',
+    faqTitle: 'Pertanyaan Umum',
+    faq: [
+      { tanya: 'Apakah Multitangki menjual tangki ukuran standar?', jawab: 'Fokus Multitangki adalah fabrikasi berdasarkan pesanan dan kebutuhan pelanggan.' },
+      { tanya: 'Apakah bisa memesan dari luar Jawa?', jawab: 'Pesanan dapat dikirim ke seluruh Indonesia. Detail tujuan dan pengiriman dibahas saat konsultasi.' },
+    ],
+    cta: 'Diskusikan kebutuhan tangki Anda dengan tim Multitangki melalui WhatsApp.',
   },
   en: {
-    title: 'About Us: Custom Tank Fabricator in Indonesia | Multitangki',
+    title: 'About Multitangki | Custom Tank Fabricator in Indonesia',
     description:
-      'Multitangki is a custom tank fabricator with workshops in Bogor and Tangerang. We build tanks to order and serve customers across Indonesia.',
+      'Meet Multitangki, a custom tank fabricator with workshops in Bogor and Tangerang. We build industrial tanks to specification and serve all of Indonesia.',
     eyebrow: 'Profile',
-    h1: 'About Multitangki, Custom Tank Fabricator',
-    lead: 'Multitangki is a custom tank fabricator building tanks for industry, buildings, and water treatment to the specification you require.',
+    h1: 'About Multitangki, a Custom Tank Fabricator',
+    lead: 'Multitangki is a custom tank fabricator for industrial facilities, buildings, and water treatment applications. We start each project by understanding the intended use and site requirements, then discuss tank specifications before fabrication.',
     sections: [
-      {
-        title: 'Built to order',
-        text: 'We do not sell standard-size tanks. Every order starts from your requirements: the tank’s purpose, capacity, installation space, material, and accessories. From there, we help you prepare a specification and build the tank to the agreed design.',
-      },
-      {
-        title: 'Workshops in Bogor and Tangerang',
-        text: 'Fabrication takes place in our workshops in Bogor and Tangerang. Our team communicates specifications and progress directly, from the first discussion until the tank is ready to ship.',
-      },
-      {
-        title: 'Serving all of Indonesia',
-        text: 'Although our workshops are in Bogor and Tangerang, we accept orders from anywhere in Indonesia. The destination and delivery schedule are agreed during the consultation.',
-      },
+      { title: 'Built to Order', text: 'We do not restrict projects to standard sizes. Capacity, dimensions, shape, material, and fittings are discussed according to the application and available installation space.' },
+      { title: 'Workshops in Bogor and Tangerang', text: 'Fabrication is carried out at our workshops in Bogor and Tangerang. Project specifications and progress are discussed directly with our team.' },
+      { title: 'Serving Customers Across Indonesia', text: 'Although our workshops are based in Bogor and Tangerang, we accept orders from across Indonesia. Delivery destination and arrangements are discussed during consultation.' },
     ],
-    commitTitle: 'Our commitment',
-    commits: [
-      { title: 'Understanding your needs', text: 'Tank designs are based on your requirements on site, not on a catalogue of sizes.' },
-      { title: 'Clear communication', text: 'Specifications, quotations, and schedules are discussed openly before fabrication begins.' },
-      { title: 'Careful workmanship', text: 'Every tank is inspected before shipping.' },
-      { title: 'Easy to reach', text: 'Consultations are available via WhatsApp or phone during business hours.' },
+    typesTitle: 'Tank Types',
+    types: [
+      'Fuel tanks and industrial storage tanks.',
+      'Air receiver tanks and hot water tanks.',
+      'Sand filter tanks and activated carbon filter tanks.',
+      'Water storage tanks and wastewater treatment tanks.',
     ],
+    startTitle: 'Start with a Consultation',
+    startText: 'Share the tank’s purpose, estimated capacity, fluid or water conditions if known, installation space, and delivery location. Our team can help discuss the initial specifications.',
+    faqTitle: 'Frequently Asked Questions',
+    faq: [
+      { tanya: 'Does Multitangki only make standard-size tanks?', jawab: 'No. Tanks are made to order, with capacity, dimensions, shape, material, and fittings discussed around the application.' },
+      { tanya: 'Can customers order from outside Java?', jawab: 'Yes. Multitangki accepts orders from across Indonesia. Delivery destination and arrangements are discussed during consultation.' },
+    ],
+    cta: 'Talk to the Multitangki team about your custom tank requirements through WhatsApp.',
   },
 }[locale];
 
@@ -84,7 +84,7 @@ const crumbs = [
   locale={locale}
   path={path}
   alternates={{ id: pagePath('about', 'id'), en: pagePath('about', 'en') }}
-  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs)]}
+  jsonld={[breadcrumbJsonLd(getSiteUrl(), crumbs), faqJsonLd(copy.faq)]}
 >
   <PageHeader crumbs={crumbs} locale={locale} eyebrow={copy.eyebrow} title={copy.h1} lead={copy.lead} />
 
@@ -99,21 +99,30 @@ const crumbs = [
       ))}
     </div>
 
-    <section aria-labelledby="komitmen">
-      <h2 id="komitmen" class="text-2xl font-extrabold leading-tight sm:text-3xl">{copy.commitTitle}</h2>
-      <ul class="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2">
-        {copy.commits.map((c) => (
-          <li class="flex gap-4">
-            <svg class="mt-1 size-5 shrink-0 text-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
-            <div>
-              <h3 class="font-bold">{c.title}</h3>
-              <p class="mt-1 leading-relaxed text-muted">{c.text}</p>
-            </div>
-          </li>
-        ))}
-      </ul>
+    <div class="grid gap-6 lg:grid-cols-2">
+      <section aria-labelledby="jenis" class="rounded-(--radius-card) border border-border bg-surface p-6 sm:p-8">
+        <h2 id="jenis" class="text-2xl font-extrabold leading-tight">{copy.typesTitle}</h2>
+        <ul class="mt-5 space-y-3">
+          {copy.types.map((x) => (
+            <li class="flex gap-3 leading-relaxed">
+              <svg class="mt-1 size-4 shrink-0 text-accent-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+              <span>{x}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section aria-labelledby="mulai" class="blueprint blueprint-panel rounded-(--radius-card) bg-panel p-6 text-panel-text sm:p-8">
+        <h2 id="mulai" class="text-2xl font-extrabold leading-tight">{copy.startTitle}</h2>
+        <p class="mt-4 leading-relaxed text-panel-muted">{copy.startText}</p>
+        <WaButton locale={locale} class="mt-6" />
+      </section>
+    </div>
+
+    <section aria-labelledby="faq" class="grid gap-8 lg:grid-cols-[1fr_1.6fr]">
+      <h2 id="faq" class="text-2xl font-extrabold leading-tight sm:text-3xl">{copy.faqTitle}</h2>
+      <Faq items={copy.faq} />
     </section>
 
-    <Cta locale={locale} />
+    <Cta locale={locale} text={copy.cta} />
   </div>
 </BaseLayout>

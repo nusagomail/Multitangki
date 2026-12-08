@@ -6,58 +6,38 @@ slug: water-storage-tank
 nama: Water Storage Tank
 namaAlternatif: Tangki Penyimpanan Air
 urutan: 6
-ringkasan: "A water storage tank holds clean water, raw water, or process water so it is available when needed. Multitangki builds each one to your request, from capacity, shape, and material to accessories, and delivers anywhere in Indonesia."
-deskripsiMeta: "Custom-made water storage tanks for clean, raw, and process water. Built in our Bogor and Tangerang workshops and delivered anywhere in Indonesia."
+judulSeo: "Custom Water Storage Tank | Multitangki"
+h1: "Custom Water Storage Tank"
+ringkasan: "A water storage tank holds clean water, raw water, or process water so it is available when needed. Multitangki builds tanks to order, with capacity, shape, material, and installation conditions discussed in advance."
+deskripsiMeta: "Custom water storage tanks for clean, raw, and process water. Configure capacity, material, dimensions, and pipe connections."
 gambar:
   - src: ../../../assets/produk/water-storage-tank/utama.jpg
     alt: "Gray vertical water storage tank with a navy cone roof, orange caged ladder, level indicator, and outlet valves"
 aplikasi:
-  - "Clean water storage for factories, buildings, and housing areas"
-  - "Raw water storage ahead of a treatment unit"
-  - "Water reserve for production processes and cooling"
-  - "Water storage for project sites, farming, or emergency backup"
+  - "Storage of clean water for facility use."
+  - "Holding raw water before treatment."
+  - "Providing process water for industrial operations."
 bisaDisesuaikan:
-  - "Capacity and dimensions to match your needs and available space"
-  - "Tank shape, cylindrical or box, in vertical or horizontal position"
-  - "Material, mild steel (carbon steel) or stainless steel, and plate thickness to suit the use"
-  - "Internal lining and exterior finish to protect against rust"
-  - "Accessories such as a manhole, level indicator, ladder, and inlet, outlet, and drain pipes"
-  - "Supports or a tower for tanks installed at height"
+  - "Capacity, diameter, height, and tank shape."
+  - "Vertical or horizontal configuration to suit available space."
+  - "Material, plate thickness, inlet, outlet, drain, overflow, manhole, lining, and external finish."
 infoKonsultasi:
-  - "The type of water to be stored and what it will be used for"
-  - "Estimated capacity and the size of the installation space"
-  - "Tank position (ground level or elevated, indoors or outdoors)"
-  - "Required accessories and the delivery location"
+  - "Type of water and intended use."
+  - "Required storage capacity and usage pattern."
+  - "Installation space, foundation, pipe connections, preferred material, and delivery location."
 faq:
-  - tanya: "Can Multitangki build a water storage tank to my own size?"
-    jawab: "Yes. Every tank is made to your request, so capacity, dimensions, shape, material, and fittings follow what you need on site. There are no fixed sizes you have to choose from."
-  - tanya: "Can you deliver outside Bogor and Tangerang?"
-    jawab: "Yes. Our workshops are located in Bogor and Tangerang, and tanks can be delivered anywhere in Indonesia. Simply let us know the delivery location during the consultation."
-  - tanya: "How do I request a quotation?"
-    jawab: "Press the WhatsApp button on this page and share your requirements, such as the tank's purpose, estimated capacity, and location. Our team will reply and help you prepare the specification."
-  - tanya: "How long does it take to build?"
-    jawab: "It depends on the specification you request. We discuss the estimated time together during the consultation, once your requirements are clear."
-  - tanya: "Can the tank be used for drinking water?"
-    jawab: "That depends on the material and internal lining you choose. Tell us what the water is for during the consultation so we can help put together a suitable specification."
-  - tanya: "How can the tank be made rust resistant?"
-    jawab: "The material, internal lining, and exterior finish can be chosen to suit the type of water and the installation environment. We go through the details during the consultation."
+  - tanya: "Can the tank be made to a required capacity?"
+    jawab: "Yes. Capacity and dimensions can be discussed based on water use, storage needs, and available installation space."
+  - tanya: "Are stainless steel and carbon steel options available?"
+    jawab: "Material options are discussed according to the intended use and project specifications."
+  - tanya: "Can the tank be delivered outside Bogor?"
+    jawab: "Multitangki accepts orders for delivery throughout Indonesia. Delivery arrangements are discussed during consultation."
+cta: "Contact Multitangki to discuss the capacity and specifications of your water storage tank."
 terkait:
   - industrial-storage-tank
   - sand-filter-tank
 ---
 
-## What is a water storage tank?
+## Material Selection
 
-A water storage tank is a closed container that holds water, whether clean water, raw water, or process water, until it is needed. It is used in factories, buildings, project sites, and other facilities.
-
-## Made to order
-
-At Multitangki, water storage tanks are made specifically for you. You decide the capacity and dimensions, choose a cylindrical or box shape, pick a vertical or horizontal position, and select the material, mild steel plate or stainless steel, and plate thickness that suit your use. The internal lining and finishing can be customized too.
-
-## Accessories you can add
-
-A tank can be fitted with a manhole for cleaning and inspection, a level indicator, a ladder, inlet, outlet, and drain pipes, and supports or a tower if it is installed at height. We work out the list together during the consultation.
-
-## How to order
-
-Contact us on WhatsApp and tell us what you need. We will help you put together the specification, then build the tank in our Bogor or Tangerang workshop and deliver it to your location anywhere in Indonesia.
+Material and lining should be considered in relation to water quality, installation environment, and maintenance requirements. Confirm specifications before fabrication.

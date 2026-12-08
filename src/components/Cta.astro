@@ -3,13 +3,13 @@ import type { Locale } from '../i18n/ui';
 import { t } from '../i18n/ui';
 import WaButton from './WaButton.astro';
 
-interface Props { locale: Locale; productName?: string }
-const { locale, productName } = Astro.props;
+interface Props { locale: Locale; productName?: string; title?: string; text?: string }
+const { locale, productName, title, text: override } = Astro.props;
 const d = t(locale).content;
-const text = productName ? d.ctaTextProduct.replace('{product}', productName) : d.ctaText;
+const text = override ?? (productName ? d.ctaTextProduct.replace('{product}', productName) : d.ctaText);
 ---
 <section class="blueprint blueprint-panel bg-panel text-panel-text rounded-2xl p-8 sm:p-10">
-  <h2 class="text-2xl font-bold">{d.ctaTitle}</h2>
+  <h2 class="text-2xl font-bold">{title ?? d.ctaTitle}</h2>
   <p class="mt-3 max-w-2xl text-panel-muted">{text}</p>
   <WaButton locale={locale} productName={productName} class="mt-6" />
 </section>

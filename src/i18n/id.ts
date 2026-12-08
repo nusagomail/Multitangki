@@ -44,8 +44,8 @@ export const id = {
   },
   product: {
     uses: 'Kegunaan',
-    customizable: 'Yang Dapat Disesuaikan',
-    prepare: 'Informasi yang Perlu Disiapkan',
+    customizable: 'Spesifikasi yang Dapat Disesuaikan',
+    prepare: 'Informasi untuk Konsultasi',
     orderFlow: 'Alur Pemesanan',
     faq: 'Pertanyaan Umum',
     relatedProducts: 'Produk Terkait',

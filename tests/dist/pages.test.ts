@@ -127,7 +127,7 @@ describe('pages', () => {
     for (const f of productFiles) {
       const doc = loadHtml(f);
       const h1 = doc.querySelector('h1')!.text.trim();
-      const name = h1.replace(/\s*\(.*\)\s*$/, '');
+      const name = h1.replace(/^Custom\s+|\s+Custom$/g, '').replace(/\s*\(.*\)\s*$/, '');
       expect(name.length, f).toBeGreaterThan(3);
       const links = doc.querySelectorAll(WA);
       const naming = links.filter(

@@ -6,59 +6,39 @@ slug: tangki-pengolahan-air-limbah
 nama: Tangki Pengolahan Air Limbah
 namaAlternatif: Wastewater Treatment Tank
 urutan: 8
-ringkasan: "Tangki pengolahan air limbah adalah tangki bersekat yang digunakan untuk mengolah air limbah secara bertahap, misalnya pengendapan, penyaringan, atau penampungan. Multitangki membuatnya sesuai pesanan Anda dan mengirimkannya ke seluruh Indonesia."
-deskripsiMeta: "Tangki pengolahan air limbah custom dengan ruang bersekat sesuai tahapan proses. Dibuat di workshop Bogor dan Tangerang, kirim ke seluruh Indonesia."
+judulSeo: "Tangki Pengolahan Air Limbah Custom | Multitangki"
+h1: "Tangki Pengolahan Air Limbah (Wastewater Treatment Tank)"
+ringkasan: "Tangki pengolahan air limbah merupakan tangki bersekat untuk mendukung tahapan pengolahan, seperti pengendapan, penyaringan, atau penampungan. Multitangki membuat tangki berdasarkan susunan proses dan kebutuhan instalasi Anda."
+deskripsiMeta: "Fabrikasi tangki pengolahan air limbah custom dengan kompartemen sesuai proses. Bahas dimensi, material, sekat, inlet-outlet, dan kebutuhan lokasi."
 gambar:
   - src: ../../../assets/produk/wastewater-treatment-tank/utama.jpg
     alt: "Tangki pengolahan air limbah persegi berwarna abu kebiruan dengan pagar pengaman dan tangga oranye, manhole, serta pipa inlet dan outlet"
 aplikasi:
-  - "Pengolahan air limbah dari pabrik, hotel, atau gedung"
-  - "Tahap pengendapan, penyaringan, atau penampungan pada instalasi pengolahan"
-  - "Unit pengolahan air limbah domestik dari permukiman atau gedung"
-  - "Penampung dan penyeimbang aliran limbah sebelum diolah lebih lanjut"
+  - "Menampung air limbah pada tahapan proses pengolahan."
+  - "Mendukung pemisahan proses melalui kompartemen atau sekat."
+  - "Digunakan pada sistem yang memerlukan tahapan pengendapan, penyaringan, atau penampungan."
 bisaDisesuaikan:
-  - "Kapasitas dan dimensi sesuai debit limbah dan lahan yang tersedia"
-  - "Jumlah dan susunan ruang atau kompartemen sesuai tahapan proses pengolahan"
-  - "Bentuk dan posisi tangki, silinder atau kotak, vertikal atau horizontal"
-  - "Material, plat besi (carbon steel) atau stainless, serta ketebalan plat sesuai sifat limbah"
-  - "Lapisan dalam dan finishing luar yang tahan korosi"
-  - "Perpipaan dan sekat aliran antar ruang, nozzle inlet dan outlet, serta saluran pengurasan"
-  - "Manhole, tangga, dan dudukan untuk pompa atau blower bila diperlukan"
+  - "Kapasitas, dimensi, jumlah dan susunan kompartemen."
+  - "Material dan ketebalan plat sesuai karakteristik air limbah."
+  - "Posisi inlet, outlet, drain, dan bukaan inspeksi."
+  - "Sekat internal dan perlengkapan yang diperlukan sistem."
+  - "Lapisan dalam dan finishing luar sesuai kondisi lokasi."
 infoKonsultasi:
-  - "Sumber dan jenis air limbah yang akan diolah"
-  - "Perkiraan debit dan tahapan pengolahan yang dibutuhkan"
-  - "Ruang atau lahan pemasangan dan posisi tangki"
-  - "Perlengkapan yang dibutuhkan dan lokasi pengiriman"
+  - "Jenis dan karakteristik air limbah."
+  - "Debit masuk dan kapasitas tampung yang diperlukan."
+  - "Tahapan proses yang direncanakan dan jumlah kompartemen."
+  - "Ruang instalasi, koneksi perpipaan, serta lokasi pengiriman."
 faq:
-  - tanya: "Apakah tangki pengolahan air limbah dapat dibuat sesuai ukuran yang saya butuhkan?"
-    jawab: "Ya. Setiap tangki Multitangki dibuat khusus sesuai permintaan Anda, sehingga kapasitas, dimensi, bentuk, material, dan perlengkapannya mengikuti kebutuhan di lapangan. Tidak ada ukuran baku yang harus diikuti."
-  - tanya: "Apakah tangki dapat dikirim ke luar Bogor dan Tangerang?"
-    jawab: "Ya. Workshop kami berada di Bogor dan Tangerang, tetapi tangki dapat dikirim ke seluruh Indonesia. Lokasi pengiriman cukup disampaikan saat konsultasi."
-  - tanya: "Bagaimana cara meminta penawaran?"
-    jawab: "Tekan tombol WhatsApp di halaman ini, lalu sampaikan kebutuhan Anda, seperti kegunaan tangki, perkiraan kapasitas, dan lokasi. Tim kami akan membalas dan membantu menyusun spesifikasinya."
-  - tanya: "Berapa lama pembuatannya?"
-    jawab: "Waktu pembuatan bergantung pada spesifikasi tangki yang Anda minta. Perkiraan waktu dibahas bersama saat konsultasi, setelah kebutuhan Anda jelas."
-  - tanya: "Apakah Multitangki merancang proses pengolahannya?"
-    jawab: "Kami membuat tangkinya sesuai spesifikasi dan kebutuhan tahapan proses yang Anda sampaikan. Bila proses belum jelas, kami akan mendiskusikan kebutuhan Anda terlebih dahulu saat konsultasi."
-  - tanya: "Mengapa tangki dibuat dengan beberapa ruang?"
-    jawab: "Pengolahan limbah biasanya berlangsung bertahap, misalnya penampungan, pengendapan, lalu penyaringan, sehingga tiap tahap menggunakan ruang tersendiri. Susunan ruangnya disesuaikan dengan proses Anda."
+  - tanya: "Apakah jumlah kompartemen bisa disesuaikan?"
+    jawab: "Ya. Jumlah dan susunan sekat dibahas mengikuti tahapan proses yang direncanakan."
+  - tanya: "Apakah tangki bisa dibuat untuk berbagai jenis air limbah?"
+    jawab: "Spesifikasi perlu ditinjau berdasarkan karakteristik air limbah. Sampaikan informasi proses saat konsultasi."
+cta: "Kirimkan gambaran proses dan kebutuhan instalasi Anda untuk membahas tangki pengolahan air limbah."
 terkait:
   - industrial-storage-tank
   - sand-filter-tank
 ---
 
-## Apa itu tangki pengolahan air limbah?
+## Catatan Perancangan
 
-Tangki pengolahan air limbah adalah tangki yang dibagi menjadi beberapa ruang untuk menjalankan tahapan pengolahan, seperti penampungan, pengendapan, atau penyaringan, sebelum air dibuang atau dimanfaatkan kembali.
-
-## Dibuat sesuai pesanan
-
-Di Multitangki, tangki pengolahan air limbah dibuat khusus untuk Anda. Anda menentukan kapasitas dan dimensi, jumlah dan susunan ruang sesuai proses, lalu memilih material plat besi atau stainless dan ketebalan plat yang sesuai sifat limbah. Lapisan dalam yang tahan korosi juga dapat disesuaikan.
-
-## Bagian dan aksesori
-
-Tangki dapat dilengkapi sekat dan perpipaan antar ruang, nozzle inlet dan outlet, saluran pengurasan, manhole, tangga, serta dudukan untuk pompa atau blower. Susunannya akan kami bahas bersama Anda saat konsultasi.
-
-## Cara memesan
-
-Hubungi kami melalui WhatsApp dan sampaikan jenis limbah serta kebutuhan Anda. Kami akan membantu menyusun spesifikasi, lalu membuat tangki di workshop Bogor atau Tangerang dan mengirimkannya ke lokasi Anda di seluruh Indonesia.
+Susunan kompartemen dan perlengkapan perlu mengikuti rancangan proses pengolahan air limbah. Kinerja pengolahan tidak dapat ditentukan hanya dari bentuk tangki.

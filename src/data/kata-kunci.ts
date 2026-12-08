@@ -30,11 +30,11 @@ export const kataKunciHalaman: Record<'home' | 'products' | 'about' | 'contact' 
     en: { utama: 'tank fabricator', pendukung: ['Indonesia', 'custom tanks'] },
   },
   contact: {
-    id: { utama: 'pemesanan tangki custom', pendukung: ['WhatsApp', 'konsultasi tangki'] },
-    en: { utama: 'order a custom tank', pendukung: ['WhatsApp', 'tank consultation'] },
+    id: { utama: 'tangki custom', pendukung: ['kontak Multitangki', 'konsultasi tangki'] },
+    en: { utama: 'custom tank', pendukung: ['contact Multitangki', 'tank consultation'] },
   },
   blog: {
-    id: { utama: 'panduan tangki industri', pendukung: ['perawatan tangki', 'memilih tangki'] },
+    id: { utama: 'tangki industri', pendukung: ['panduan tangki industri', 'perawatan tangki', 'memilih tangki'] },
     en: { utama: 'industrial tank guides', pendukung: ['tank maintenance', 'choosing a tank'] },
   },
 };

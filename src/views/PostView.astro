@@ -52,7 +52,7 @@ const jsonld = [
 const hasToc = headings.filter((h) => h.depth === 2 || h.depth === 3).length >= 3;
 ---
 <BaseLayout
-  title={`${data.judul} | Multitangki`}
+  title={data.judulSeo ?? `${data.judul} | Multitangki`}
   description={data.deskripsi}
   locale={locale}
   path={path}
@@ -110,6 +110,6 @@ const hasToc = headings.filter((h) => h.depth === 2 || h.depth === 3).length >= 
         </ul>
       </section>
     )}
-    <Cta locale={locale} />
+    <Cta locale={locale} text={data.cta} />
   </div>
 </BaseLayout>
