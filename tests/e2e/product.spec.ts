@@ -4,7 +4,7 @@ const WA = 'a[href^="https://wa.me/6285186800193"]';
 
 test('product page asks about the product on WhatsApp', async ({ page }) => {
   await page.goto('/produk/tangki-solar/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Tangki Solar (Fuel Tank)');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Tangki Solar (Fuel Tank) Custom');
 
   const ask = page.locator(`main ${WA}`, { hasText: 'Tangki Solar' }).first();
   await expect(ask).toBeVisible();
@@ -21,7 +21,7 @@ test('product page asks about the product on WhatsApp', async ({ page }) => {
 
 test('english product page uses the english name in WhatsApp text', async ({ page }) => {
   await page.goto('/en/products/fuel-tank/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fuel Tank (Tangki Solar)');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Custom Fuel Tank');
   const ask = page.locator(`main ${WA}`, { hasText: 'Fuel Tank' }).first();
   const href = decodeURIComponent((await ask.getAttribute('href')) ?? '');
   expect(href).toContain("I'm interested in *Fuel Tank*");
@@ -49,7 +49,7 @@ test('language switcher keeps the same product', async ({ page }) => {
 
 test('home lists all eight products and cards are fully clickable', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fabrikasi Tangki Custom untuk Industri');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fabrikasi Tangki Custom untuk Kebutuhan Industri');
   const cards = page.locator('main article').filter({ has: page.locator('a[href^="/produk/"]') });
   await expect(cards).toHaveCount(8);
 
@@ -63,10 +63,10 @@ test('home lists all eight products and cards are fully clickable', async ({ pag
 
 test('home lists the latest articles', async ({ page }) => {
   await page.goto('/en/');
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Custom Tank Fabrication for Industry');
-  await expect(page.getByRole('heading', { name: 'Latest articles' })).toHaveCount(1);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Custom Tank Fabrication for Industrial Applications');
+  await expect(page.getByRole('heading', { name: 'Industrial Tank Guides' })).toHaveCount(1);
   await expect(
-    page.getByRole('link', { name: 'How to choose a fuel tank for generators and industry' }),
+    page.getByRole('link', { name: 'How to Choose a Fuel Tank for Generators and Industry' }),
   ).toHaveAttribute('href', '/en/blog/choose-fuel-tank-generators-industry/');
   await expect(page.locator('.yt')).toHaveCount(0);
 });

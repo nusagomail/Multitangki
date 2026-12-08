@@ -16,24 +16,28 @@ const d = t(locale);
 
 const copy = {
   id: {
-    title: 'Blog: Panduan Tangki Industri | Multitangki',
+    title: 'Blog Tangki Industri: Panduan Pemilihan & Perawatan | Multitangki',
     description:
-      'Panduan tangki industri dari Multitangki: cara memilih, merawat, dan menyiapkan spesifikasi tangki untuk industri, genset, dan pengolahan air.',
-    h1: 'Blog: Panduan Tangki Industri',
-    lead: 'Kumpulan panduan tangki industri dari tim Multitangki, mulai dari memilih tangki yang tepat hingga merawatnya agar awet dan aman.',
+      'Baca panduan tangki industri dari Multitangki tentang pemilihan tangki solar, perawatan air receiver tank, serta perbedaan filter pasir dan karbon aktif.',
+    h1: 'Panduan Tangki Industri',
+    lead: 'Temukan panduan tangki industri yang praktis untuk memahami fungsi tangki, menyiapkan spesifikasi sebelum memesan, dan merawat peralatan penyimpanan maupun pengolahan air.',
     empty: 'Belum ada artikel. Silakan kunjungi kembali nanti.',
-    pageTitle: (n: number) => `Blog: Panduan Tangki Industri, Halaman ${n} | Multitangki`,
-    pageDescription: (n: number) => `Panduan tangki industri dari Multitangki, halaman ${n}: cara memilih, merawat, dan menyiapkan spesifikasi tangki.`,
+    pageTitle: (n: number) => `Panduan Tangki Industri, Halaman ${n} | Multitangki`,
+    pageDescription: (n: number) => `Panduan tangki industri dari Multitangki, halaman ${n}: pemilihan, spesifikasi, dan perawatan tangki.`,
+    ctaTitle: 'Butuh Diskusi Teknis?',
+    cta: 'Artikel memberi gambaran awal. Untuk menentukan spesifikasi tangki, sampaikan kondisi penggunaan dan kebutuhan instalasi kepada tim Multitangki.',
   },
   en: {
-    title: 'Blog: Industrial Tank Guides | Multitangki',
+    title: 'Industrial Tank Guides: Selection & Maintenance | Multitangki',
     description:
-      'Industrial tank guides from Multitangki: how to choose, maintain, and specify tanks for industry, generators, and water treatment.',
-    h1: 'Blog: Industrial Tank Guides',
-    lead: 'Industrial tank guides from the Multitangki team, from choosing the right tank to maintaining it for a long and safe service life.',
+      'Explore Multitangki’s industrial tank guides on choosing fuel tanks, maintaining air receiver tanks, and understanding sand and activated carbon filtration.',
+    h1: 'Industrial Tank Guides',
+    lead: 'Explore practical industrial tank guides covering tank selection, system requirements, and maintenance for industrial storage and water treatment applications.',
     empty: 'No articles yet. Please check back soon.',
-    pageTitle: (n: number) => `Blog: Industrial Tank Guides, Page ${n} | Multitangki`,
-    pageDescription: (n: number) => `Industrial tank guides from Multitangki, page ${n}: how to choose, maintain, and specify tanks.`,
+    pageTitle: (n: number) => `Industrial Tank Guides, Page ${n} | Multitangki`,
+    pageDescription: (n: number) => `Industrial tank guides from Multitangki, page ${n}: tank selection, specification, and maintenance.`,
+    ctaTitle: 'Need Project-Specific Advice?',
+    cta: 'These guides provide a starting point. For tank specifications, share your application and installation requirements with the Multitangki team.',
   },
 }[locale];
 
@@ -86,6 +90,6 @@ const crumbs = [
   </div>
 
   <div class="container-site pb-16 sm:pb-20">
-    <Cta locale={locale} />
+    <Cta locale={locale} title={copy.ctaTitle} text={copy.cta} />
   </div>
 </BaseLayout>

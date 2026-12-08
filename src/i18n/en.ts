@@ -44,9 +44,9 @@ export const en: Dict = {
     en: 'English',
   },
   product: {
-    uses: 'Uses',
-    customizable: 'What Can Be Customized',
-    prepare: 'Prepare This Info for Your Consultation',
+    uses: 'Applications',
+    customizable: 'Configurable Specifications',
+    prepare: 'Information to Prepare',
     orderFlow: 'Ordering Process',
     faq: 'Frequently Asked Questions',
     relatedProducts: 'Related Products',

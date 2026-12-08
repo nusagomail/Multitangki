@@ -23,7 +23,6 @@ const { Content } = await render(entry);
 
 const copy = {
   id: {
-    title: (n: string, a: string) => `${n} (${a}) Custom | Multitangki`,
     ask: (p: string) => `Konsultasikan ${p} via WhatsApp`,
     facts: ['Dibuat sesuai pesanan', 'Workshop Bogor & Tangerang', 'Kirim ke seluruh Indonesia'],
     customNote: 'Seluruh poin berikut ditentukan sesuai kebutuhan Anda, tanpa ukuran baku.',
@@ -36,7 +35,6 @@ const copy = {
     ],
   },
   en: {
-    title: (n: string, _a: string) => `Custom ${n} | Multitangki`,
     ask: (p: string) => `Ask about ${p} on WhatsApp`,
     facts: ['Built to order', 'Bogor & Tangerang workshops', 'Delivery across Indonesia'],
     customNote: 'Everything below is set to your requirements, with no fixed sizes.',
@@ -82,7 +80,7 @@ const h2 = 'text-2xl font-extrabold leading-tight';
 const check = 'M5 12.5l4.5 4.5L19 7.5';
 ---
 <BaseLayout
-  title={copy.title(data.nama, data.namaAlternatif)}
+  title={data.judulSeo}
   description={data.deskripsiMeta}
   locale={locale}
   path={path}
@@ -96,7 +94,7 @@ const check = 'M5 12.5l4.5 4.5L19 7.5';
       <div class="mt-8 grid items-center gap-10 lg:grid-cols-[1fr_1.1fr]">
         <div>
           <p class="eyebrow text-accent-text">{d.nav.products}</p>
-          <h1 class="mt-3 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">{fullName}</h1>
+          <h1 class="mt-3 text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">{data.h1}</h1>
           <p class="mt-5 text-lg leading-relaxed text-muted">{data.ringkasan}</p>
           <WaButton locale={locale} productName={productName} label={copy.ask(productName)} class="mt-8 h-auto whitespace-normal text-left" />
           <ul class="mt-8 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
@@ -203,6 +201,6 @@ const check = 'M5 12.5l4.5 4.5L19 7.5';
       </section>
     )}
 
-    <Cta locale={locale} productName={productName} />
+    <Cta locale={locale} productName={productName} text={data.cta} />
   </div>
 </BaseLayout>
