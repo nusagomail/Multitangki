@@ -84,7 +84,7 @@ test('contact page offers WhatsApp and phone without a map', async ({ page }) =>
   await page.goto('/kontak/');
   await expect(page.locator(`main ${WA}`)).toBeVisible();
   await expect(page.locator('main a[href="tel:+6285186800193"]')).toBeVisible();
-  await expect(page.locator('main address')).toContainText('Gunung Sindur');
+  await expect(page.locator('main address')).toContainText('Kunciran Indah');
   await expect(page.locator('iframe')).toHaveCount(0);
 });
 

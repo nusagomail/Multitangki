@@ -27,6 +27,7 @@ export function orgJsonLd(site: URL, locale: Locale): object {
       streetAddress: bisnis.alamat.jalan,
       addressLocality: bisnis.alamat.kecamatan,
       addressRegion: bisnis.alamat.provinsi,
+      postalCode: bisnis.alamat.kodePos,
       addressCountry: bisnis.alamat.negara,
     },
     openingHours: bisnis.jam.schema,
