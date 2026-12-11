@@ -197,7 +197,7 @@ describe('pages', () => {
       const raw = readDist(f);
       expect(doc.querySelector('main a[href="tel:+6285186800193"]'), f).toBeTruthy();
       expect(doc.querySelector(`main ${WA}`), f).toBeTruthy();
-      expect(doc.querySelector('main')!.text).toContain('Jl. Intan 1, Cidokom, Gunung Sindur, Kabupaten Bogor, Jawa Barat');
+      expect(doc.querySelector('main')!.text).toContain('Jl. Sultan Ageng Tirtayasa No.55 Kunciran Indah, Kec. Pinang, Kota Tangerang, Banten 15144');
       expect(doc.querySelector('main')!.text).toContain('Tangerang');
       expect(raw).not.toContain('<iframe');
     }

@@ -8,8 +8,8 @@ Bila pemilik menjawab pertanyaan terbuka, pindahkan jawabannya ke bagian "Sudah 
 **Usaha**
 - Nama: Multitangki (tanpa PT/CV). Fabrikasi tangki custom untuk industri, gedung, dan pengolahan air.
 - Situs adalah company profile untuk mendapatkan prospek B2B; kontak hanya lewat WhatsApp dan telepon.
-- WhatsApp: +62 851-8680-0193. Alamat: Jl. Intan 1, Cidokom, Gunung Sindur, Kabupaten Bogor, Jawa Barat
-  (teks saja, tanpa peta). Jam: Senin–Sabtu 08.00–17.00 WIB. Data ini ada di `src/data/bisnis.ts`.
+- WhatsApp: +62 851-8680-0193. Alamat: Jl. Sultan Ageng Tirtayasa No.55 Kunciran Indah, Kec. Pinang, Kota Tangerang, Banten 15144
+  (pemilik, 11 Desember 2026; sebelumnya Gunung Sindur, Bogor; teks saja, tanpa peta). Jam: Senin–Sabtu 08.00–17.00 WIB. Data ini ada di `src/data/bisnis.ts`.
 - Workshop di Bogor dan Tangerang (disebut kota saja, tanpa alamat atau peta). Melayani seluruh Indonesia.
 - Belum punya media sosial.
 - Cloudflare Web Analytics aktif lewat variabel build `CF_ANALYTICS_TOKEN`; Kebijakan Privasi sudah menyebutnya.

@@ -14,7 +14,7 @@ describe('jsonld', () => {
     expect(o.telephone).toBe('+6285186800193');
     expect(o.openingHours).toBe('Mo-Sa 08:00-17:00');
     expect(o.logo).toBe('https://x.com/icon-512.png');
-    expect(o.address.addressLocality).toBe('Gunung Sindur');
+    expect(o.address.addressLocality).toBe('Pinang');
     expect(o).not.toHaveProperty('geo');
     expect(o).not.toHaveProperty('sameAs');
     expect(rt(o)).toEqual(o);
