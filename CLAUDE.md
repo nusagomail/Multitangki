@@ -60,6 +60,7 @@ Sebelum menyatakan pekerjaan selesai, jalankan skill `cek-situs`. Jangan bilang 
 
 - `ubah-konten`: mengubah teks halaman, produk, FAQ, atau foto, termasuk menambah/menghapus produk.
 - `tulis-artikel`: menulis artikel blog baru (ID dan EN).
+- `seo-geo`: pedoman SEO dan jawaban AI (judul, JSON-LD, robots, sitemap, IndexNow, cek "kenapa tidak muncul").
 - `cek-situs`: verifikasi wajib sebelum commit.
 
 ## Infrastruktur
